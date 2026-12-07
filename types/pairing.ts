@@ -133,7 +133,6 @@ export interface WineStory {
   place: WinePlace | null
   denomination: string | null
   grapes: string[]
-  soil: string[]
   macerationDays: number | null
   agingMonths: number | null
   agingVessels: string[]
@@ -143,7 +142,6 @@ export interface WineStory {
   notes: string | null
   servingTemp: string | null
   openingMinutes: number | null
-  producerHistory: string | null
   /** Dishes the wine goes well with by the pairing rules, best first. */
   pairsWith: string[]
   narrative: Partial<Record<StoryChapter, StoryText>>

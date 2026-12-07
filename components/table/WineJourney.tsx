@@ -128,13 +128,13 @@ function chaptersOf({ wine, pick }: JourneyWine, before?: JourneyWine): Chapter[
     })
   }
 
-  const maker = told('maker') ?? (story?.producerHistory ? { title: wine.producer ?? 'La cantina', text: story.producerHistory } : null)
+  // The maker, the land and the cellar are chapters only when there is something to tell:
+  // a bare fact with no text under it is not a chapter.
+  const maker = told('maker')
   if (maker && before?.wine.producer !== wine.producer) chapters.push({ id: 'maker', name: 'Chi lo fa', body: <Told {...maker} /> })
 
-  if (story && (told('land') || story.soil.length > 0)) {
-    const land = told('land') ?? { title: capital(story.soil.join(' e ')), text: '' }
-    chapters.push({ id: 'land', name: 'La terra', body: <Told {...land} /> })
-  }
+  const land = told('land')
+  if (land) chapters.push({ id: 'land', name: 'La terra', body: <Told {...land} /> })
 
   if (story && (told('grape') || story.grapes.length > 0)) {
     const grape = told('grape') ?? { title: story.grapes[0].replace(/\s\d+%$/, ''), text: '' }
@@ -155,8 +155,8 @@ function chaptersOf({ wine, pick }: JourneyWine, before?: JourneyWine): Chapter[
     })
   }
 
-  if (story && (told('cellar') || story.macerationDays || story.agingMonths || story.bottleAgingMonths)) {
-    const cellar = told('cellar') ?? { title: 'In cantina', text: '' }
+  const cellar = told('cellar')
+  if (story && cellar) {
     chapters.push({
       id: 'cellar',
       name: 'In cantina',

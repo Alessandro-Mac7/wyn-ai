@@ -46,14 +46,13 @@ interface ListRow {
     region: string | null
     is_discovery: boolean
     grape_varieties: GrapeShare[] | null
-    soil: string[] | null
     maceration_days: number | null
     aging_months: number | null
     aging_vessels: string[] | null
     bottle_aging_months: number | null
     denomination: One<{ slug: string; name: string }>
     aromas: { descriptor: string | null }[] | null
-    producer: One<{ region: string | null; municipality: string | null; history: string | null }>
+    producer: One<{ region: string | null; municipality: string | null }>
     profile: One<ProfileRow>
     vintages: { year: number | null; drink_from: number | null; drink_until: number | null }[] | null
     awards: AwardRow[] | null
@@ -63,10 +62,10 @@ interface ListRow {
 const LIST_COLUMNS = `
   id, name, producer, year, wine_type, price, price_glass, recommended,
   label:wine_labels (
-    region, is_discovery, grape_varieties, soil, maceration_days, aging_months, aging_vessels, bottle_aging_months,
+    region, is_discovery, grape_varieties, maceration_days, aging_months, aging_vessels, bottle_aging_months,
     denomination:denominations ( slug, name ),
     aromas:wine_aromas ( descriptor ),
-    producer:producers ( region, municipality, history ),
+    producer:producers ( region, municipality ),
     profile:wine_profiles ( ${PALATE_SCALES.join(', ')}, aroma_intensity, effervescence, tasting_notes, serving_temp_min, serving_temp_max, opening_minutes, narrative ),
     vintages:wine_vintages ( year, drink_from, drink_until ),
     awards:wine_awards ( guide, edition, award, score, score_scale, recognition_level )
@@ -92,6 +91,9 @@ function toAwards(rows: AwardRow[]): string[] {
     })
 }
 
+/** Vessels some sheets name in English, as the guest reads them. */
+const VESSEL_NAMES: Record<string, string> = { steel: 'acciaio', wood: 'legno', oak: 'rovere', chestnut: 'castagno' }
+
 /** What the registry can tell about the bottle; null for a wine it does not know. */
 function toStory(row: ListRow, pairing: PairingWine | null, dishes: DishChoice[]): WineStory | null {
   const label = one(row.label)
@@ -105,16 +107,14 @@ function toStory(row: ListRow, pairing: PairingWine | null, dishes: DishChoice[]
     place: placeOf({ region: label.region ?? producer?.region ?? null, municipality: producer?.municipality ?? null, denomination }),
     denomination: denomination?.name ?? null,
     grapes: (label.grape_varieties ?? []).map((grape) => (grape.percent ? `${grape.name} ${grape.percent}%` : grape.name)),
-    soil: label.soil ?? [],
     macerationDays: label.maceration_days,
     agingMonths: label.aging_months,
-    agingVessels: label.aging_vessels ?? [],
+    agingVessels: (label.aging_vessels ?? []).map((vessel) => VESSEL_NAMES[vessel] ?? vessel),
     bottleAgingMonths: label.bottle_aging_months,
     aromas: (label.aromas ?? []).flatMap((aroma) => (aroma.descriptor ? [aroma.descriptor] : [])),
     notes: profile?.tasting_notes ?? null,
     servingTemp: low && high ? `${low}–${high} °C` : null,
     openingMinutes: profile?.opening_minutes ?? null,
-    producerHistory: producer?.history ?? null,
     pairsWith: pairing ? goesWith(pairing, dishes) : [],
     narrative: profile?.narrative ?? {},
   }
