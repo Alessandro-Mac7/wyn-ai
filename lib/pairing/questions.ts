@@ -9,7 +9,10 @@ import { DISH_SCALES, type DishProfile, type DishScale, type DishTrait, type Pai
 
 export interface DishChoice {
   id: string
+  /** The word under its group's question: "Alla griglia". */
   label: string
+  /** The dish named on its own: "Carne alla griglia". */
+  name: string
   profile: DishProfile
 }
 
@@ -22,9 +25,9 @@ export interface DishGroup {
 }
 
 /** A dish profile from the sensations that stand out; the others stay at 1. */
-function dish(id: string, label: string, felt: Partial<Record<DishScale, Scale5>>, traits: DishTrait[] = []): DishChoice {
+function dish(id: string, label: string, name: string, felt: Partial<Record<DishScale, Scale5>>, traits: DishTrait[] = []): DishChoice {
   const scales = Object.fromEntries(DISH_SCALES.map((scale) => [scale, felt[scale] ?? 1])) as Record<DishScale, Scale5>
-  return { id, label, profile: { ...scales, traits } }
+  return { id, label, name, profile: { ...scales, traits } }
 }
 
 export const DISH_GROUPS: DishGroup[] = [
@@ -33,10 +36,10 @@ export const DISH_GROUPS: DishGroup[] = [
     label: 'Carne',
     ask: 'Come?',
     dishes: [
-      dish('meat-grilled', 'Alla griglia', { fatness: 2, oiliness: 2, succulence: 4, sweet_tendency: 2, sapidity: 2, bitter_tendency: 2, aromaticity: 2, persistence: 4, structure: 4 }),
-      dish('meat-braised', 'In umido', { fatness: 3, oiliness: 3, succulence: 5, sweet_tendency: 3, sapidity: 3, spiciness: 3, aromaticity: 3, persistence: 5, structure: 5 }),
-      dish('meat-white', 'Carne bianca', { fatness: 2, succulence: 3, sweet_tendency: 2, sapidity: 2, aromaticity: 2, persistence: 3, structure: 3 }),
-      dish('meat-cured', 'Salumi', { fatness: 4, sweet_tendency: 2, sapidity: 4, spiciness: 3, aromaticity: 3, persistence: 3, structure: 3 }),
+      dish('meat-grilled', 'Alla griglia', 'Carne alla griglia', { fatness: 2, oiliness: 2, succulence: 4, sweet_tendency: 2, sapidity: 2, bitter_tendency: 2, aromaticity: 2, persistence: 4, structure: 4 }),
+      dish('meat-braised', 'In umido', 'Carne in umido', { fatness: 3, oiliness: 3, succulence: 5, sweet_tendency: 3, sapidity: 3, spiciness: 3, aromaticity: 3, persistence: 5, structure: 5 }),
+      dish('meat-white', 'Carne bianca', 'Carni bianche', { fatness: 2, succulence: 3, sweet_tendency: 2, sapidity: 2, aromaticity: 2, persistence: 3, structure: 3 }),
+      dish('meat-cured', 'Salumi', 'Salumi', { fatness: 4, sweet_tendency: 2, sapidity: 4, spiciness: 3, aromaticity: 3, persistence: 3, structure: 3 }),
     ],
   },
   {
@@ -44,10 +47,10 @@ export const DISH_GROUPS: DishGroup[] = [
     label: 'Pesce',
     ask: 'Come?',
     dishes: [
-      dish('fish-raw', 'Crudo', { fatness: 2, sweet_tendency: 3, sapidity: 2, aromaticity: 2, persistence: 2, structure: 2 }, ['fish', 'delicate_fish']),
-      dish('fish-grilled', 'Alla griglia o al forno', { oiliness: 2, succulence: 2, sweet_tendency: 3, sapidity: 2, bitter_tendency: 2, aromaticity: 3, persistence: 3, structure: 3 }, ['fish']),
-      dish('fish-fried', 'Fritto', { fatness: 2, oiliness: 4, sweet_tendency: 3, sapidity: 3, persistence: 3, structure: 2 }, ['fish', 'fried']),
-      dish('fish-stewed', 'In zuppa o al sugo', { succulence: 4, sweet_tendency: 2, sapidity: 3, acid_tendency: 3, spiciness: 2, aromaticity: 3, persistence: 4, structure: 3 }, ['fish']),
+      dish('fish-raw', 'Crudo', 'Pesce crudo', { fatness: 2, sweet_tendency: 3, sapidity: 2, aromaticity: 2, persistence: 2, structure: 2 }, ['fish', 'delicate_fish']),
+      dish('fish-grilled', 'Alla griglia o al forno', 'Pesce alla griglia o al forno', { oiliness: 2, succulence: 2, sweet_tendency: 3, sapidity: 2, bitter_tendency: 2, aromaticity: 3, persistence: 3, structure: 3 }, ['fish']),
+      dish('fish-fried', 'Fritto', 'Frittura di pesce', { fatness: 2, oiliness: 4, sweet_tendency: 3, sapidity: 3, persistence: 3, structure: 2 }, ['fish', 'fried']),
+      dish('fish-stewed', 'In zuppa o al sugo', 'Zuppe e sughi di pesce', { succulence: 4, sweet_tendency: 2, sapidity: 3, acid_tendency: 3, spiciness: 2, aromaticity: 3, persistence: 4, structure: 3 }, ['fish']),
     ],
   },
   {
@@ -55,10 +58,10 @@ export const DISH_GROUPS: DishGroup[] = [
     label: 'Pasta',
     ask: 'Con cosa?',
     dishes: [
-      dish('pasta-tomato', 'Al pomodoro', { oiliness: 2, sweet_tendency: 3, sapidity: 2, acid_tendency: 3, aromaticity: 2, persistence: 2, structure: 2 }),
-      dish('pasta-ragu', 'Al ragù', { fatness: 3, oiliness: 2, succulence: 3, sweet_tendency: 3, sapidity: 3, acid_tendency: 2, spiciness: 2, aromaticity: 3, persistence: 4, structure: 4 }),
-      dish('pasta-seafood', 'Ai frutti di mare', { oiliness: 2, sweet_tendency: 3, sapidity: 3, aromaticity: 3, persistence: 3, structure: 2 }, ['fish']),
-      dish('pasta-creamy', 'Uova e formaggio', { fatness: 4, sweet_tendency: 3, sapidity: 3, spiciness: 2, persistence: 3, structure: 3 }, ['egg']),
+      dish('pasta-tomato', 'Al pomodoro', 'Pasta al pomodoro', { oiliness: 2, sweet_tendency: 3, sapidity: 2, acid_tendency: 3, aromaticity: 2, persistence: 2, structure: 2 }),
+      dish('pasta-ragu', 'Al ragù', 'Pasta al ragù', { fatness: 3, oiliness: 2, succulence: 3, sweet_tendency: 3, sapidity: 3, acid_tendency: 2, spiciness: 2, aromaticity: 3, persistence: 4, structure: 4 }),
+      dish('pasta-seafood', 'Ai frutti di mare', 'Pasta ai frutti di mare', { oiliness: 2, sweet_tendency: 3, sapidity: 3, aromaticity: 3, persistence: 3, structure: 2 }, ['fish']),
+      dish('pasta-creamy', 'Uova e formaggio', 'Pasta con uova e formaggio', { fatness: 4, sweet_tendency: 3, sapidity: 3, spiciness: 2, persistence: 3, structure: 3 }, ['egg']),
     ],
   },
   {
@@ -66,9 +69,9 @@ export const DISH_GROUPS: DishGroup[] = [
     label: 'Formaggi',
     ask: 'Quali?',
     dishes: [
-      dish('cheese-fresh', 'Freschi', { fatness: 2, sweet_tendency: 3, sapidity: 2, acid_tendency: 2, persistence: 2, structure: 2 }),
-      dish('cheese-aged', 'Stagionati', { fatness: 4, sweet_tendency: 2, sapidity: 4, aromaticity: 3, persistence: 4, structure: 4 }, ['umami']),
-      dish('cheese-blue', 'Erborinati', { fatness: 4, sapidity: 4, bitter_tendency: 3, aromaticity: 4, pungency: 2, persistence: 5, structure: 4 }, ['blue_cheese']),
+      dish('cheese-fresh', 'Freschi', 'Formaggi freschi', { fatness: 2, sweet_tendency: 3, sapidity: 2, acid_tendency: 2, persistence: 2, structure: 2 }),
+      dish('cheese-aged', 'Stagionati', 'Formaggi stagionati', { fatness: 4, sweet_tendency: 2, sapidity: 4, aromaticity: 3, persistence: 4, structure: 4 }, ['umami']),
+      dish('cheese-blue', 'Erborinati', 'Formaggi erborinati', { fatness: 4, sapidity: 4, bitter_tendency: 3, aromaticity: 4, pungency: 2, persistence: 5, structure: 4 }, ['blue_cheese']),
     ],
   },
   {
@@ -76,9 +79,9 @@ export const DISH_GROUPS: DishGroup[] = [
     label: 'Verdure',
     ask: 'Come?',
     dishes: [
-      dish('veg-grilled', 'Grigliate o al forno', { oiliness: 2, sweet_tendency: 2, bitter_tendency: 3, aromaticity: 2, persistence: 2, structure: 2 }),
-      dish('veg-fried', 'Fritte', { oiliness: 4, sweet_tendency: 3, sapidity: 2, persistence: 2, structure: 2 }, ['fried']),
-      dish('veg-pulses', 'Legumi e zuppe', { oiliness: 2, succulence: 3, sweet_tendency: 4, sapidity: 2, aromaticity: 2, persistence: 3, structure: 3 }),
+      dish('veg-grilled', 'Grigliate o al forno', 'Verdure grigliate', { oiliness: 2, sweet_tendency: 2, bitter_tendency: 3, aromaticity: 2, persistence: 2, structure: 2 }),
+      dish('veg-fried', 'Fritte', 'Verdure fritte', { oiliness: 4, sweet_tendency: 3, sapidity: 2, persistence: 2, structure: 2 }, ['fried']),
+      dish('veg-pulses', 'Legumi e zuppe', 'Legumi e zuppe', { oiliness: 2, succulence: 3, sweet_tendency: 4, sapidity: 2, aromaticity: 2, persistence: 3, structure: 3 }),
     ],
   },
   {
@@ -86,16 +89,18 @@ export const DISH_GROUPS: DishGroup[] = [
     label: 'Dolce',
     ask: 'Quale?',
     dishes: [
-      dish('dessert-cream', 'Al cucchiaio', { fatness: 4, aromaticity: 2, sweetness: 4, persistence: 3, structure: 3 }),
-      dish('dessert-dry', 'Biscotti e pasta secca', { fatness: 2, aromaticity: 3, sweetness: 3, persistence: 3, structure: 3 }),
-      dish('dessert-chocolate', 'Al cioccolato', { fatness: 4, bitter_tendency: 4, aromaticity: 4, sweetness: 4, persistence: 5, structure: 5 }, ['chocolate']),
-      dish('dessert-fruit', 'Alla frutta', { acid_tendency: 3, aromaticity: 3, sweetness: 3, persistence: 2, structure: 2 }),
+      dish('dessert-cream', 'Al cucchiaio', 'Dolci al cucchiaio', { fatness: 4, aromaticity: 2, sweetness: 4, persistence: 3, structure: 3 }),
+      dish('dessert-dry', 'Biscotti e pasta secca', 'Biscotti e pasta secca', { fatness: 2, aromaticity: 3, sweetness: 3, persistence: 3, structure: 3 }),
+      dish('dessert-chocolate', 'Al cioccolato', 'Dolci al cioccolato', { fatness: 4, bitter_tendency: 4, aromaticity: 4, sweetness: 4, persistence: 5, structure: 5 }, ['chocolate']),
+      dish('dessert-fruit', 'Alla frutta', 'Dolci alla frutta', { acid_tendency: 3, aromaticity: 3, sweetness: 3, persistence: 2, structure: 2 }),
     ],
   },
 ]
 
+export const DISHES: DishChoice[] = DISH_GROUPS.flatMap((group) => group.dishes)
+
 export function findDish(id: string): DishChoice | undefined {
-  return DISH_GROUPS.flatMap((group) => group.dishes).find((choice) => choice.id === id)
+  return DISHES.find((choice) => choice.id === id)
 }
 
 export interface Budget {

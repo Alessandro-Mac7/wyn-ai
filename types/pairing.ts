@@ -145,5 +145,7 @@ export interface WineStory {
   servingTemp: string | null
   openingMinutes: number | null
   producerHistory: string | null
+  /** Dishes the wine goes well with by the pairing rules, best first. */
+  pairsWith: string[]
   narrative: Partial<Record<StoryChapter, StoryText>>
 }

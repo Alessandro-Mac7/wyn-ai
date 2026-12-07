@@ -6,7 +6,8 @@
 
 import { supabase } from '@/lib/supabase'
 import { supabaseAdmin } from '@/lib/supabase-auth-server'
-import { evolutionState } from '@/lib/pairing'
+import { evolutionState, goesWith } from '@/lib/pairing'
+import { DISHES } from '@/lib/pairing/questions'
 import { placeOf } from '@/lib/geo/place'
 import { PALATE_SCALES, type Effervescence, type GrapeShare, type PairingWine, type PalateScale, type Scale5, type StoryChapter, type StoryText, type TableWine, type WineStory, type WineType } from '@/types'
 import { matchLabel, type LabelCandidate } from './match'
@@ -93,7 +94,7 @@ function toAwards(rows: AwardRow[]): string[] {
 }
 
 /** What the registry can tell about the bottle; null for a wine it does not know. */
-function toStory(row: ListRow): WineStory | null {
+function toStory(row: ListRow, pairing: PairingWine | null): WineStory | null {
   const label = one(row.label)
   if (!label) return null
   const profile = one(label.profile)
@@ -116,6 +117,7 @@ function toStory(row: ListRow): WineStory | null {
     servingTemp: low && high ? `${low}–${high} °C` : null,
     openingMinutes: profile?.opening_minutes ?? null,
     producerHistory: producer?.history ?? null,
+    pairsWith: pairing ? goesWith(pairing, DISHES) : [],
     narrative: profile?.narrative ?? {},
   }
 }
@@ -179,7 +181,7 @@ export async function getVenueList(venueId: string): Promise<ListedWine[]> {
         body: pairing?.body ?? null,
         tannin: pairing?.tannin ?? null,
         awards: toAwards(one(row.label)?.awards ?? []),
-        story: toStory(row),
+        story: toStory(row, pairing),
       },
       pairing,
     }

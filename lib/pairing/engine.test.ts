@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { DishProfile, PairingWine } from '@/types'
-import { explain, rankWines, recommend, scoreWine } from '.'
+import { explain, goesWith, rankWines, recommend, scoreWine } from '.'
 
 const dish = (over: Partial<DishProfile> = {}): DishProfile => ({
   fatness: 1,
@@ -186,5 +186,17 @@ describe('recommend', () => {
 
   it('returns nothing rather than a poor pairing', () => {
     expect(recommend([tannicRed], { dish: dish({ traits: ['iodine'] }) })).toEqual([])
+  })
+})
+
+describe('goesWith', () => {
+  const dishes = [
+    { name: 'Carne in umido', profile: dish({ fatness: 3, succulence: 5, sapidity: 3, aromaticity: 3, persistence: 5, structure: 5 }) },
+    { name: 'Pesce crudo', profile: dish({ fatness: 2, sweet_tendency: 3, persistence: 2, structure: 2, traits: ['fish', 'delicate_fish'] }) },
+  ]
+
+  it('names the dishes a wine suits and leaves out the ones the rules exclude', () => {
+    const red = wine('red', { tannin: 4, alcohol: 4, body: 4, persistence: 5, flavor_intensity: 4 })
+    expect(goesWith(red, dishes)).toEqual(['Carne in umido'])
   })
 })

@@ -24,7 +24,7 @@ One Next.js 14 app (App Router) serves pages and API routes. Supabase provides P
 `lib/pairing/` chooses wines for a dish with rules, not with the model. The table flow calls it through `POST /api/venue/[slug]/pairing`.
 
 - `rules.ts`: the tables of `docs/WINE-METHOD.md` section 12 as data: contrast, concordance, exclusions, the known difficult cases, and one Italian sentence per rule.
-- `engine.ts`: `scoreWine` (0-100, with the rules that carried the score), `rankWines` (budget, availability and declared preferences filter first; exclusions next; ties broken by territory, award, discovery, venue recommendation, evolution), `recommend` (up to three picks: certainty, territory, discovery).
+- `engine.ts`: `scoreWine` (0-100, with the rules that carried the score), `rankWines` (budget, availability and declared preferences filter first; exclusions next; ties broken by territory, award, discovery, venue recommendation, evolution), `recommend` (up to three picks: certainty, territory, discovery). `goesWith` reads the same rules the other way round: the dishes of `questions.ts` a wine suits, shown in its story.
 - Input types are in `types/pairing.ts`: `DishProfile` (thirteen scales plus traits) and `PairingWine` (a list entry joined with its registry profile).
 
 ## Table flow

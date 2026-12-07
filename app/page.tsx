@@ -101,7 +101,7 @@ export default function HomePage() {
     <div className="fixed-safe overflow-y-auto" onPointerMove={handlePointerMove}>
       <main id="main-content" className="mx-auto flex min-h-full max-w-md flex-col px-6 pb-5 pt-8">
         {/* Logo: the ring in the glass is the sommelier's alter ego */}
-        <div className="flex h-24 items-center justify-center sm:h-32">
+        <div className="flex h-32 items-center justify-center sm:h-40">
           {intro !== null && (
             <button
               ref={logoRef}
@@ -110,7 +110,7 @@ export default function HomePage() {
               aria-label="WYN"
               className="rounded-2xl p-2 text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-wine"
             >
-              <WynLogo intro={introPlaying} state={introPlaying ? 'idle' : typing && ring === 'idle' ? 'listening' : ring} label="" className="h-20 sm:h-28" />
+              <WynLogo intro={introPlaying} state={introPlaying ? 'idle' : typing && ring === 'idle' ? 'listening' : ring} label="" className="h-28 sm:h-36" />
             </button>
           )}
         </div>
@@ -127,12 +127,12 @@ export default function HomePage() {
               Il sommelier del locale dove siete seduti.
             </motion.p>
 
-            <motion.div className="mt-auto pt-10" variants={homeRevealVariants} custom={ctaDelay} initial="hidden" animate="visible">
+            <motion.div className="mt-12" variants={homeRevealVariants} custom={ctaDelay} initial="hidden" animate="visible">
               <VenueSearch onTyping={setTyping} />
             </motion.div>
 
             <motion.footer
-              className="mt-4 flex items-center justify-between"
+              className="mt-auto flex items-center justify-between pt-6"
               variants={homeRevealVariants}
               custom={ctaDelay + 0.2}
               initial="hidden"

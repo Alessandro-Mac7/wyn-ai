@@ -87,8 +87,11 @@ function Times({ story }: { story: WineStory }) {
   )
 }
 
-/** The chapters this wine can fill, in the order they are told. */
-function chaptersOf({ wine, pick }: JourneyWine): Chapter[] {
+/**
+ * The chapters this wine can fill, in the order they are told. The maker is
+ * not told again when the bottle before it is from the same producer.
+ */
+function chaptersOf({ wine, pick }: JourneyWine, before?: JourneyWine): Chapter[] {
   const story = wine.story
   const told = (id: keyof WineStory['narrative']): StoryText | undefined => story?.narrative[id]
   const chapters: Chapter[] = []
@@ -110,7 +113,7 @@ function chaptersOf({ wine, pick }: JourneyWine): Chapter[] {
   }
 
   const maker = told('maker') ?? (story?.producerHistory ? { title: wine.producer ?? 'La cantina', text: story.producerHistory } : null)
-  if (maker) chapters.push({ id: 'maker', name: 'Chi lo fa', body: <Told {...maker} /> })
+  if (maker && before?.wine.producer !== wine.producer) chapters.push({ id: 'maker', name: 'Chi lo fa', body: <Told {...maker} /> })
 
   if (story && (told('land') || story.soil.length > 0 || story.training)) {
     const land = told('land') ?? { title: story.soil.length ? capital(story.soil.join(' e ')) : 'La vigna', text: '' }
@@ -138,9 +141,10 @@ function chaptersOf({ wine, pick }: JourneyWine): Chapter[] {
       body: (
         <>
           <Told {...grape} look="accent" />
-          {story.grapes.length > 0 && (
+          {/* One grape alone is already the title. */}
+          {story.grapes.length > 1 && (
             <Line className="border-t border-wine-light pt-4">
-              <Fact name={story.grapes.length === 1 ? "L'uva" : 'Le uve'} value={story.grapes.join(', ')} />
+              <Fact name="Le uve" value={story.grapes.join(', ')} />
             </Line>
           )}
         </>
@@ -199,6 +203,18 @@ function chaptersOf({ wine, pick }: JourneyWine): Chapter[] {
             {story.openingMinutes ? <Fact name="Apritelo" value={`${story.openingMinutes} minuti prima`} /> : null}
           </Line>
         )}
+        {story && story.pairsWith.length > 0 && (
+          <Line className="border-t border-wine-light pt-4">
+            <p className="mb-2 text-sm text-foreground/75">Sta bene con</p>
+            <ul className="flex flex-wrap gap-2">
+              {story.pairsWith.map((dish) => (
+                <li key={dish} className="rounded-full border border-wine-light px-3.5 py-1.5 text-base">
+                  {dish}
+                </li>
+              ))}
+            </ul>
+          </Line>
+        )}
         {wine.awards.length > 0 && (
           <Line className="border-t border-wine-light pt-4">
             <p className="text-sm text-foreground/75">Riconosciuto dalle guide</p>
@@ -223,7 +239,8 @@ export function WineJourney({ wines, start, onClose }: WineJourneyProps) {
   useKeyboardTrap(true, trap, onClose)
 
   const current = wines[at.wine]
-  const chapters = chaptersOf(current)
+  const chaptersAt = (index: number) => chaptersOf(wines[index], wines[index - 1])
+  const chapters = chaptersAt(at.wine)
   const chapter = chapters[at.step]
   const lastStep = at.step === chapters.length - 1
   const lastWine = at.wine === wines.length - 1
@@ -235,7 +252,7 @@ export function WineJourney({ wines, start, onClose }: WineJourneyProps) {
   }
   const back = () => {
     if (at.step > 0) setAt({ ...at, step: at.step - 1 })
-    else if (at.wine > 0) setAt({ wine: at.wine - 1, step: chaptersOf(wines[at.wine - 1]).length - 1 })
+    else if (at.wine > 0) setAt({ wine: at.wine - 1, step: chaptersAt(at.wine - 1).length - 1 })
   }
   const { wine, pick } = current
 

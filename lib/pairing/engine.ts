@@ -10,6 +10,10 @@ import { CONCORDANCE, CONTRAST, caseAdjustment, isExcluded, sensation } from './
 
 /** Below this a wine is not a pairing worth proposing. */
 export const MIN_SCORE = 55
+/** From this score a dish is named among those a wine goes well with. A first value: the owner reviews it. */
+const GOES_WITH_SCORE = 70
+/** How many dishes are named at most. */
+const GOES_WITH_MAX = 4
 /** Scores this close count as equal, and the tie-breakers decide. */
 const TIE_BAND = 4
 /** How much a first-choice wine loses when it is too young or too old. */
@@ -70,6 +74,20 @@ function tieBreak(wine: PairingWine, dish: DishProfile): number {
 
 const sameRegion = (wine: PairingWine, dish: DishProfile) =>
   Boolean(dish.region && wine.region && wine.region.toLowerCase() === dish.region.toLowerCase())
+
+/**
+ * The dishes a wine goes well with, best first: the same rules that choose a
+ * wine for a dish, read the other way round.
+ */
+export function goesWith(wine: PairingWine, dishes: { name: string; profile: DishProfile }[]): string[] {
+  return dishes
+    .filter((dish) => !isExcluded(dish.profile, wine))
+    .map((dish) => ({ name: dish.name, score: scoreWine(dish.profile, wine).score }))
+    .filter((dish) => dish.score >= GOES_WITH_SCORE)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, GOES_WITH_MAX)
+    .map((dish) => dish.name)
+}
 
 /** Every wine that may be proposed for the request, best first. */
 export function rankWines(wines: PairingWine[], request: PairingRequest): Scored[] {

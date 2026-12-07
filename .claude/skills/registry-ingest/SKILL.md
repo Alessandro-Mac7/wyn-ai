@@ -44,7 +44,7 @@ The argument is the batch size (default 6 producers).
 A sheet compiled before December 2026 has no `profile.narrative` (the story the guest reads, see the README). To add it without reading any site again, launch one `sonnet` subagent per three producers with this brief, slugs filled in:
 
 > In the repo at `<repo root>`, add the guest's story to existing wine registry sheets. Read `data/registry/README.md` (the paragraph "The story told to the guest" is your brief), then `data/registry/denominations/calabria.json`, then each sheet `data/registry/producers/calabria/<slug>.json` for: `<slug>, <slug>, <slug>`.
-> For every label that has a `profile`, add `profile.narrative` with the chapters the sheet can support. Use only what is in that sheet and in the denomination's entry. Change nothing else in the files, keep their formatting, and do not open any website.
+> For every label that has a `profile`, write `profile.narrative` with the chapters the sheet can support (rewrite one that is already there if it breaks the brief, above all its "Do not repeat" paragraph). Use only what is in that sheet and in the denomination's entry. Change nothing else in the files, keep their formatting, and do not open any website.
 > Then run `node scripts/registry-load.mjs` and fix every error or warning that names "narrative". Touch no other file, run no git command, write to no database.
 > Report in at most eight lines: labels done per producer, chapters you left out and why, anything in a sheet that looked wrong.
 

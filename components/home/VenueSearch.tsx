@@ -37,18 +37,20 @@ export function VenueSearch({ onTyping }: { onTyping?: (typing: boolean) => void
 
   return (
     <div>
-      <label htmlFor="venue-name" className="block font-display text-6xl leading-[0.92]">
+      {/* The question is the field itself: the page has one big word, the logo. */}
+      <label htmlFor="venue-name" className="sr-only">
         Dove siete stasera?
       </label>
       <input
         id="venue-name"
         value={typed}
         onChange={(event) => setTyped(event.target.value)}
-        placeholder="nome del locale"
+        placeholder="Dove siete stasera?"
         autoComplete="off"
         autoCorrect="off"
-        className="mt-5 w-full border-b-2 border-wine-light bg-transparent pb-2 font-display text-3xl text-wine-light outline-none placeholder:text-foreground/35"
+        className="w-full border-b-2 border-wine-light bg-transparent pb-3 font-display text-4xl text-wine-light outline-none placeholder:text-foreground/60"
       />
+      <p className="mt-2 text-sm text-muted-foreground">Scrivete il nome del locale.</p>
 
       <div className="mt-4 min-h-24" aria-live="polite">
         {venues?.length === 0 && <p className="text-foreground/80">Non trovo un locale con questo nome.</p>}
