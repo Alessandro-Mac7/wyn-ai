@@ -46,7 +46,7 @@ const SCENES: { count: string | null; body: ReactNode }[] = [
     count: 'Uno',
     body: (
       <>
-        <Title>Dite cosa c&apos;è nel piatto</Title>
+        <Title>Dimmi cosa c&apos;è nel piatto</Title>
         <ul className="flex flex-col items-start gap-1.5">
           {WORDS.map((word) => (
             <Line key={word}>
@@ -54,7 +54,7 @@ const SCENES: { count: string | null; body: ReactNode }[] = [
             </Line>
           ))}
         </ul>
-        <Line className="text-lg leading-snug">Le parole sono quelle della cucina del locale, con i suoi piatti per primi. Toccatene una, o scrivete il piatto come lo direste al cameriere.</Line>
+        <Line className="text-lg leading-snug">Le parole sono quelle della cucina del locale, con i suoi piatti per primi. Toccane una, o scrivi il piatto come lo diresti al cameriere.</Line>
       </>
     ),
   },
@@ -112,7 +112,7 @@ const SCENES: { count: string | null; body: ReactNode }[] = [
           ))}
         </ul>
         <Line className="text-lg leading-snug">
-          Toccate un vino: una mappa di dove nasce, le uve spiegate, cosa sentirete nel bicchiere e con quali piatti del locale sta bene. Due minuti, e ne sapete una in più.
+          Tocca un vino: una mappa di dove nasce, le uve spiegate, cosa sentirai nel bicchiere e con quali piatti del locale sta bene. Due minuti, e ne sai una in più.
         </Line>
       </>
     ),
@@ -121,16 +121,16 @@ const SCENES: { count: string | null; body: ReactNode }[] = [
     count: null,
     body: (
       <>
-        <Title>Dove siete stasera?</Title>
+        <Title>Dove sei stasera?</Title>
         <Line>
           <TurnLink href="/" className="inline-flex h-14 items-center rounded-full bg-foreground px-8 text-base font-semibold text-background">
-            Cercate il locale
+            Cerca il locale
           </TurnLink>
         </Line>
         <Line className="mt-6 border-t border-wine-light pt-4">
-          <p className="text-sm text-foreground/75">Avete un locale?</p>
+          <p className="text-sm text-foreground/75">Hai un locale?</p>
           <Link href="/admin" className="mt-1 inline-block font-display text-2xl underline-offset-4 hover:underline">
-            Portate Wyn ai vostri tavoli
+            Porta Wyn ai tuoi tavoli
           </Link>
         </Line>
       </>

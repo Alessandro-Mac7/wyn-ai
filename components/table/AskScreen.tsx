@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, type CSSProperties, type MouseEvent } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
@@ -40,11 +40,24 @@ export function AskScreen({ answers, onChange, onSubmit, onBrowse, kitchen, free
   const { dishes, text, budget } = answers
   const [group, setGroup] = useState<DishGroup | null>(null)
   const [adding, setAdding] = useState(dishes.length === 0)
+  const [drop, setDrop] = useState<{ word: string; left: number; top: number; dx: number; dy: number } | null>(null)
 
   const ready = dishes.length > 0 || text.trim().length > 2
   const asking = adding && dishes.length < MAX_DISHES
 
-  const choose = (dish: ChosenDish) => {
+  const choose = (dish: ChosenDish, event: MouseEvent<HTMLButtonElement>) => {
+    // The tapped word falls into Wyn, which waits in the corner.
+    const from = event.currentTarget.getBoundingClientRect()
+    const vessel = document.querySelector('[data-wyn-vessel]')?.getBoundingClientRect()
+    if (vessel) {
+      setDrop({
+        word: event.currentTarget.textContent ?? '',
+        left: from.left,
+        top: from.top,
+        dx: vessel.left + vessel.width * 0.5 - from.left,
+        dy: vessel.top + vessel.height * 0.45 - from.top,
+      })
+    }
     onChange({ ...answers, dishes: [...dishes, dish] })
     setGroup(null)
     setAdding(false)
@@ -64,6 +77,16 @@ export function AskScreen({ answers, onChange, onSubmit, onBrowse, kitchen, free
         if (ready) onSubmit()
       }}
     >
+      {drop && (
+        <span
+          aria-hidden
+          className="wyn-drop font-display text-[2.4rem] leading-[1.15] text-wine-light"
+          style={{ left: drop.left, top: drop.top, '--dx': `${drop.dx}px`, '--dy': `${drop.dy}px` } as CSSProperties}
+          onAnimationEnd={() => setDrop(null)}
+        >
+          {drop.word}
+        </span>
+      )}
       <section>
         <p className="mb-2 text-sm text-muted-foreground">Cosa c&apos;è nel piatto?</p>
 
@@ -105,7 +128,7 @@ export function AskScreen({ answers, onChange, onSubmit, onBrowse, kitchen, free
                 <motion.li key={option.id} variants={wordVariants}>
                   <button
                     type="button"
-                    onClick={() => choose({ id: option.id, label: `${group.label}, ${option.label.toLowerCase()}` })}
+                    onClick={(event) => choose({ id: option.id, label: `${group.label}, ${option.label.toLowerCase()}` }, event)}
                     disabled={dishes.some((dish) => dish.id === option.id)}
                     className={cn(WORD, 'disabled:opacity-30')}
                   >
@@ -126,7 +149,7 @@ export function AskScreen({ answers, onChange, onSubmit, onBrowse, kitchen, free
         {freeText && !group && (
           <div className="mt-4">
             <label htmlFor="dish-text" className="mb-1 block text-sm text-muted-foreground">
-              {dishes.length > 0 ? 'oppure aggiungetelo a parole vostre' : 'oppure scrivetelo a parole vostre'}
+              {dishes.length > 0 ? 'oppure aggiungilo a parole tue' : 'oppure scrivilo a parole tue'}
             </label>
             <input
               id="dish-text"
@@ -145,7 +168,7 @@ export function AskScreen({ answers, onChange, onSubmit, onBrowse, kitchen, free
       <AnimatePresence>
         {ready && (
           <motion.section key="budget" variants={wordListVariants} initial="hidden" animate="visible" exit="exit">
-            <p className="mb-2 text-sm text-muted-foreground">Quanto volete spendere per la bottiglia?</p>
+            <p className="mb-2 text-sm text-muted-foreground">Quanto vuoi spendere per la bottiglia?</p>
             <ul className="flex flex-wrap gap-x-5 gap-y-1 font-display text-2xl">
               {BUDGETS.map((option) => (
                 <motion.li key={option.id} variants={wordVariants}>

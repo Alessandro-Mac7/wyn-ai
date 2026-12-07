@@ -207,8 +207,8 @@ function chaptersOf({ wine, pick }: JourneyWine, before?: JourneyWine): Chapter[
         )}
         {(story?.servingTemp || story?.openingMinutes) && (
           <Line className="grid grid-cols-2 gap-4 border-t border-wine-light pt-4">
-            {story.servingTemp && <Fact name="Servitelo a" value={story.servingTemp} />}
-            {story.openingMinutes ? <Fact name="Apritelo" value={`${story.openingMinutes} minuti prima`} /> : null}
+            {story.servingTemp && <Fact name="Servilo a" value={story.servingTemp} />}
+            {story.openingMinutes ? <Fact name="Aprilo" value={`${story.openingMinutes} minuti prima`} /> : null}
           </Line>
         )}
         {story && story.pairsWith.length > 0 && (

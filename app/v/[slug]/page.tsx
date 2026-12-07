@@ -1,13 +1,13 @@
 import { redirect } from 'next/navigation'
 import { getVenueBySlug } from '@/lib/supabase'
-import { greetingAt } from '@/lib/greeting'
+import { greetingAt, skyAt } from '@/lib/greeting'
 import { VenueWelcome } from './VenueWelcome'
 
 interface VenuePageProps {
   params: Promise<{ slug: string }>
 }
 
-/** Where the table's QR code lands: the ring greets the guest by the venue's name. */
+/** Where the table's QR code lands: Wyn greets the guest by the hour and signs with the venue's name. */
 export default async function VenuePage({ params }: VenuePageProps) {
   const { slug } = await params
   const venue = slug ? await getVenueBySlug(slug) : null
@@ -16,5 +16,6 @@ export default async function VenuePage({ params }: VenuePageProps) {
     redirect('/')
   }
 
-  return <VenueWelcome slug={venue.slug} venueName={venue.name} greeting={greetingAt(new Date())} />
+  const now = new Date()
+  return <VenueWelcome slug={venue.slug} venueName={venue.name} greeting={greetingAt(now)} sky={skyAt(now)} />
 }

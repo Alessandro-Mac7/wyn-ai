@@ -43,13 +43,13 @@ export function VenueSearch({ onTyping }: { onTyping?: (typing: boolean) => void
     <div>
       {/* The question is the field itself, and the line under it is wine: it runs faster and rises as the guest writes. */}
       <label htmlFor="venue-name" className="sr-only">
-        Dove siete stasera?
+        Dove sei stasera?
       </label>
       <input
         id="venue-name"
         value={typed}
         onChange={(event) => setTyped(event.target.value)}
-        placeholder="Dove siete stasera?"
+        placeholder="Dove sei stasera?"
         autoComplete="off"
         autoCorrect="off"
         className="w-full bg-transparent pb-2 font-display text-[2.6rem] leading-tight text-wine-light outline-none placeholder:text-foreground"

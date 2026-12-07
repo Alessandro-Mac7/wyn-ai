@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { motion } from 'framer-motion'
@@ -13,6 +13,8 @@ interface VenueWelcomeProps {
   slug: string
   venueName: string
   greeting: string
+  /** How far the day has gone, 0 to 1: Wyn stands high at lunch and low at night. */
+  sky: number
 }
 
 /** How long the ring takes to roll in, and to swallow the screen on the way out. */
@@ -20,7 +22,7 @@ const ENTER_S = 1.3
 const LEAVE_MS = 650
 const HELLO_MS = 1400
 
-export function VenueWelcome({ slug, venueName, greeting }: VenueWelcomeProps) {
+export function VenueWelcome({ slug, venueName, greeting, sky }: VenueWelcomeProps) {
   const router = useRouter()
   const [ring, setRing] = useState<RingState>('idle')
   const [leaving, setLeaving] = useState(false)
@@ -63,6 +65,7 @@ export function VenueWelcome({ slug, venueName, greeting }: VenueWelcomeProps) {
         aria-label="Saluta"
         tabIndex={-1}
         className={cn('wyn-giant', leaving && 'wyn-giant--leave')}
+        style={{ '--sky': sky } as CSSProperties}
       >
         <WynRing state={ring} tone="rose" className="h-full w-full" />
       </button>
@@ -75,10 +78,17 @@ export function VenueWelcome({ slug, venueName, greeting }: VenueWelcomeProps) {
         <motion.h1 variants={homeRevealVariants} custom={ENTER_S - 0.4} className="font-display text-7xl leading-[0.9]">
           {greeting}.
         </motion.h1>
-        <motion.p variants={homeRevealVariants} custom={ENTER_S - 0.2} className="mt-4 text-lg text-foreground/85">
-          Ditemi cosa mangiate. Dalla carta di {venueName} scelgo io tre bottiglie.
+        {/* The venue signs the greeting: its name is written by pen and underlined. */}
+        <p className="wyn-sign mt-1 font-display text-4xl italic leading-tight text-wine-light">
+          <span className="wyn-sign__name">da {venueName}</span>
+          <svg className="wyn-sign__line" viewBox="0 0 240 12" preserveAspectRatio="none" aria-hidden>
+            <path pathLength={1} d="M3 8C60 2 140 11 237 4" />
+          </svg>
+        </p>
+        <motion.p variants={homeRevealVariants} custom={ENTER_S + 0.9} className="mt-5 text-lg text-foreground/85">
+          Dimmi cosa mangi: scelgo tre bottiglie dalla carta.
         </motion.p>
-        <motion.div variants={homeRevealVariants} custom={ENTER_S} className="mt-7">
+        <motion.div variants={homeRevealVariants} custom={ENTER_S + 1.1} className="mt-7">
           <Button
             onClick={start}
             onPointerEnter={() => ring === 'idle' && setRing('listening')}

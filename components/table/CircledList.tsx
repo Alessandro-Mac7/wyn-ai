@@ -50,8 +50,8 @@ export function CircledList({ wines, picks, onOpen }: CircledListProps) {
         const ofType = wines.filter((wine) => wine.wine_type === type)
         if (ofType.length === 0) return null
         return (
-          <section key={type}>
-            <h2 className="mb-2 font-display text-4xl italic">{WINE_TYPES[type].plural}</h2>
+          <section key={type} data-section={type}>
+            <h2 className="wyn-carta__title sticky top-0 z-10 -mx-6 mb-2 bg-background px-6 py-2 font-display text-4xl italic">{WINE_TYPES[type].plural}</h2>
             <ul>
               {ofType.map((wine) => {
                 const index = pickIndex.get(wine.id)

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { DISH_GROUPS, kitchenGroups, type DishChoice } from './questions'
+import { DISH_GROUPS, dishWeight, kitchenGroups, type DishChoice } from './questions'
 
 const ids = (enabled: string[] | null, house: DishChoice[] = []) => kitchenGroups(enabled, house).map((group) => group.id)
 
@@ -19,5 +19,15 @@ describe('kitchenGroups', () => {
     const groups = kitchenGroups(['pizza'], [own])
     expect(groups.map((group) => group.id)).toEqual(['house', 'pizza'])
     expect(groups[0].dishes).toEqual([own])
+  })
+})
+
+describe('dishWeight', () => {
+  const profileOf = (id: string) => DISH_GROUPS.flatMap((group) => group.dishes).find((dish) => dish.id === id)!.profile
+
+  it('reads raw fish as light, grilled fish as medium and braised meat as full', () => {
+    expect(dishWeight(profileOf('fish-raw'))).toBe('light')
+    expect(dishWeight(profileOf('fish-grilled'))).toBe('medium')
+    expect(dishWeight(profileOf('meat-braised'))).toBe('full')
   })
 })

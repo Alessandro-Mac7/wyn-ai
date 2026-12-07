@@ -6,7 +6,9 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowLeft } from 'lucide-react'
 import { WynLogo, WynRing } from '@/components/brand'
 import { Button } from '@/components/ui/button'
-import { BUDGETS, type DishGroup } from '@/lib/pairing/questions'
+import { BUDGETS, dishWeight, type DishGroup } from '@/lib/pairing/questions'
+import { useCurrentSection } from '@/hooks/useCurrentSection'
+import { cn } from '@/lib/utils'
 import { screenVariants } from '@/lib/motion'
 import type { TablePick, TableWine } from '@/types'
 import { AskScreen, type Answers } from './AskScreen'
@@ -27,13 +29,13 @@ type Phase = 'ask' | 'thinking' | 'result' | 'browse'
 
 /** How long the ring swirls at least, so the answer does not just flash in. */
 const THINK_MS = 1700
-const FAILED = 'Non sono riuscito a scegliere. Riprovate tra un momento.'
+const FAILED = 'Non sono riuscito a scegliere. Riprova tra un momento.'
 const NO_ANSWERS: Answers = { dishes: [], text: '', budget: BUDGETS[0] }
 
 /** What to tell the guest when no bottle is proposed. */
 function emptyMessage(profiled: number, limited: boolean): string {
-  if (profiled === 0) return 'Di questa carta non conosco ancora i vini abbastanza bene da scegliere per voi. Eccola tutta.'
-  if (limited) return 'A questo prezzo non c’è una bottiglia che consiglierei con il piatto. Provate senza limite di spesa.'
+  if (profiled === 0) return 'Di questa carta non conosco ancora i vini abbastanza bene da scegliere per te. Eccola tutta.'
+  if (limited) return 'A questo prezzo non c’è una bottiglia che consiglierei con il piatto. Prova senza limite di spesa.'
   return 'Per questo piatto non trovo in carta una bottiglia che consiglierei davvero. Eccola tutta.'
 }
 
@@ -52,6 +54,12 @@ export function TableFlow({ slug, venueName, wines, kitchen, freeText }: TableFl
   const text = answers.text.trim()
   const answered = Math.min(2, answers.dishes.length + Number(text.length > 2))
   const level = phase === 'thinking' ? 1 : answered / 3 + (answered && answers.budget.id !== 'any' ? 0.2 : 0)
+
+  // The wine Wyn holds takes the weight of the first dish: pale and quick for a light one, dark and slow for a full one.
+  const first = kitchen.flatMap((group) => group.dishes).find((dish) => dish.id === answers.dishes[0]?.id)
+  const weight = first ? dishWeight(first.profile) : null
+  // The page takes the colour of the wines being read.
+  const reading = useCurrentSection(list, phase === 'result' || phase === 'browse')
 
   // Once the circles are drawn, bring the first chosen bottle into view.
   useEffect(() => {
@@ -157,8 +165,10 @@ export function TableFlow({ slug, venueName, wines, kitchen, freeText }: TableFl
             </p>
           )}
           {/* The alter ego holds the wine: it fills with the answers, then comes forward and swirls. */}
-          <div className={phase === 'thinking' ? 'wyn-vessel wyn-vessel--thinking' : 'wyn-vessel'}>
+          <div data-wyn-vessel className={cn('wyn-vessel', phase === 'thinking' && 'wyn-vessel--thinking', weight && `wyn-vessel--${weight}`)}>
             <WynRing state={phase === 'thinking' ? 'thinking' : 'idle'} tone="rose" fill={level} className="h-full w-full" />
+            {/* Each dish that falls in makes a ring on the surface. */}
+            {answers.dishes.length > 0 && <span key={answers.dishes.length} aria-hidden className="wyn-splash" />}
           </div>
         </motion.main>
       ) : (
@@ -168,7 +178,7 @@ export function TableFlow({ slug, venueName, wines, kitchen, freeText }: TableFl
           initial="hidden"
           animate="visible"
           exit="exit"
-          className="theme-light flex min-h-screen flex-col bg-background px-6 pb-10 pt-5 text-foreground"
+          className={cn('wyn-carta flex min-h-screen flex-col bg-background px-6 pb-10 pt-5 text-foreground', reading === 'red' ? 'wyn-carta--red' : 'theme-light', reading && reading !== 'red' && `wyn-carta--${reading}`)}
         >
           {header}
           <div className="mb-8 mt-8">
@@ -178,12 +188,12 @@ export function TableFlow({ slug, venueName, wines, kitchen, freeText }: TableFl
               </p>
             )}
             <h1 className="mt-1 font-display text-5xl leading-[0.95]">
-              {picks.length > 0 ? (picks.length === 1 ? 'Una bottiglia per voi' : `${picks.length === 2 ? 'Due' : 'Tre'} bottiglie per voi`) : 'La carta'}
+              {picks.length > 0 ? (picks.length === 1 ? 'Una bottiglia per te' : `${picks.length === 2 ? 'Due' : 'Tre'} bottiglie per te`) : 'La carta'}
             </h1>
             {message && <p className="mt-3 text-base">{message}</p>}
             {wines.some((wine) => wine.story) && (
               <p className="mt-3 text-sm text-muted-foreground">
-                {picks.length > 0 ? 'Toccate un vino cerchiato per vedere perché.' : 'Toccate un vino per conoscerlo.'}
+                {picks.length > 0 ? 'Tocca un vino cerchiato per vedere perché.' : 'Tocca un vino per conoscerlo.'}
               </p>
             )}
           </div>
@@ -192,12 +202,12 @@ export function TableFlow({ slug, venueName, wines, kitchen, freeText }: TableFl
             {wines.length > 0 ? (
               <CircledList wines={wines} picks={picks} onOpen={setOpenWine} />
             ) : (
-              <p className="text-base">Stasera la carta è vuota: chiedete al personale.</p>
+              <p className="text-base">Stasera la carta è vuota: chiedi al personale.</p>
             )}
           </div>
 
           <Button onClick={restart} className="mt-10 h-14 self-start rounded-full bg-foreground px-8 text-base text-background hover:bg-foreground/90">
-            {phase === 'result' ? 'Cambia piatto' : 'Scegliete voi per me'}
+            {phase === 'result' ? 'Cambia piatto' : 'Scegli tu per me'}
           </Button>
 
         </motion.main>

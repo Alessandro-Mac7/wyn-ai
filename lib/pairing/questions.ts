@@ -108,6 +108,14 @@ export const DISH_GROUPS: DishGroup[] = [
   },
 ]
 
+export type DishWeight = 'light' | 'medium' | 'full'
+
+/** How heavy a dish is, by its structure: what colour and pace the wine in Wyn takes while the guest answers. */
+export function dishWeight(profile: DishProfile): DishWeight {
+  if (profile.structure <= 2) return 'light'
+  return profile.structure >= 4 ? 'full' : 'medium'
+}
+
 /** The groups a venue offers until it says otherwise: pizza is for venues that make it. */
 export const DEFAULT_GROUP_IDS = ['meat', 'fish', 'pasta', 'cheese', 'vegetables', 'dessert']
 

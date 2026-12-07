@@ -59,7 +59,7 @@ export async function POST(request: NextRequest, { params }: RouteParams) {
 
     let understood: string[] = []
     if (text) {
-      if (!canDescribeDishes()) return NextResponse.json({ error: 'Scegliete il piatto dalle parole' }, { status: 400 })
+      if (!canDescribeDishes()) return NextResponse.json({ error: 'Scegli il piatto dalle parole' }, { status: 400 })
       const slow = withRateLimit(request, RATE_LIMITS.describe, 'describe')
       if (slow) return slow
       const described = await describeDishes(text).catch((error) => {
@@ -72,7 +72,7 @@ export async function POST(request: NextRequest, { params }: RouteParams) {
 
     const [dish, ...alsoWith] = profiles.slice(0, MAX_DISHES)
     if (!dish) {
-      return NextResponse.json({ error: 'Non ho capito il piatto. Provate con altre parole, o scegliete tra quelle qui sopra.' }, { status: 422 })
+      return NextResponse.json({ error: 'Non ho capito il piatto. Prova con altre parole, o scegli tra quelle qui sopra.' }, { status: 422 })
     }
 
     const picks: TablePick[] = recommend(wines, { dish, alsoWith, minPrice: budget.minPrice, maxPrice: budget.maxPrice }).map((pick) => ({
