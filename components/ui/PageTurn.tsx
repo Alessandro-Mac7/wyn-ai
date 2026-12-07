@@ -3,7 +3,6 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ComponentProps, type ReactNode } from 'react'
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
-import { cn } from '@/lib/utils'
 import { WineSurface } from './WineSurface'
 
 /** How long the wine takes to cover the page, and then to leave it, in ms. Matches `.wyn-turn` in brand.css. */
@@ -55,10 +54,13 @@ export function PageTurn({ children }: { children: ReactNode }) {
   return (
     <TurnContext.Provider value={turn}>
       {children}
-      <div aria-hidden className={cn('wyn-turn wyn-pour wyn-pour--typing', phase !== 'idle' && `wyn-turn--${phase}`)}>
-        <WineSurface />
-        <div className="wyn-turn__wine" />
-      </div>
+      {/* Only there while a page turns: a fixed layer left at the edges would tint Safari's bars. */}
+      {phase !== 'idle' && (
+        <div aria-hidden className={`wyn-turn wyn-pour wyn-pour--typing wyn-turn--${phase}`}>
+          <WineSurface />
+          <div className="wyn-turn__wine" />
+        </div>
+      )}
     </TurnContext.Provider>
   )
 }

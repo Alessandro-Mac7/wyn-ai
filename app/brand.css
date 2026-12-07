@@ -441,22 +441,16 @@
   display: flex;
   flex-direction: column;
   overflow: visible;
-  pointer-events: none;
-  visibility: hidden;
-  transform: translateY(100%);
 }
 .wyn-turn .wyn-pour__wave { margin-top: -12px; flex: none; }
 .wyn-turn__wine { flex: 1; background: hsl(var(--wyn-rosso)); }
-.wyn-turn--cover {
-  visibility: visible;
-  pointer-events: auto;
-  transform: translateY(0);
-  transition: transform .48s cubic-bezier(.6, 0, .3, 1);
+.wyn-turn--cover { animation: wyn-turn-cover .48s cubic-bezier(.6, 0, .3, 1) both; }
+.wyn-turn--reveal { pointer-events: none; animation: wyn-turn-reveal .62s cubic-bezier(.6, 0, .2, 1) both; }
+@keyframes wyn-turn-cover {
+  from { transform: translateY(100%); }
 }
-.wyn-turn--reveal {
-  visibility: visible;
-  transform: translateY(-100%);
-  transition: transform .62s cubic-bezier(.6, 0, .2, 1);
+@keyframes wyn-turn-reveal {
+  to { transform: translateY(-100%); }
 }
 /* Leaving, the wine drags a last wave behind it. */
 .wyn-turn--reveal .wyn-turn__wine { border-radius: 0 0 50% 50% / 0 0 28px 28px; }

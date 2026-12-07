@@ -1,5 +1,6 @@
 'use client'
 
+import { CanvasColour } from '@/components/CanvasColour'
 import { ErrorBoundary } from '@/components/ErrorBoundary'
 import { PageTurn } from '@/components/ui/PageTurn'
 
@@ -11,6 +12,7 @@ interface ProvidersProps {
 export function Providers({ children }: ProvidersProps) {
   return (
     <ErrorBoundary>
+      <CanvasColour />
       <PageTurn>{children}</PageTurn>
     </ErrorBoundary>
   )
