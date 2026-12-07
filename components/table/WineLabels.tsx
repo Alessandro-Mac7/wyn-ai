@@ -33,12 +33,12 @@ function Story({ story }: { story: WineStory }) {
     ...(story.servingTemp ? [{ name: 'Servire a', value: story.servingTemp }] : []),
   ]
   return (
-    <div className="mb-5 mt-5 text-sm leading-snug">
+    <div className="mt-6 text-base leading-relaxed">
       {facts.length > 0 && (
-        <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
+        <dl className="space-y-3">
           {facts.map((fact) => (
-            <div key={fact.name} className="contents">
-              <dt className="opacity-70">{fact.name}</dt>
+            <div key={fact.name}>
+              <dt className="text-sm opacity-75">{fact.name}</dt>
               <dd>{fact.value}</dd>
             </div>
           ))}
@@ -46,8 +46,8 @@ function Story({ story }: { story: WineStory }) {
       )}
       {story.producerHistory && (
         <>
-          <p className="mt-4 font-display text-xl italic">La cantina</p>
-          <p className="mt-1 opacity-90">{story.producerHistory}</p>
+          <p className="mt-6 font-display text-xl italic">La cantina</p>
+          <p className="mt-1">{story.producerHistory}</p>
         </>
       )}
     </div>
@@ -92,23 +92,33 @@ export function WineLabels({ picks, start, onClose }: WineLabelsProps) {
             key={wine.id}
             onClick={(event) => event.stopPropagation()}
             className={cn(
-              'flex w-[82vw] max-w-sm shrink-0 snap-center flex-col overflow-y-auto rounded-b-3xl rounded-t-md p-6 [scrollbar-width:none]',
+              'flex w-[86vw] max-w-sm shrink-0 snap-center flex-col overflow-hidden rounded-b-3xl rounded-t-md',
               LABEL_COLOURS[index % LABEL_COLOURS.length]
             )}
           >
-            <p className="font-display text-2xl italic">{slotName(pick.slot)}</p>
-            <WineRing type={wine.wine_type} body={wine.body} tannin={wine.tannin} size={112} className="-ml-1 my-6 text-current" />
-            <h2 className="font-display text-4xl leading-none">{wine.name}</h2>
-            <p className="mt-2 text-sm opacity-80">{[wine.producer, wine.year].filter(Boolean).join(', ')}</p>
-            {pick.reasons.map((reason) => (
-              <p key={reason} className="mt-4 text-base leading-snug">
-                {reason}
-              </p>
-            ))}
-            {pick.notes && <p className="mt-3 text-sm leading-snug opacity-80">{pick.notes}</p>}
-            {pick.story && <Story story={pick.story} />}
-            <div className="sticky bottom-0 -mx-6 -mb-6 mt-auto flex shrink-0 items-baseline justify-between border-t border-current bg-inherit px-6 pb-6 pt-3">
-              <span className="font-display text-6xl tabular-nums leading-none">{formatPrice(wine.price)}</span>
+            <header className="flex shrink-0 items-start justify-between gap-4 px-6 pt-6">
+              <div className="min-w-0">
+                <p className="font-display text-xl italic">{slotName(pick.slot)}</p>
+                <h2 className="mt-2 font-display text-4xl leading-none">{wine.name}</h2>
+                <p className="mt-2 text-sm">{[wine.producer, wine.year].filter(Boolean).join(', ')}</p>
+              </div>
+              <WineRing type={wine.wine_type} body={wine.body} tannin={wine.tannin} size={64} className="shrink-0 text-current" />
+            </header>
+            {/* The text scrolls on its own and fades out where there is more to read. */}
+            <div
+              tabIndex={0}
+              className="mt-5 min-h-0 flex-1 overflow-y-auto border-t border-current px-6 pb-10 pt-5 [mask-image:linear-gradient(to_bottom,black_calc(100%-2.5rem),transparent)] [scrollbar-width:none]"
+            >
+              <ul className="space-y-2 text-lg leading-snug">
+                {pick.reasons.map((reason) => (
+                  <li key={reason}>{reason}</li>
+                ))}
+              </ul>
+              {pick.notes && <p className="mt-5 text-base leading-relaxed">{pick.notes}</p>}
+              {pick.story && <Story story={pick.story} />}
+            </div>
+            <div className="flex shrink-0 items-baseline justify-between border-t border-current px-6 pb-5 pt-3">
+              <span className="font-display text-5xl tabular-nums leading-none">{formatPrice(wine.price)}</span>
               <span className="text-sm">{wine.price_glass ? `${formatPrice(wine.price_glass)} al calice` : 'solo bottiglia'}</span>
             </div>
           </article>
