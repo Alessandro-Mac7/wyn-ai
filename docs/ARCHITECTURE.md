@@ -70,7 +70,7 @@ Migrations are additive and live in `supabase/migrations/` (001–011).
 
 ```
 app/            pages and API routes
-components/     admin, table, brand, gdpr, pwa, ui
+components/     admin, table, brand, pwa, ui
 lib/            pairing, registry, brand, supabase clients
 config/         constants
 data/registry/  research sheets, one per producer
