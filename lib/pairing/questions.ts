@@ -65,6 +65,17 @@ export const DISH_GROUPS: DishGroup[] = [
     ],
   },
   {
+    id: 'pizza',
+    label: 'Pizza',
+    ask: 'Quale?',
+    dishes: [
+      dish('pizza-tomato', 'Margherita e rosse', 'Pizza margherita', { fatness: 3, oiliness: 2, sweet_tendency: 4, sapidity: 2, acid_tendency: 3, aromaticity: 2, persistence: 3, structure: 2 }),
+      dish('pizza-white', 'Bianche', 'Pizza bianca', { fatness: 4, oiliness: 2, sweet_tendency: 4, sapidity: 3, aromaticity: 2, persistence: 3, structure: 3 }),
+      dish('pizza-cured', 'Con salumi o piccante', 'Pizza con salumi', { fatness: 4, oiliness: 2, sweet_tendency: 3, sapidity: 4, acid_tendency: 2, spiciness: 4, aromaticity: 3, persistence: 4, structure: 3 }),
+      dish('pizza-vegetables', 'Con le verdure', 'Pizza con le verdure', { fatness: 2, oiliness: 2, sweet_tendency: 4, bitter_tendency: 3, acid_tendency: 2, aromaticity: 3, persistence: 3, structure: 2 }),
+    ],
+  },
+  {
     id: 'cheese',
     label: 'Formaggi',
     ask: 'Quali?',
