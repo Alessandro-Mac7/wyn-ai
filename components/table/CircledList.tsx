@@ -1,0 +1,80 @@
+import type { CSSProperties } from 'react'
+import { WineRing } from '@/components/brand'
+import { slotName } from '@/lib/pairing/questions'
+import { formatPrice } from '@/lib/utils'
+import { WINE_TYPE_ORDER, WINE_TYPES } from '@/lib/wine-types'
+import type { TablePick, TableWine } from '@/types'
+
+interface CircledListProps {
+  wines: TableWine[]
+  picks: TablePick[]
+  /** Opens the label of the pick at this position. */
+  onOpen: (index: number) => void
+}
+
+/** A closed loop drawn by hand, stretched over the row it circles. */
+const PEN_LOOP = 'M12 22C10 6 80 3 130 4c40 1 62 6 60 18-2 13-60 16-110 15C40 36 8 34 12 20c2-8 30-13 60-14'
+
+function Row({ wine }: { wine: TableWine }) {
+  return (
+    <>
+      <WineRing type={wine.wine_type} body={wine.body} tannin={wine.tannin} size={22} className="translate-y-0.5 self-start" />
+      <span className="min-w-0 flex-1">
+        <span className="flex items-baseline gap-2">
+          <span className="font-display text-xl leading-tight">
+            {wine.name}
+            {wine.year ? <span className="text-muted-foreground"> {wine.year}</span> : null}
+          </span>
+          <span aria-hidden className="min-w-3 flex-1 border-b-2 border-dotted border-current opacity-30" />
+          <span className="font-display text-xl tabular-nums">{formatPrice(wine.price)}</span>
+        </span>
+        {wine.producer && <span className="block text-sm text-muted-foreground">{wine.producer}</span>}
+      </span>
+    </>
+  )
+}
+
+/** The venue's list as printed, with the chosen bottles circled in pen. */
+export function CircledList({ wines, picks, onOpen }: CircledListProps) {
+  const pickIndex = new Map(picks.map((pick, index) => [pick.wineId, index]))
+  const chosen = picks.length > 0
+
+  return (
+    <div className="flex flex-col gap-8">
+      {WINE_TYPE_ORDER.map((type) => {
+        const ofType = wines.filter((wine) => wine.wine_type === type)
+        if (ofType.length === 0) return null
+        return (
+          <section key={type}>
+            <h2 className="mb-2 font-display text-4xl italic">{WINE_TYPES[type].plural}</h2>
+            <ul>
+              {ofType.map((wine) => {
+                const index = pickIndex.get(wine.id)
+                if (index === undefined) {
+                  return (
+                    <li key={wine.id} className={chosen ? 'flex gap-3 py-2.5 opacity-45' : 'flex gap-3 py-2.5'}>
+                      <Row wine={wine} />
+                    </li>
+                  )
+                }
+                return (
+                  <li key={wine.id} className="relative mb-5 mt-1" data-pick={index}>
+                    <button type="button" onClick={() => onOpen(index)} className="flex w-full gap-3 py-2.5 text-left">
+                      <Row wine={wine} />
+                    </button>
+                    <svg className="wyn-pen" viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden style={{ '--i': index } as CSSProperties}>
+                      <path pathLength={1} d={PEN_LOOP} />
+                    </svg>
+                    <span className="absolute -bottom-5 right-1 -rotate-3 font-display text-base italic text-wine">
+                      {slotName(picks[index].slot)}
+                    </span>
+                  </li>
+                )
+              })}
+            </ul>
+          </section>
+        )
+      })}
+    </div>
+  )
+}

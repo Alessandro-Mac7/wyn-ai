@@ -164,6 +164,62 @@
   to { transform: translateX(-30%) scale(7) rotate(40deg); opacity: 0; }
 }
 
+/* ---------- Table flow: the ring as a vessel that fills with each answer ---------- */
+.wyn-vessel {
+  position: absolute;
+  right: -3rem;
+  bottom: -2.5rem;
+  width: 13rem;
+  aspect-ratio: 1;
+  border: 1.05rem solid hsl(var(--wyn-cerasuolo));
+  border-radius: 50%;
+  overflow: hidden;
+  pointer-events: none;
+  transform: rotate(-8deg);
+  transition: transform .9s cubic-bezier(.5, 0, .2, 1);
+}
+.wyn-vessel i {
+  position: absolute;
+  left: -30%;
+  top: calc(100% - var(--level, 0) * 92%);
+  width: 160%;
+  height: 160%;
+  border-radius: 42%;
+  background: hsl(var(--wyn-rosso));
+  animation: wyn-slosh 7s linear infinite;
+  transition: top .9s cubic-bezier(.3, 1.4, .5, 1);
+}
+/* While the bottles are chosen it comes to the middle of the screen and swirls. */
+.wyn-vessel--thinking {
+  transform: translate(calc(50% - 50vw - 3rem), -34vh) scale(1.35) rotate(0deg);
+}
+.wyn-vessel--thinking i { animation-duration: 1.6s; }
+@keyframes wyn-slosh {
+  to { transform: rotate(360deg); }
+}
+
+/* The pen that circles the chosen wines on the list. `--i` staggers the three. */
+.wyn-pen {
+  position: absolute;
+  inset: -.4rem -1.1rem -.3rem -.9rem;
+  width: calc(100% + 2rem);
+  height: calc(100% + .7rem);
+  overflow: visible;
+  pointer-events: none;
+}
+.wyn-pen path {
+  fill: none;
+  stroke: hsl(var(--wyn-rosso));
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: wyn-pen-draw .9s cubic-bezier(.4, 0, .2, 1) calc(.5s + var(--i, 0) * .55s) forwards;
+}
+@keyframes wyn-pen-draw {
+  to { stroke-dashoffset: 0; }
+}
+
 /* ---------- Reduced motion: no travel, no spin ---------- */
 @media (prefers-reduced-motion: reduce) {
   .wyn-ring--listening,
@@ -182,9 +238,12 @@
   .wyn-logo--intro .wyn-logo__w,
   .wyn-logo--intro .wyn-logo__n,
   .wyn-giant,
-  .wyn-giant--leave {
+  .wyn-giant--leave,
+  .wyn-vessel i {
     animation: none;
   }
+  .wyn-vessel { transition: none; }
+  .wyn-pen path { animation: none; stroke-dashoffset: 0; }
   .wyn-logo__look { transform: none; transition: none; }
   @keyframes wyn-pulse {
     50% { opacity: .4; }

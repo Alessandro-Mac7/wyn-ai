@@ -36,6 +36,11 @@ interface UsePaginatedWinesReturn {
   removeWine: (id: string) => Promise<boolean>
 }
 
+/** Asks the server to match new or renamed wines to registry labels. A failure leaves the wine listed as it is. */
+const linkToRegistry = () => {
+  fetch('/api/admin/wines/link', { method: 'POST' }).catch(console.error)
+}
+
 export function usePaginatedWines({ venueId }: UsePaginatedWinesOptions): UsePaginatedWinesReturn {
   const [supabase] = useState(() => createSupabaseBrowserClient())
 
@@ -213,12 +218,7 @@ export function usePaginatedWines({ venueId }: UsePaginatedWinesOptions): UsePag
         setWines((prev) => [{ ...wine, ratings: [] }, ...prev])
         setTotal((prev) => prev + 1)
 
-        // Trigger enrichment
-        fetch('/api/enrichment', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ wine_id: wine.id }),
-        }).catch(console.error)
+        linkToRegistry()
 
         return true
       } catch (err) {
@@ -243,6 +243,7 @@ export function usePaginatedWines({ venueId }: UsePaginatedWinesOptions): UsePag
         if (error) throw error
 
         setWines((prev) => prev.map((w) => (w.id === id ? { ...w, ...data } : w)))
+        if (input.name !== undefined || input.producer !== undefined) linkToRegistry()
         return true
       } catch (err) {
         console.error('Update wine error:', err)

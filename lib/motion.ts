@@ -215,3 +215,29 @@ export const homeRevealVariants: Variants = {
     transition: { duration: 0.4, delay, ease: [0, 0, 0.2, 1] },
   }),
 }
+
+// Table flow: big words that arrive one after the other, and leave together.
+export const wordListVariants: Variants = {
+  hidden: { opacity: 0 },
+  visible: { opacity: 1, transition: { staggerChildren: 0.06 } },
+  exit: { opacity: 0, transition: { duration: 0.15 } },
+}
+
+export const wordVariants: Variants = {
+  hidden: { opacity: 0, x: -14 },
+  visible: { opacity: 1, x: 0, transition: easeOutTransition },
+}
+
+// Table flow: one screen gives way to the next.
+export const screenVariants: Variants = {
+  hidden: { opacity: 0 },
+  visible: { opacity: 1, transition: { duration: 0.35 } },
+  exit: { opacity: 0, transition: { duration: 0.2 } },
+}
+
+// Table flow: the labels rise from the list like cards put on the table.
+export const labelStackVariants: Variants = {
+  hidden: { opacity: 0, y: 60, rotate: -3 },
+  visible: { opacity: 1, y: 0, rotate: 0, transition: { type: 'spring', stiffness: 260, damping: 26 } },
+  exit: { opacity: 0, y: 60, transition: { duration: 0.2 } },
+}

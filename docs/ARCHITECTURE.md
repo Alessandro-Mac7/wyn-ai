@@ -37,13 +37,27 @@ Prompts live in `lib/prompts.ts`.
 
 ## Pairing engine
 
-`lib/pairing/` chooses wines for a dish with rules, not with the model. It is written and tested but not yet called by any route.
+`lib/pairing/` chooses wines for a dish with rules, not with the model. The table flow calls it through `POST /api/venue/[slug]/pairing`.
 
 - `rules.ts`: the tables of `docs/WINE-METHOD.md` section 12 as data: contrast, concordance, exclusions, the known difficult cases, and one Italian sentence per rule.
 - `engine.ts`: `scoreWine` (0-100, with the rules that carried the score), `rankWines` (budget, availability and declared preferences filter first; exclusions next; ties broken by territory, award, discovery, venue recommendation, evolution), `recommend` (up to three picks: certainty, territory, discovery).
 - Input types are in `types/pairing.ts`: `DishProfile` (thirteen scales plus traits) and `PairingWine` (a list entry joined with its registry profile).
 
-Still missing around it: the step that turns the guest's words into a `DishProfile`, and real `PairingWine` rows, which need the registry to be filled.
+## Table flow
+
+The guest's path from the QR code: `app/v/[slug]` (the greeting) then `app/v/[slug]/table`, built from `components/table/`.
+
+- `lib/pairing/questions.ts`: the words the guest taps (six groups of dishes, three or four dishes each, four budgets) and the `DishProfile` each dish stands for. A first draft, to be reviewed by the owner.
+- `lib/registry/venue-wines.ts`: `getVenueList` reads the venue's available wines with the registry label they are linked to (`wines.label_id`) and builds a `PairingWine` when the profile is complete; a wine without one is shown on the list but never proposed.
+- `lib/registry/match.ts`: `matchLabel` links a list entry to a label by producer and name, strictly; `linkVenueWines` runs it after a wine is added, renamed or imported (`POST /api/admin/wines/link`, and inside the bulk import).
+- The route returns up to three picks with the rule sentences as reasons. A pick keeps the name of its slot (territory, discovery) only when the bottle really is of that kind.
+- Screens: the questions with the ring filling as a vessel, the venue's list with the picks circled in pen, and the picks as full-colour labels on tap.
+
+Still missing: free-text dishes, the venue's region for the territory slot, and the model's explanation on top of the rule sentences.
+
+## Registry ingestion
+
+One JSON sheet per producer in `data/registry/` (format and compilation rules in its README), checked by `lib/registry/sheet.ts` and loaded by `scripts/registry-load.mjs`. Facts come from producer sites with a link per field; profiles are deductions and are stored with the model that made them.
 
 ## Enrichment today
 

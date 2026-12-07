@@ -42,7 +42,7 @@ export function scoreWine(dish: DishProfile, wine: PairingWine): Scored {
     }
     const given = sensation(wine, wineKey)
     const w = Math.max(asked, given) - 1
-    const closeness = 1 - Math.abs(asked - given) / 4
+    const closeness = rule.orMore && given >= asked ? 1 : 1 - Math.abs(asked - given) / 4
     total += closeness * w
     weight += w
     if (asked >= 3 && closeness >= 0.75) reasons.push({ dish: dishKey, wine: wineKey, strength: asked * closeness })

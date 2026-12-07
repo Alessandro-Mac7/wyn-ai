@@ -9,11 +9,11 @@ WYN is a tool for the restaurateur, used by the guest at the table. Its advantag
 ## Sequence
 
 1. **Shared wine registry.** Producer, label and vintage separated from the venue's list entry; sensory profile on numeric scales; a source for every field. Plan: `plans/PLAN-012-wine-registry.md`.
-   Method defined in `docs/WINE-METHOD.md`; schema written in migration 010. Applied to the project database on 2026-12-07; the tables are empty.
+   Method defined in `docs/WINE-METHOD.md`; schema written in migration 010. Applied to the project database on 2026-12-07. Loaded so far: the 20 Calabrian denominations and 235 labels of 29 Calabrian producers (`data/registry/`), not yet reviewed by the owner.
 2. **Enrichment pipeline with sources.** Strong model in batch, structured output, sample of 500 labels reviewed by the owner before scaling.
    Ingestion order: denominations from the official production rules; a 500-label sample reviewed by the owner, half of it Calabrian; then near-complete coverage of Calabria, the launch region; then a core of about 2,500 Italian labels. Everything else is added when it appears on a venue's list. Vintages: the label holds the profile, each vintage holds only what differs.
 3. **Pairing engine.** Dish profile against wine profile, scored by rules; the model explains the choice instead of making it.
-   Engine written and unit-tested in `lib/pairing/` on hand-made profiles. Not yet connected: it needs registry profiles for real wines (item 2) and the dish-to-profile step. A first bench of thirteen classic cases passes; the owner reviews and extends it.
+   Engine written and unit-tested in `lib/pairing/` on hand-made profiles. Connected to the table flow through fixed dish profiles (`lib/pairing/questions.ts`). A first bench of thirteen classic cases passes; the owner reviews and extends it.
 4. **New table flow.** Guided choices (dish, budget, taste) leading to three bottles at different price points; chat stays available underneath. Streaming responses. Prompts rewritten here, once they receive pre-selected wines.
 5. **New visual identity.** Logo, ring and colours are done (`components/brand/`, `app/brand.css`, `public/brand/`) and are live on the home page, the typing indicator and the app icons. Still to do: type, the app-wide colour tokens, then only the screens that survive: table flow, venue list, admin dashboard.
 6. **Restaurateur dashboard data.** What guests ask for, which wines are recommended, which do not move.
@@ -28,8 +28,8 @@ Order:
 
 1. Foundations. Done: colour tokens across the app with a dark theme (guest, default) and a light theme (restaurateur, `.theme-light`), and type (Instrument Sans for text, Instrument Serif for display). Still to do: review the shared components in `components/ui/` as the first new screens use them. Every later screen uses only these.
 2. Restaurateur side. Done: light theme on `/admin`, sign-in, wine list, and the wine sheet, file import and table QR rebuilt on `SidePanel` (`components/ui/side-panel.tsx`). Seen only with sample data: not yet exercised against the database. Still to do: the internal venues page.
-3. Guest entry. Done: home, and the QR landing (`app/v/[slug]`) with the giant ring; its button still opens the old chat until the table flow exists.
-4. Table flow, built together with the pairing engine (item 4 above). Design agreed (decisions 28-30): word questions, the circled list, the labels. The current chat page, sidebar and history are deleted when it lands.
+3. Guest entry. Done: home, and the QR landing (`app/v/[slug]`) with the giant ring.
+4. Table flow, built together with the pairing engine (item 4 above). Done in a first version at `app/v/[slug]/table`: word questions, the circled list, the labels. Seen only with sample picks: the demo venue has no wine linked to the registry yet. Next: delete the old chat page, sidebar and history.
 
 Confirmed by the owner for removal with the old guest screens: label scanning, nearby-venue discovery, guest accounts with memory and profile, chat history, the install prompt. The guest enters from the QR code without signing in; accounts are for restaurateurs.
 

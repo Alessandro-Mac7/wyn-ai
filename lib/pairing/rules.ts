@@ -14,6 +14,8 @@ interface Rule {
   wine: WineSensation[]
   /** Bubbles can stand in for the answer when they suit the dish better; they never count against a wine. */
   fizzHelps?: boolean
+  /** The wine may also give more than the dish asks: sugar equal to the dish's or above. */
+  orMore?: boolean
 }
 
 /** By contrast: what is in the dish asks for its opposite in the wine. */
@@ -25,6 +27,7 @@ export const CONTRAST: Rule[] = [
 
 /** By concordance: dish and wine sit at the same level. */
 export const CONCORDANCE: Rule[] = [
+  { dish: ['sweetness'], wine: ['sweetness'], orMore: true },
   { dish: ['spiciness', 'aromaticity'], wine: ['aroma_intensity'] },
   { dish: ['persistence'], wine: ['persistence'] },
   { dish: ['structure'], wine: ['body'] },
@@ -96,6 +99,7 @@ const WHY: Partial<Record<DishScale, Partial<Record<WineSensation, string>>>> = 
   sapidity: { softness: 'la morbidezza attenua il sale' },
   bitter_tendency: { softness: "la morbidezza arrotonda l'amaro" },
   acid_tendency: { softness: "la morbidezza bilancia l'acidità del piatto" },
+  sweetness: { sweetness: 'la dolcezza del vino accompagna quella del piatto' },
   spiciness: { aroma_intensity: 'i profumi reggono le spezie' },
   aromaticity: { aroma_intensity: "i profumi stanno al passo con l'aromaticità del piatto" },
   persistence: { persistence: 'la persistenza è alla pari con quella del piatto' },

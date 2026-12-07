@@ -25,7 +25,7 @@ export function VenueWelcome({ slug, venueName, greeting }: VenueWelcomeProps) {
   const [leaving, setLeaving] = useState(false)
   const timer = useRef<ReturnType<typeof setTimeout>>()
 
-  const next = `/chat?venue=${encodeURIComponent(slug)}&from=qr`
+  const next = `/v/${encodeURIComponent(slug)}/table`
 
   useEffect(() => {
     router.prefetch(next)

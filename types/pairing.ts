@@ -87,3 +87,28 @@ export interface PairingPick {
   score: number
   reasons: PairingReason[]
 }
+
+/** A wine of the venue's list as the guest's screens show it. */
+export interface TableWine {
+  id: string
+  name: string
+  producer: string | null
+  year: number | null
+  wine_type: WineType
+  price: number
+  price_glass: number | null
+  /** From the registry profile, when the wine has one: they shape its ring. */
+  body: Scale5 | null
+  tannin: Scale5 | null
+}
+
+/** One of the bottles proposed at the table. */
+export interface TablePick {
+  wineId: string
+  /** Null when the bottle fills the slot without being of its kind. */
+  slot: PairingSlot | null
+  /** Why it suits the dish, one sentence per rule. */
+  reasons: string[]
+  /** How the wine tastes, from its registry profile. */
+  notes: string | null
+}

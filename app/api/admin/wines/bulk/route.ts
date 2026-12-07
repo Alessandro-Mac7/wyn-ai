@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createSupabaseServerClient } from '@/lib/supabase-auth-server'
-import { triggerEnrichmentAsync } from '@/lib/enrichment'
+import { linkVenueWines } from '@/lib/registry/venue-wines'
 import { checkRateLimit, getClientIdentifier } from '@/lib/rate-limit'
 import { BULK_IMPORT_MAX_SIZE, RATE_LIMITS } from '@/config/constants'
 import type { BulkImportRequest, BulkImportResponse, Wine } from '@/types'
@@ -95,10 +95,8 @@ export async function POST(request: NextRequest) {
 
     const importedWines: Wine[] = insertedWines || []
 
-    // Trigger enrichment for all imported wines (fire-and-forget)
-    importedWines.forEach((wine) => {
-      triggerEnrichmentAsync(wine)
-    })
+    // A wine the registry does not know stays listed without a profile.
+    await linkVenueWines(venue.id).catch((error) => console.error('Link error:', error))
 
     const response: BulkImportResponse = {
       imported: importedWines.length,
