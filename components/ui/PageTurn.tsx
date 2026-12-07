@@ -24,6 +24,7 @@ export function PageTurn({ children }: { children: ReactNode }) {
   const pathname = usePathname()
   const [phase, setPhase] = useState<Phase>('idle')
   const timer = useRef<ReturnType<typeof setTimeout>>()
+  const stopFollowing = useRef<() => void>()
 
   const turn = useCallback(
     (href: string) => {
@@ -51,14 +52,26 @@ export function PageTurn({ children }: { children: ReactNode }) {
 
   useEffect(() => () => clearTimeout(timer.current), [])
 
+  // The layer sits in the page, so it follows the scroll to stay over the screen.
+  const follow = useCallback((layer: HTMLDivElement | null) => {
+    stopFollowing.current?.()
+    if (!layer) return
+    const place = () => { layer.style.top = `${window.scrollY}px` }
+    place()
+    window.addEventListener('scroll', place, { passive: true })
+    stopFollowing.current = () => window.removeEventListener('scroll', place)
+  }, [])
+
   return (
     <TurnContext.Provider value={turn}>
       {children}
-      {/* Only there while a page turns: a fixed layer left at the edges would tint Safari's bars. */}
+      {/* Only there while a page turns, and never fixed: a fixed layer at the edges tints Safari's bars. */}
       {phase !== 'idle' && (
-        <div aria-hidden className={`wyn-turn wyn-pour wyn-pour--typing wyn-turn--${phase}`}>
-          <WineSurface />
-          <div className="wyn-turn__wine" />
+        <div aria-hidden ref={follow} className={`wyn-turn wyn-turn--${phase}`}>
+          <div className="wyn-turn__sheet wyn-pour wyn-pour--typing">
+            <WineSurface />
+            <div className="wyn-turn__wine" />
+          </div>
         </div>
       )}
     </TurnContext.Provider>

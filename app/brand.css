@@ -435,19 +435,28 @@
 
 /* ---------- The turn of a page: wine rises over the screen and leaves from the top ---------- */
 .wyn-turn {
-  position: fixed;
-  inset: 0;
+  /* Not fixed: Safari tints its bars with the colour of fixed layers at the edges and keeps it after they go. PageTurn keeps `top` at the scroll position. */
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100lvh;
   z-index: 60;
+  overflow: hidden;
+}
+.wyn-turn__sheet {
   display: flex;
+  height: 100%;
   flex-direction: column;
   overflow: visible;
 }
-.wyn-turn .wyn-pour__wave { margin-top: -12px; flex: none; }
+.wyn-turn .wyn-pour__wave { margin: -12px 0 -1px; flex: none; }
 .wyn-turn__wine { flex: 1; background: hsl(var(--wyn-rosso)); }
-.wyn-turn--cover { animation: wyn-turn-cover .48s cubic-bezier(.6, 0, .3, 1) both; }
-.wyn-turn--reveal { pointer-events: none; animation: wyn-turn-reveal .62s cubic-bezier(.6, 0, .2, 1) both; }
+.wyn-turn--cover .wyn-turn__sheet { animation: wyn-turn-cover .48s cubic-bezier(.6, 0, .3, 1) both; }
+.wyn-turn--reveal { pointer-events: none; }
+.wyn-turn--reveal .wyn-turn__sheet { animation: wyn-turn-reveal .62s cubic-bezier(.6, 0, .2, 1) both; }
 @keyframes wyn-turn-cover {
-  from { transform: translateY(100%); }
+  from { transform: translateY(calc(100% + 12px)); }
 }
 @keyframes wyn-turn-reveal {
   to { transform: translateY(-100%); }
