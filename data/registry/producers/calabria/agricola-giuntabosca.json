@@ -1,0 +1,340 @@
+{
+  "producer": {
+    "name": "Agricola Giuntabosca",
+    "slug": "agricola-giuntabosca",
+    "region": "Calabria",
+    "website": "https://www.giuntabosca.it"
+  },
+  "producer_sources": {
+    "region": "https://www.giuntabosca.it",
+    "website": "https://www.giuntabosca.it"
+  },
+  "labels": [
+    {
+      "name": "Nobile Michele",
+      "wine_type": "red",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Merlot"
+        },
+        {
+          "name": "Aglianico"
+        },
+        {
+          "name": "Syrah"
+        }
+      ],
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "aging_months": 12,
+      "oak": "barrique",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.giuntabosca.it/prodotti/vini/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.giuntabosca.it/prodotti/vini/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.giuntabosca.it/prodotti/vini/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.giuntabosca.it/prodotti/vini/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Rosso strutturato dal passaggio in barrique: frutta scura e sottobosco con note di legno, tannino levigato e finale sapido. Il grado alcolico dichiarato lo rende caldo e pieno.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "macchia mediterranea"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie dolci"
+        },
+        {
+          "family": "earthy",
+          "origin": "tertiary",
+          "descriptor": "sottobosco"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        }
+      ]
+    },
+    {
+      "name": "Donn'Anna",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Nero d'Avola"
+        },
+        {
+          "name": "Cabernet Sauvignon"
+        }
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.giuntabosca.it/prodotti/vini/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco da uve rosse vinificate in bianco: fresco, floreale e di frutta a polpa bianca, con una nota di erbe aromatiche. Corpo medio, buona sapidità.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola e gelsomino"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta a polpa bianca"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "erbe aromatiche"
+        }
+      ]
+    },
+    {
+      "name": "San Zaccaria",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Malvasia"
+        },
+        {
+          "name": "Garganega"
+        },
+        {
+          "name": "Trebbiano"
+        }
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.giuntabosca.it/prodotti/vini/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco floreale e di frutta matura, rinfrescato da acidità viva e da una vena minerale. Gradazione alta, serve ben freddo.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta bianca matura"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "erbe mediterranee"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota minerale"
+        }
+      ]
+    },
+    {
+      "name": "L'Ambasciatore",
+      "wine_type": "red",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Merlot"
+        },
+        {
+          "name": "Aglianico"
+        },
+        {
+          "name": "Syrah"
+        }
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.giuntabosca.it/prodotti/vini/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Rosso pieno con frutta e fiori e spezie dolci dal legno. Tannino setoso, struttura piena e morbidezza calda.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta rossa"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "china e rabarbaro"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie dolci"
+        }
+      ]
+    }
+  ]
+}

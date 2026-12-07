@@ -1,0 +1,1174 @@
+{
+  "producer": {
+    "name": "Enotria",
+    "slug": "enotria",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://www.cantinaenotria.it/",
+    "hectares": 30,
+    "history": "Cantina fondata nel 1974 a Cirò Marina per coltivare vigneti condivisi e fare vino accessibile. Lavora una trentina di ettari in tre contrade del comune e prende il nome dagli Enotri.",
+    "region": "Calabria"
+  },
+  "producer_sources": {
+    "province": "https://www.cantinaenotria.it/",
+    "municipality": "https://www.cantinaenotria.it/",
+    "website": "https://www.cantinaenotria.it/",
+    "hectares": "https://www.cantinaenotria.it/",
+    "history": "https://www.cantinaenotria.it/",
+    "region": "https://www.cantinaenotria.it/"
+  },
+  "labels": [
+    {
+      "name": "Cirò Bianco",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "formats_ml": [
+        750
+      ],
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirobiancoIT.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirobiancoIT.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirobiancoIT.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirobiancoIT.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirobiancoIT.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirobiancoIT.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirobiancoIT.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Greco bianco vinificato e maturato in acciaio, fresco e sapido. Agrumi e pesca bianca, beva da aperitivo e da primi di pesce.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "cedro"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca bianca"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota salmastra"
+        }
+      ]
+    },
+    {
+      "name": "Cirò Rosato",
+      "wine_type": "rose",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "formats_ml": [
+        750
+      ],
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorosato.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorosato.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorosato.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorosato.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorosato.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorosato.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorosato.pdf"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Gaglioppo vinificato in rosa dopo una breve sosta sulle bucce. Fragola e ciliegia, fresco e leggero, da aperitivo e piatti non strutturati.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        }
+      ]
+    },
+    {
+      "name": "Cirò Rosso",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 80
+        },
+        {
+          "name": "Magliocco",
+          "percent": 20
+        }
+      ],
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "formats_ml": [
+        750
+      ],
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "mentions": [
+        "superiore"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorossoIT.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorossoIT.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorossoIT.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorossoIT.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorossoIT.pdf"
+        },
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorossoIT.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorossoIT.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_cirorossoIT.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Gaglioppo e Magliocco maturati in acciaio, giovane e diretto. Ciliegia e spezie, tannino ancora vivo, adatto a carni rosse e bianche.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "rough",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        }
+      ]
+    },
+    {
+      "name": "Cirò Rosso Classico Superiore Riserva",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "formats_ml": [
+        750
+      ],
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "mentions": [
+        "superiore",
+        "riserva"
+      ],
+      "training_system": "spalliera a cordone orizzontale 90%, alberello 10%",
+      "maceration_days": 15,
+      "aging_months": 24,
+      "aging_vessels": [
+        "acciaio",
+        "barrique",
+        "tonneau"
+      ],
+      "oak": "mixed",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2025/06/Enotria_CIRO-RCSR_2025-IT.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2025/06/Enotria_CIRO-RCSR_2025-IT.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2025/06/Enotria_CIRO-RCSR_2025-IT.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2025/06/Enotria_CIRO-RCSR_2025-IT.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2025/06/Enotria_CIRO-RCSR_2025-IT.pdf"
+        },
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2025/06/Enotria_CIRO-RCSR_2025-IT.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2025/06/Enotria_CIRO-RCSR_2025-IT.pdf"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2025/06/Enotria_CIRO-RCSR_2025-IT.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2025/06/Enotria_CIRO-RCSR_2025-IT.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2025/06/Enotria_CIRO-RCSR_2025-IT.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2025/06/Enotria_CIRO-RCSR_2025-IT.pdf"
+        }
+      },
+      "profile": {
+        "color": "garnet",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo in purezza con diciotto mesi di barrique e tonneau. Frutta rossa matura, spezie dolci e tabacco, tannino fitto e persistenza lunga.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 45
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia matura"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        },
+        {
+          "family": "earthy",
+          "origin": "tertiary",
+          "descriptor": "sottobosco"
+        }
+      ]
+    },
+    {
+      "name": "91",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco"
+        },
+        {
+          "name": "Pecorello"
+        },
+        {
+          "name": "Chardonnay"
+        }
+      ],
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "formats_ml": [
+        750
+      ],
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_months": 4,
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_91.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_91.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_91.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_91.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_91.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_91.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_91.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_91.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco di Greco, Pecorello e Chardonnay in acciaio. Frutta bianca e agrumi, fresco e semplice, buono da aperitivo e con il pesce.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca bianca"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        }
+      ]
+    },
+    {
+      "name": "106",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Magliocco"
+        },
+        {
+          "name": "Syrah"
+        }
+      ],
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "formats_ml": [
+        750
+      ],
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_months": 12,
+      "aging_vessels": [
+        "acciaio",
+        "barrique",
+        "tonneau"
+      ],
+      "oak": "mixed",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_106.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_106.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_106.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_106.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_106.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_106.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_106.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_106.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Taglio di Gaglioppo, Magliocco e Syrah con sei mesi in barrique e tonneau. Frutta nera, spezie e vaniglia, corpo pieno e tannino morbido.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe nero"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao"
+        }
+      ]
+    },
+    {
+      "name": "Gaglioppo",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        }
+      ],
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "formats_ml": [
+        750
+      ],
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_gaglioppo.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_gaglioppo.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_gaglioppo.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_gaglioppo.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_gaglioppo.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_gaglioppo.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_gaglioppo.pdf"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di Gaglioppo con breve contatto sulle bucce. Piccoli frutti rossi, freschezza e corpo leggero.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        }
+      ]
+    },
+    {
+      "name": "Magliocco",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco"
+        }
+      ],
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "formats_ml": [
+        750
+      ],
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_months": 12,
+      "aging_vessels": [
+        "acciaio",
+        "barrique",
+        "tonneau"
+      ],
+      "oak": "mixed",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_magliocco.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_magliocco.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_magliocco.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_magliocco.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_magliocco.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_magliocco.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_magliocco.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_magliocco.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Magliocco con sei mesi di barrique e tonneau. Frutta nera matura e spezie, bocca morbida con tannino presente ma rotondo.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        },
+        {
+          "family": "earthy",
+          "origin": "tertiary",
+          "descriptor": "sottobosco"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        }
+      ]
+    },
+    {
+      "name": "Pecorello",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Pecorello"
+        }
+      ],
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "formats_ml": [
+        750
+      ],
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_months": 4,
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_pecorello.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_pecorello.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_pecorello.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_pecorello.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_pecorello.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_pecorello.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_pecorello.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_pecorello.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Pecorello in acciaio, fresco e di facile beva. Frutta a polpa bianca e fiori, per aperitivo e secondi leggeri di pesce.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        }
+      ]
+    },
+    {
+      "name": "Primofiore",
+      "wine_type": "sparkling",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Pecorello"
+        }
+      ],
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "formats_ml": [
+        750
+      ],
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_months": 2,
+      "sparkling_method": "tank",
+      "dosage": "brut",
+      "aging_vessels": [
+        "autoclave"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_primofiore.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_primofiore.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_primofiore.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_primofiore.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_primofiore.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_primofiore.pdf"
+        },
+        "sparkling_method": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_primofiore.pdf"
+        },
+        "dosage": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_primofiore.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_primofiore.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinaenotria.it/wp-content/uploads/2024/11/Enotria_primofiore.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "sparkling",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Spumante brut di Pecorello rifermentato in autoclave. Mela e agrumi, bollicina vivace, secco e fresco, buono con i fritti.",
+        "serving_temp_min": 4,
+        "serving_temp_max": 6,
+        "glass_type": "flute",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "nota di lievito"
+        }
+      ]
+    }
+  ]
+}

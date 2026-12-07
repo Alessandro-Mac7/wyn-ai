@@ -2,6 +2,8 @@
 // WYN - Wine registry types
 // Mirrors supabase/migrations/010_wine_registry.sql.
 // Definitions of scales and vocabularies: docs/WINE-METHOD.md
+// Each closed vocabulary is a const list with its type derived from it, so
+// code that checks incoming data reads the same list the types use.
 // ============================================
 
 import type { WineType } from './index'
@@ -12,45 +14,64 @@ export type Scale5 = 1 | 2 | 3 | 4 | 5
 export type Scale3 = 1 | 2 | 3
 
 export type LabelStatus = 'draft' | 'enriched' | 'verified'
-export type ProducerType = 'estate' | 'buys_grapes' | 'cooperative' | 'negociant'
-export type Climate = 'continental' | 'mediterranean' | 'alpine' | 'maritime'
-export type Farming =
-  | 'conventional'
-  | 'integrated'
-  | 'organic_certified'
-  | 'biodynamic_certified'
-export type Oak = 'none' | 'large_cask' | 'tonneau' | 'barrique' | 'mixed'
-export type OakToast = 'light' | 'medium' | 'heavy'
-export type Malolactic = 'full' | 'partial' | 'none'
-export type Sulfites = 'added' | 'reduced' | 'none_added'
-export type SparklingMethod = 'classic' | 'tank' | 'ancestral'
-export type Dosage =
-  | 'pas_dose'
-  | 'extra_brut'
-  | 'brut'
-  | 'extra_dry'
-  | 'dry'
-  | 'demi_sec'
-  | 'sweet'
+export const PRODUCER_TYPES = ['estate', 'buys_grapes', 'cooperative', 'negociant'] as const
+export type ProducerType = (typeof PRODUCER_TYPES)[number]
+export const CLIMATES = ['continental', 'mediterranean', 'alpine', 'maritime'] as const
+export type Climate = (typeof CLIMATES)[number]
+export const FARMINGS = [
+  'conventional',
+  'integrated',
+  'organic_certified',
+  'biodynamic_certified',
+] as const
+export type Farming = (typeof FARMINGS)[number]
+export const OAKS = ['none', 'large_cask', 'tonneau', 'barrique', 'mixed'] as const
+export type Oak = (typeof OAKS)[number]
+export const OAK_TOASTS = ['light', 'medium', 'heavy'] as const
+export type OakToast = (typeof OAK_TOASTS)[number]
+export const MALOLACTICS = ['full', 'partial', 'none'] as const
+export type Malolactic = (typeof MALOLACTICS)[number]
+export const SULFITES = ['added', 'reduced', 'none_added'] as const
+export type Sulfites = (typeof SULFITES)[number]
+export const SPARKLING_METHODS = ['classic', 'tank', 'ancestral'] as const
+export type SparklingMethod = (typeof SPARKLING_METHODS)[number]
+export const DOSAGES = [
+  'pas_dose',
+  'extra_brut',
+  'brut',
+  'extra_dry',
+  'dry',
+  'demi_sec',
+  'sweet',
+] as const
+export type Dosage = (typeof DOSAGES)[number]
 
-export type WineColor =
-  | 'greenish'
-  | 'straw'
-  | 'golden'
-  | 'amber'
-  | 'pale_rose'
-  | 'cherry_rose'
-  | 'deep_rose'
-  | 'purple'
-  | 'ruby'
-  | 'garnet'
-  | 'tawny'
-export type TanninQuality = 'green' | 'rough' | 'dense' | 'polished' | 'silky'
-export type Effervescence = 'still' | 'lively' | 'semi_sparkling' | 'sparkling'
-export type BalanceLeaning = 'hardness' | 'softness' | 'none'
-export type AgingPotential = 'drink_now' | 'y3_5' | 'y5_10' | 'y10_plus'
-export type GlassType = 'flute' | 'tulip' | 'white' | 'large_red' | 'balloon' | 'dessert'
-export type Opening = 'none' | 'open_ahead' | 'aerate' | 'decant_sediment'
+export const WINE_COLORS = [
+  'greenish',
+  'straw',
+  'golden',
+  'amber',
+  'pale_rose',
+  'cherry_rose',
+  'deep_rose',
+  'purple',
+  'ruby',
+  'garnet',
+  'tawny',
+] as const
+export type WineColor = (typeof WINE_COLORS)[number]
+export const TANNIN_QUALITIES = ['green', 'rough', 'dense', 'polished', 'silky'] as const
+export type TanninQuality = (typeof TANNIN_QUALITIES)[number]
+export const EFFERVESCENCES = ['still', 'lively', 'semi_sparkling', 'sparkling'] as const
+export type Effervescence = (typeof EFFERVESCENCES)[number]
+export const BALANCE_LEANINGS = ['hardness', 'softness', 'none'] as const
+export type BalanceLeaning = (typeof BALANCE_LEANINGS)[number]
+export const AGING_POTENTIALS = ['drink_now', 'y3_5', 'y5_10', 'y10_plus'] as const
+export type AgingPotential = (typeof AGING_POTENTIALS)[number]
+export const GLASS_TYPES = ['flute', 'tulip', 'white', 'large_red', 'balloon', 'dessert'] as const
+export type GlassType = (typeof GLASS_TYPES)[number]
+export const OPENINGS = ['none', 'open_ahead', 'aerate', 'decant_sediment'] as const
+export type Opening = (typeof OPENINGS)[number]
 
 export const AROMA_FAMILIES = [
   'red_fruit',
@@ -78,7 +99,8 @@ export const AROMA_FAMILIES = [
   'oxidative',
 ] as const
 export type AromaFamily = (typeof AROMA_FAMILIES)[number]
-export type AromaOrigin = 'primary' | 'secondary' | 'tertiary'
+export const AROMA_ORIGINS = ['primary', 'secondary', 'tertiary'] as const
+export type AromaOrigin = (typeof AROMA_ORIGINS)[number]
 
 /** The ten palate scales the pairing engine reads. */
 export const PALATE_SCALES = [
@@ -334,14 +356,16 @@ export type SourcedEntity =
   | 'aroma'
   | 'vintage'
 
-export type SourceType =
-  | 'producer_sheet'
-  | 'producer_direct'
-  | 'production_rules'
-  | 'consortium'
-  | 'label_text'
-  | 'model_inference'
-  | 'human'
+export const SOURCE_TYPES = [
+  'producer_sheet',
+  'producer_direct',
+  'production_rules',
+  'consortium',
+  'label_text',
+  'model_inference',
+  'human',
+] as const
+export type SourceType = (typeof SOURCE_TYPES)[number]
 
 export interface FieldSource {
   id: string

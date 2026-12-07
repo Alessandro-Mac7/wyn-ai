@@ -1,0 +1,665 @@
+{
+  "producer": {
+    "name": "Ceratti Pasquale",
+    "slug": "ceratti-pasquale",
+    "region": "Calabria",
+    "province": "RC",
+    "municipality": "Casignana",
+    "website": "https://ceratti.it/",
+    "history": "Azienda fondata nei primi anni del Novecento e ampliata da Umberto Ceratti, poi dal figlio Pasquale e dal nipote Umberto. Si trova sulla costa ionica, con vigne in collina."
+  },
+  "producer_sources": {
+    "region": "https://ceratti.it/",
+    "province": "https://ceratti.it/",
+    "municipality": "https://ceratti.it/",
+    "website": "https://ceratti.it/",
+    "history": "https://ceratti.it/"
+  },
+  "labels": [
+    {
+      "name": "Greco di Bianco Passito Barriques",
+      "wine_type": "dessert",
+      "denomination": "greco-di-bianco",
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "barrique"
+      ],
+      "oak": "barrique",
+      "yield_q_ha": 90,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/greco-di-bianco-dop-passito-affinamento-barriques-etichetta-nera/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/greco-di-bianco-dop-passito-affinamento-barriques-etichetta-nera/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/greco-di-bianco-dop-passito-affinamento-barriques-etichetta-nera/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/greco-di-bianco-dop-passito-affinamento-barriques-etichetta-nera/"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 4,
+        "alcohol": 5,
+        "softness": 5,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Passito di Greco di Bianco con barrique: albicocca candita e fiori d'arancio. Morbido, caldo, vellutato, di lungo finale.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "dessert",
+        "opening": "none",
+        "meal_stages": [
+          "dessert",
+          "meditation"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "albicocca"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori d'arancio"
+        },
+        {
+          "family": "ethereal",
+          "origin": "tertiary",
+          "descriptor": "note eteree"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie dolci"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "tertiary",
+          "descriptor": "miele"
+        }
+      ]
+    },
+    {
+      "name": "Greco di Bianco Passito Acciaio",
+      "wine_type": "dessert",
+      "denomination": "greco-di-bianco",
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "yield_q_ha": 90,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/greco-di-bianco-dop-passito-affinamento-acciaio-etichetta-chiara/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/greco-di-bianco-dop-passito-affinamento-acciaio-etichetta-chiara/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/greco-di-bianco-dop-passito-affinamento-acciaio-etichetta-chiara/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/greco-di-bianco-dop-passito-affinamento-acciaio-etichetta-chiara/"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 4,
+        "alcohol": 5,
+        "softness": 5,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Passito in acciaio, più diretto: fiori d'arancio, miele e fico secco. Morbido, caldo, equilibrato tra dolcezza e acidità.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "dessert",
+        "opening": "none",
+        "meal_stages": [
+          "dessert",
+          "meditation"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori d'arancio"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "tertiary",
+          "descriptor": "miele"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "fico secco"
+        },
+        {
+          "family": "ethereal",
+          "origin": "tertiary",
+          "descriptor": "note eteree"
+        }
+      ]
+    },
+    {
+      "name": "Mantonico Passito Acciaio",
+      "wine_type": "dessert",
+      "denomination": "locride",
+      "grape_varieties": [
+        {
+          "name": "Mantonico",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "yield_q_ha": 90,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/mantonico-igp-locride-passito-affinamento-acciaio-etichetta-chiara/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/mantonico-igp-locride-passito-affinamento-acciaio-etichetta-chiara/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/mantonico-igp-locride-passito-affinamento-acciaio-etichetta-chiara/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/mantonico-igp-locride-passito-affinamento-acciaio-etichetta-chiara/"
+        }
+      },
+      "profile": {
+        "color": "amber",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 4,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 4,
+        "tannin": 2,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Passito ambrato dal profumo di agrumi e mandorla tostata. Dolce ma fermo, con una punta tannica.",
+        "serving_temp_min": 11,
+        "serving_temp_max": 12,
+        "glass_type": "dessert",
+        "opening": "none",
+        "meal_stages": [
+          "dessert",
+          "meditation"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "mandorla tostata"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "tertiary",
+          "descriptor": "miele"
+        }
+      ]
+    },
+    {
+      "name": "Mantonico Passito Barriques",
+      "wine_type": "dessert",
+      "denomination": "locride",
+      "grape_varieties": [
+        {
+          "name": "Mantonico",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "barrique"
+      ],
+      "oak": "barrique",
+      "yield_q_ha": 90,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/mantonico-igp-locride-passito-affinamento-barriques-etichetta-nera/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/mantonico-igp-locride-passito-affinamento-barriques-etichetta-nera/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/mantonico-igp-locride-passito-affinamento-barriques-etichetta-nera/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/mantonico-igp-locride-passito-affinamento-barriques-etichetta-nera/"
+        }
+      },
+      "profile": {
+        "color": "amber",
+        "color_intensity": 5,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 4,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 2,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 5,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Passito ambrato con agrumi e note balsamiche, più profondo per la barrique. Dolce ma fermo, con tannino percepibile.",
+        "serving_temp_min": 11,
+        "serving_temp_max": 12,
+        "glass_type": "dessert",
+        "opening": "none",
+        "meal_stages": [
+          "dessert",
+          "meditation"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "note balsamiche"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie dolci"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "tertiary",
+          "descriptor": "miele"
+        }
+      ]
+    },
+    {
+      "name": "Rùdina Rosso",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Nerello Calabrese",
+          "percent": 100
+        }
+      ],
+      "yield_q_ha": 80,
+      "maceration_days": 10,
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/rudina-igt-calabria-rosso/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/rudina-igt-calabria-rosso/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/rudina-igt-calabria-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/rudina-igt-calabria-rosso/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/rudina-igt-calabria-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Nerello Calabrese morbido, speziato e floreale con mora e ciliegia. Elegante, di buona struttura.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        }
+      ]
+    },
+    {
+      "name": "Rùdina Bianco",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco",
+          "percent": 100
+        }
+      ],
+      "yield_q_ha": 90,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/rudina-igt-calabria-bianco/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/rudina-igt-calabria-bianco/"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Greco bianco dorato e di corpo: ginestra, prugna, frutta esotica e un fondo minerale. Morbido, caldo, con buona freschezza.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "ginestra"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        },
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "frutta esotica"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota minerale"
+        }
+      ]
+    },
+    {
+      "name": "Efebo Rosato",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "yield_q_ha": 70,
+      "sources": {
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/efebo-rosato-calabria-igp/"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato fresco e morbido con petali di rosa e scorza d'arancia. Finale lungo, buono con il pesce.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "petali di rosa"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "scorza d'arancia"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta fresca"
+        }
+      ]
+    },
+    {
+      "name": "Palazzi Rosso",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Nerello Calabrese",
+          "percent": 100
+        }
+      ],
+      "yield_q_ha": 90,
+      "maceration_days": 10,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/palazzi-igt-calabria-rosso/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/palazzi-igt-calabria-rosso/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://ceratti.it/prodotto/palazzi-igt-calabria-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Nerello Calabrese ricco e morbido, con spezie e amarena. Elegante e intenso.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 16,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        }
+      ]
+    }
+  ]
+}

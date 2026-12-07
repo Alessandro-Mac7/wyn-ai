@@ -1,0 +1,1469 @@
+{
+  "producer": {
+    "name": "Statti",
+    "slug": "statti",
+    "region": "Calabria",
+    "province": "CZ",
+    "municipality": "Lamezia Terme",
+    "website": "https://www.statti.com",
+    "hectares": 100,
+    "history": "La famiglia dei Baroni Statti vive dal 1700 sulla stessa tenuta di circa cinquecento ettari a Lamezia Terme. Oggi la guidano Alberto e Antonio Statti, puntando sui vitigni autoctoni calabresi."
+  },
+  "producer_sources": {
+    "region": "https://www.statti.com/contatti/",
+    "province": "https://www.statti.com/vini/",
+    "municipality": "https://www.statti.com/vini/",
+    "website": "https://www.statti.com/",
+    "hectares": "https://www.statti.com/azienda/",
+    "history": "https://www.statti.com/azienda/"
+  },
+  "labels": [
+    {
+      "name": "Ferdinando 1938 Brut",
+      "wine_type": "sparkling",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Greco"
+        }
+      ],
+      "sparkling_method": "classic",
+      "dosage": "brut",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/ferdinando-1938-brut/"
+        },
+        "sparkling_method": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/ferdinando-1938-brut/"
+        },
+        "dosage": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/ferdinando-1938-brut/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 2,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "sparkling",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Metodo classico da uve Greco, brut: bollicina fine, agrumi e frutta bianca con una nota di crosta di pane. Secco, fresco e sapido.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "flute",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "cedro"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "crosta di pane"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        }
+      ]
+    },
+    {
+      "name": "Ferdinando 1938 Rosé",
+      "wine_type": "sparkling",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "sparkling_method": "classic",
+      "dosage": "brut",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/ferdinando-1938-rose/"
+        },
+        "sparkling_method": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/ferdinando-1938-rose/"
+        },
+        "dosage": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/ferdinando-1938-rose/"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "sparkling",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Metodo classico rosé da Greco nero, brut: rosa antico con riflessi ramati, frutta rossa e fiori, perlage fine e sorso armonico.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "flute",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ribes"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "lievito"
+        }
+      ]
+    },
+    {
+      "name": "Rosè",
+      "wine_type": "sparkling",
+      "denomination": null,
+      "sources": {},
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "semi_sparkling",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato frizzante fresco e leggero: fragoline di bosco, melograno e petali di rosa, sorso armonioso e piacevolmente persistente.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragolina di bosco"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "melograno"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "petali di rosa"
+        }
+      ]
+    },
+    {
+      "name": "Bluette",
+      "wine_type": "sparkling",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Chardonnay"
+        }
+      ],
+      "fermentation_vessels": [
+        "acciaio inox"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/bluette/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/bluette/"
+        }
+      },
+      "profile": {
+        "color": "greenish",
+        "color_intensity": 1,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 2,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "semi_sparkling",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco frizzante vivace, giallo chiaro con riflessi verdi: pesca bianca e sorso fresco e leggero, da bere giovane.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca bianca"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        }
+      ]
+    },
+    {
+      "name": "Nosside",
+      "wine_type": "dessert",
+      "denomination": "lamezia",
+      "grape_varieties": [
+        {
+          "name": "Greco"
+        }
+      ],
+      "mentions": [
+        "passito"
+      ],
+      "grape_drying": "on_vine",
+      "fermentation_vessels": [
+        "acciaio inox"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/nosside/"
+        },
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/nosside/"
+        },
+        "grape_drying": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/nosside/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/nosside/"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 4,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Passito di Greco appassito in pianta: oro brillante, albicocca secca, marmellata di agrumi e miele. Dolce ma sostenuto da una buona acidità.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "dessert",
+        "opening": "none",
+        "meal_stages": [
+          "dessert",
+          "meditation"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "albicocca disidratata"
+        },
+        {
+          "family": "cooked_fruit",
+          "origin": "tertiary",
+          "descriptor": "marmellata di agrumi"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "tertiary",
+          "descriptor": "miele"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "frutta secca"
+        }
+      ]
+    },
+    {
+      "name": "Batasarro",
+      "wine_type": "red",
+      "denomination": "lamezia",
+      "mentions": [
+        "riserva"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        }
+      ],
+      "maceration_days": 15,
+      "oak": "large_cask",
+      "aging_vessels": [
+        "botti di rovere da 30 hl"
+      ],
+      "aging_months": 18,
+      "bottle_aging_months": 12,
+      "sources": {
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/batasarro/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/batasarro/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/batasarro/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/batasarro/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/batasarro/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/batasarro/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/batasarro/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Riserva di Gaglioppo con quindici giorni di macerazione, diciotto mesi in botte grande e un anno in bottiglia: frutta rossa matura, spezie e tabacco, tannino fitto.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia matura"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie dolci"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        }
+      ]
+    },
+    {
+      "name": "Arvino",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco"
+        }
+      ],
+      "maceration_days": 15,
+      "oak": "large_cask",
+      "aging_vessels": [
+        "botti di rovere da 30 hl"
+      ],
+      "aging_months": 18,
+      "bottle_aging_months": 12,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/arvino/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/arvino/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/arvino/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/arvino/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/arvino/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/arvino/"
+        }
+      },
+      "profile": {
+        "color": "purple",
+        "color_intensity": 5,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 5,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Magliocco di struttura imponente e colore fitto, diciotto mesi in botte grande e un anno in bottiglia: frutta nera, spezie e note tostate, sorso ricco e tannico.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "cuoio"
+        }
+      ]
+    },
+    {
+      "name": "Cauro",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "maceration_days": 15,
+      "fermentation_vessels": [
+        "acciaio da 150 hl"
+      ],
+      "oak": "mixed",
+      "aging_vessels": [
+        "barriques di rovere francese",
+        "botti da 30 hl"
+      ],
+      "aging_months": 12,
+      "sources": {
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/cauro/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/cauro/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/cauro/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/cauro/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/cauro/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Rosso da uve internazionali con dodici mesi tra barriques francesi e botti grandi: frutta nera, vaniglia e spezie, equilibrato, elegante e persistente.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "cassis"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "tostatura"
+        },
+        {
+          "family": "herbaceous",
+          "origin": "primary",
+          "descriptor": "peperone"
+        }
+      ]
+    },
+    {
+      "name": "Mantonico",
+      "wine_type": "white",
+      "denomination": "lamezia",
+      "grape_varieties": [
+        {
+          "name": "Mantonico"
+        }
+      ],
+      "fermentation_vessels": [
+        "botti di acacia da 30 hl"
+      ],
+      "aging_vessels": [
+        "botti di acacia da 30 hl"
+      ],
+      "lees_months": 4,
+      "bottle_aging_months": 3,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/mantonico/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/mantonico/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/mantonico/"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/mantonico/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/mantonico/"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Mantonico fermentato e affinato in acacia sulle fecce nobili: frutto bianco maturo, fiori e una nota di legno dolce. Struttura quasi da rosso, con freschezza viva.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ],
+        "opening_minutes": 10
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "pera matura"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori di acacia"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "erbe aromatiche"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "fecce nobili"
+        }
+      ]
+    },
+    {
+      "name": "Gaglioppo",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        }
+      ],
+      "maceration_days": 7,
+      "aging_vessels": [
+        "acciaio inox"
+      ],
+      "aging_months": 3,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/gaglioppo/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/gaglioppo/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/gaglioppo/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/gaglioppo/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Gaglioppo in acciaio, giovane e fedele al frutto: ciliegia e fragola, acidità viva e tannino ancora evidente. Rosso di pronta beva.",
+        "serving_temp_min": 15,
+        "serving_temp_max": 17,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "first",
+          "main"
+        ],
+        "tannin_quality": "dense"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        }
+      ]
+    },
+    {
+      "name": "Greco",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Greco"
+        }
+      ],
+      "fermentation_vessels": [
+        "acciaio inox"
+      ],
+      "aging_vessels": [
+        "acciaio inox"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/greco/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/greco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/greco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Greco in acciaio, vinificato a temperatura controllata: frutta a polpa gialla e fiori bianchi, sorso asciutto, di buon corpo e piuttosto potente.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        }
+      ]
+    },
+    {
+      "name": "Greco Nero",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/greco-nero/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/greco-nero/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 2,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di Greco nero dopo breve macerazione a freddo in pressa: frutta rossa fresca e fiori, sorso fresco e di media struttura.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "lampone"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        }
+      ]
+    },
+    {
+      "name": "Lamezia Rosso",
+      "wine_type": "red",
+      "denomination": "lamezia",
+      "maceration_days": 10,
+      "aging_vessels": [
+        "acciaio inox"
+      ],
+      "aging_months": 3,
+      "sources": {
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/lamezia-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/lamezia-rosso/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/lamezia-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso da vitigni autoctoni, dieci giorni di macerazione e tre mesi in acciaio: colore vivo, frutta rossa giovane, tannino medio. Beva quotidiana.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "first",
+          "main"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        }
+      ]
+    },
+    {
+      "name": "Lamezia Bianco",
+      "wine_type": "white",
+      "denomination": "lamezia",
+      "fermentation_vessels": [
+        "acciaio inox"
+      ],
+      "aging_vessels": [
+        "acciaio inox"
+      ],
+      "sources": {
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/lamezia-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/lamezia-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco da vitigni autoctoni, in acciaio: giovane e fresco, con frutta bianca e fiori, sorso asciutto.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Lamezia Rosato",
+      "wine_type": "rose",
+      "denomination": "lamezia",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Magliocco"
+        },
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "fermentation_vessels": [
+        "acciaio inox"
+      ],
+      "aging_vessels": [
+        "acciaio inox"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/lamezia-rosato/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/lamezia-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/lamezia-rosato/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 2,
+        "sapidity": 4,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato da Gaglioppo, Magliocco e Greco nero, color buccia di cipolla: sorso fresco, sapido e di buona struttura.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "salmastro"
+        }
+      ]
+    },
+    {
+      "name": "Gelsi Rosso",
+      "wine_type": "red",
+      "denomination": null,
+      "maceration_days": 7,
+      "aging_vessels": [
+        "acciaio inox"
+      ],
+      "aging_months": 3,
+      "sources": {
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/gelsi-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/gelsi-rosso/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/gelsi-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "softness",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosso da uve internazionali, una settimana di macerazione e tre mesi in acciaio: frutta rossa e nera matura, morbido e di pronta beva.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "first",
+          "main"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        }
+      ]
+    },
+    {
+      "name": "Gelsi Bianco",
+      "wine_type": "white",
+      "denomination": null,
+      "fermentation_vessels": [
+        "acciaio inox"
+      ],
+      "aging_vessels": [
+        "acciaio inox"
+      ],
+      "sources": {
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/gelsi-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/gelsi-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco da uve internazionali, tutto in acciaio: fruttato e floreale, sorso asciutto e di corpo medio.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Gelsi Rosato",
+      "wine_type": "rose",
+      "denomination": null,
+      "fermentation_vessels": [
+        "acciaio inox"
+      ],
+      "aging_vessels": [
+        "acciaio inox"
+      ],
+      "sources": {
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/gelsi-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.statti.com/vino/gelsi-rosato/"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato da uve internazionali, breve macerazione a freddo in pressa e acciaio: fragola e fiori, fresco e leggero.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "pompelmo rosa"
+        }
+      ]
+    }
+  ]
+}

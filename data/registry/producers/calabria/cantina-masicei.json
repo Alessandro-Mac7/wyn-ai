@@ -1,0 +1,1128 @@
+{
+  "producer": {
+    "name": "Cantina Masicei",
+    "province": "VV",
+    "municipality": "Drapia",
+    "website": "https://www.cantinamasicei.it",
+    "history": "Cosmo Rombolà e la sua famiglia hanno creduto nelle potenzialità del territorio di Brattirò e nei vitigni autoctoni, e ne hanno fatto una cantina di riferimento per la zona di Capo Vaticano e Tropea. La vite è condotta con tecniche biologiche e vendemmia a mano.",
+    "slug": "cantina-masicei",
+    "region": "Calabria"
+  },
+  "producer_sources": {
+    "province": "https://www.cantinamasicei.it/azienda/",
+    "municipality": "https://www.cantinamasicei.it/azienda/",
+    "website": "https://www.cantinamasicei.it/",
+    "history": "https://www.cantinamasicei.it/azienda/",
+    "region": "https://www.cantinamasicei.it/azienda/"
+  },
+  "labels": [
+    {
+      "name": "Kalibrio",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco",
+          "percent": 70
+        },
+        {
+          "name": "Sangiovese",
+          "percent": 30
+        }
+      ],
+      "yield_q_ha": 70,
+      "yeast": "indigenous",
+      "maceration_days": 6,
+      "malolactic": "full",
+      "aging_months": 12,
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "bottle_aging_months": 10,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kalibrio.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kalibrio.pdf"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kalibrio.pdf"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kalibrio.pdf"
+        },
+        "malolactic": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kalibrio.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kalibrio.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kalibrio.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kalibrio.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kalibrio.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Magliocco e Sangiovese in acciaio, senza legno: marasca e frutta rossa quasi in confettura, fresco e tondo con tannino medio.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "first",
+          "main"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 15
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti rossi"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "marasca"
+        },
+        {
+          "family": "cooked_fruit",
+          "origin": "tertiary",
+          "descriptor": "confettura"
+        }
+      ]
+    },
+    {
+      "name": "Kannata",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco",
+          "percent": 70
+        },
+        {
+          "name": "Cabernet Sauvignon",
+          "percent": 20
+        },
+        {
+          "name": "Sangiovese",
+          "percent": 10
+        }
+      ],
+      "yield_q_ha": 60,
+      "yeast": "indigenous",
+      "malolactic": "full",
+      "aging_months": 20,
+      "aging_vessels": [
+        "steel",
+        "wood"
+      ],
+      "bottle_aging_months": 6,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kannata.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kannata.pdf"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kannata.pdf"
+        },
+        "malolactic": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kannata.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kannata.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kannata.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/kannata.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Magliocco con Cabernet e Sangiovese, otto mesi in legno: vaniglia, frutti rossi e spezie, morbido e vellutato.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti rossi"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti neri"
+        }
+      ]
+    },
+    {
+      "name": "Masicei",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco",
+          "percent": 50
+        },
+        {
+          "name": "Mangiaguerra (Greco nero)",
+          "percent": 50
+        }
+      ],
+      "yield_q_ha": 40,
+      "yeast": "indigenous",
+      "maceration_days": 14,
+      "malolactic": "full",
+      "aging_months": 18,
+      "aging_vessels": [
+        "tonneau"
+      ],
+      "oak": "tonneau",
+      "bottle_aging_months": 10,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/masicei.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/masicei.pdf"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/masicei.pdf"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/masicei.pdf"
+        },
+        "malolactic": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/masicei.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/masicei.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/masicei.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/masicei.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2026/02/masicei.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 5,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 5,
+        "flavor_intensity": 5,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Magliocco e Mangiaguerra con quattordici giorni di macerazione e diciotto mesi in tonneau: severo, pieno e caldo, con vaniglia e spezie.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 45
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti neri maturi"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti rossi"
+        }
+      ]
+    },
+    {
+      "name": "Rifriscu",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco canino",
+          "percent": 80
+        },
+        {
+          "name": "Syrah",
+          "percent": 20
+        }
+      ],
+      "yield_q_ha": 60,
+      "yeast": "indigenous",
+      "aging_months": 4,
+      "aging_vessels": [
+        "steel"
+      ],
+      "lees_months": 4,
+      "batonnage": true,
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rifriscu.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rifriscu.pdf"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rifriscu.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rifriscu.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rifriscu.pdf"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rifriscu.pdf"
+        },
+        "batonnage": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rifriscu.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rifriscu.pdf"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di Magliocco canino e Syrah, quattro mesi sulle fecce fini: agrumi e rosa selvatica, acidità viva e finale minerale.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa selvatica"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti rossi"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota minerale"
+        }
+      ]
+    },
+    {
+      "name": "Raya",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Chardonnay",
+          "percent": 50
+        },
+        {
+          "name": "Malvasia",
+          "percent": 50
+        }
+      ],
+      "yield_q_ha": 50,
+      "yeast": "indigenous",
+      "aging_months": 6,
+      "aging_vessels": [
+        "steel"
+      ],
+      "lees_months": 6,
+      "batonnage": true,
+      "bottle_aging_months": 3,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/raya.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/raya.pdf"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/raya.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/raya.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/raya.pdf"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/raya.pdf"
+        },
+        "batonnage": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/raya.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/raya.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Chardonnay e Malvasia sulle fecce fini con batonnage: ananas e banana al naso, fresco, rotondo e armonico.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "ananas"
+        },
+        {
+          "family": "fermentative",
+          "origin": "secondary",
+          "descriptor": "banana"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "fecce fini"
+        }
+      ]
+    },
+    {
+      "name": "Ruggia",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Zibibbo",
+          "percent": 100
+        }
+      ],
+      "yield_q_ha": 45,
+      "yeast": "indigenous",
+      "malolactic": "full",
+      "aging_months": 6,
+      "aging_vessels": [
+        "steel"
+      ],
+      "lees_months": 6,
+      "batonnage": true,
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/ruggia.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/ruggia.pdf"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/ruggia.pdf"
+        },
+        "malolactic": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/ruggia.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/ruggia.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/ruggia.pdf"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/ruggia.pdf"
+        },
+        "batonnage": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/ruggia.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/ruggia.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Zibibbo secco, con macerazione a freddo sulle bucce: tiglio, litchi e albicocca, sapido e persistente.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "tiglio"
+        },
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "litchi"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "albicocca"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "fecce fini"
+        }
+      ]
+    },
+    {
+      "name": "Malarazza",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco canino",
+          "percent": 100
+        }
+      ],
+      "yield_q_ha": 50,
+      "yeast": "indigenous",
+      "aging_months": 8,
+      "aging_vessels": [
+        "steel"
+      ],
+      "bottle_aging_months": 12,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/malarazza.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/malarazza.pdf"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/malarazza.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/malarazza.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/malarazza.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/malarazza.pdf"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato da uve sovramature di Magliocco canino: colore corallo intenso, agrumi e fiori, morbido con acidità e mineralità sul finale.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti rossi"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota minerale"
+        }
+      ]
+    },
+    {
+      "name": "Kalìa",
+      "wine_type": "dessert",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Zibibbo"
+        },
+        {
+          "name": "Malvasia"
+        }
+      ],
+      "yield_q_ha": 40,
+      "yeast": "indigenous",
+      "grape_drying": "on_vine",
+      "maceration_days": 3,
+      "skin_contact_white": true,
+      "malolactic": "full",
+      "aging_vessels": [
+        "steel",
+        "wood"
+      ],
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/kalia.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/kalia.pdf"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/kalia.pdf"
+        },
+        "grape_drying": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/kalia.pdf"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/kalia.pdf"
+        },
+        "skin_contact_white": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/kalia.pdf"
+        },
+        "malolactic": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/kalia.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/kalia.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/kalia.pdf"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 4,
+        "alcohol": 5,
+        "softness": 5,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Zibibbo e Malvasia appassiti sulla pianta: fieno, albicocca e miele d'acacia, caldo e armonico, dolce senza essere stucchevole.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 14,
+        "glass_type": "dessert",
+        "opening": "none",
+        "meal_stages": [
+          "dessert",
+          "cheese"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "albicocca"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "tertiary",
+          "descriptor": "miele d'acacia"
+        },
+        {
+          "family": "herbaceous",
+          "origin": "primary",
+          "descriptor": "fieno"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "frutta secca"
+        }
+      ]
+    },
+    {
+      "name": "Dorè",
+      "wine_type": "sparkling",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Zibibbo",
+          "percent": 100
+        }
+      ],
+      "yield_q_ha": 40,
+      "yeast": "indigenous",
+      "sparkling_method": "classic",
+      "dosage": "pas_dose",
+      "aging_months": 6,
+      "aging_vessels": [
+        "steel"
+      ],
+      "vinification_notes": "Rifermentazione in bottiglia e 18-24 mesi sui lieviti prima della sboccatura.",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/dore.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/dore.pdf"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/dore.pdf"
+        },
+        "sparkling_method": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/dore.pdf"
+        },
+        "dosage": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/dore.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/dore.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/dore.pdf"
+        },
+        "vinification_notes": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/dore.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "sparkling",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Zibibbo spumantizzato con metodo classico senza dosaggio: albicocca, miele e frutta bianca, perlage fine, tondo ma asciutto.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "flute",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "note aromatiche di moscato"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "albicocca"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "tertiary",
+          "descriptor": "miele"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta bianca"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "lieviti"
+        }
+      ]
+    },
+    {
+      "name": "Rafè",
+      "wine_type": "sparkling",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco canino",
+          "percent": 100
+        }
+      ],
+      "yield_q_ha": 45,
+      "yeast": "indigenous",
+      "sparkling_method": "classic",
+      "dosage": "pas_dose",
+      "aging_months": 6,
+      "aging_vessels": [
+        "steel"
+      ],
+      "vinification_notes": "Rifermentazione in bottiglia e 30-36 mesi sui lieviti prima della sboccatura.",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rafe.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rafe.pdf"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rafe.pdf"
+        },
+        "sparkling_method": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rafe.pdf"
+        },
+        "dosage": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rafe.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rafe.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rafe.pdf"
+        },
+        "vinification_notes": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinamasicei.it/wp-content/uploads/2023/09/rafe.pdf"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 2,
+        "acidity": 5,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "sparkling",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosato metodo classico da Magliocco canino, senza dosaggio: rosa canina, agrumi, melograno e crosta di pane, acido e minerale.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "flute",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa canina"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "melograno"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "crosta di pane"
+        }
+      ]
+    }
+  ]
+}

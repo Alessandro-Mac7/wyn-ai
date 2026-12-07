@@ -1,0 +1,972 @@
+{
+  "producer": {
+    "name": "Azienda Agricola Dell'Aquila",
+    "slug": "dell-aquila",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://lnx.vinidellaquila.it/",
+    "producer_type": "estate",
+    "hectares": 5,
+    "own_grapes_only": true,
+    "history": "Fondata nel 2001 da due fratelli, che hanno proseguito la tradizione agricola di padre e nonno. Coltivano a Cirò Marina vigneti di proprietà a Gaglioppo e Greco bianco, in parte in biologico.",
+    "region": "Calabria"
+  },
+  "producer_sources": {
+    "province": "https://lnx.vinidellaquila.it/",
+    "municipality": "https://lnx.vinidellaquila.it/",
+    "website": "https://lnx.vinidellaquila.it/",
+    "producer_type": "https://lnx.vinidellaquila.it/i-vigneti/",
+    "hectares": "https://lnx.vinidellaquila.it/i-vigneti/",
+    "own_grapes_only": "https://lnx.vinidellaquila.it/i-vigneti/",
+    "history": "https://lnx.vinidellaquila.it/",
+    "region": "https://lnx.vinidellaquila.it/"
+  },
+  "labels": [
+    {
+      "name": "Frandina",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 100
+        }
+      ],
+      "vineyard_name": "Russomanno",
+      "soil": [
+        "argilloso",
+        "medio impasto"
+      ],
+      "altitude_min_m": 0,
+      "altitude_max_m": 200,
+      "training_system": "cordone speronato",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "yield_q_ha": 70,
+      "farming": "organic_certified",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/Scheda-tecnica-Frandina.pdf"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/Scheda-tecnica-Frandina.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/Scheda-tecnica-Frandina.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/Scheda-tecnica-Frandina.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/Scheda-tecnica-Frandina.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/Scheda-tecnica-Frandina.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/Scheda-tecnica-Frandina.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/Scheda-tecnica-Frandina.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/Scheda-tecnica-Frandina.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/Scheda-tecnica-Frandina.pdf"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/i-vigneti/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Greco bianco in acciaio sulle fecce fini, fresco e sapido. Frutta bianca e agrumi, beva pulita adatta a pesce e primi leggeri.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "cedro"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca bianca"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota salmastra"
+        }
+      ]
+    },
+    {
+      "name": "Rosèmanno",
+      "wine_type": "rose",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "vineyard_name": "Russomanno",
+      "soil": [
+        "medio impasto"
+      ],
+      "altitude_min_m": 0,
+      "altitude_max_m": 200,
+      "training_system": "cordone speronato",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "yield_q_ha": 70,
+      "farming": "organic_certified",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Rosemanno.pdf"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Rosemanno.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Rosemanno.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Rosemanno.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Rosemanno.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Rosemanno.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Rosemanno.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Rosemanno.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Rosemanno.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Rosemanno.pdf"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/i-vigneti/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di Gaglioppo dopo poche ore di macerazione, con fragola e ciliegia. Fresco e di buon corpo, regge salumi e piatti di pesce saporiti.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "scorza di arancia"
+        }
+      ]
+    },
+    {
+      "name": "Salvogaro",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "vineyard_name": "Russomanno",
+      "soil": [
+        "argilloso",
+        "medio impasto"
+      ],
+      "altitude_min_m": 0,
+      "altitude_max_m": 200,
+      "training_system": "cordone speronato",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "yield_q_ha": 65,
+      "aging_months": 12,
+      "farming": "organic_certified",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-salvogaro.pdf"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-salvogaro.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-salvogaro.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-salvogaro.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-salvogaro.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-salvogaro.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-salvogaro.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-salvogaro.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-salvogaro.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-salvogaro.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-salvogaro.pdf"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/i-vigneti/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Gaglioppo giovane maturato solo in acciaio, con ciliegia e spezie. Acidita e tannino decisi, da piatti di carne con un po di grasso.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "rough",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        }
+      ]
+    },
+    {
+      "name": "Mortilla",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "vineyard_name": "Mortilla",
+      "soil": [
+        "argilloso"
+      ],
+      "altitude_min_m": 200,
+      "altitude_max_m": 200,
+      "training_system": "cordone speronato",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "yield_q_ha": 50,
+      "maceration_days": 6,
+      "yeast": "indigenous",
+      "farming": "organic_certified",
+      "exposure": "Est",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-mortilla.pdf"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-mortilla.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-mortilla.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-mortilla.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-mortilla.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-mortilla.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-mortilla.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-mortilla.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-mortilla.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-mortilla.pdf"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-mortilla.pdf"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-mortilla.pdf"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/i-vigneti/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/i-vigneti/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo di collina fermentato con lieviti propri e maturato circa un anno e mezzo in acciaio. Frutta rossa e speziata, tannino fitto e finale lungo.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        },
+        {
+          "family": "earthy",
+          "origin": "tertiary",
+          "descriptor": "sottobosco"
+        }
+      ]
+    },
+    {
+      "name": "Gemme",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "vineyard_name": "Fego",
+      "soil": [
+        "argilloso"
+      ],
+      "altitude_min_m": 0,
+      "altitude_max_m": 0,
+      "training_system": "palmetta",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "yield_q_ha": 60,
+      "vine_age_years": 50,
+      "maceration_days": 7,
+      "yeast": "indigenous",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-Gemme2.pdf"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-Gemme2.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-Gemme2.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-Gemme2.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-Gemme2.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-Gemme2.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-Gemme2.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-Gemme2.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-Gemme2.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-Gemme2.pdf"
+        },
+        "vine_age_years": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-Gemme2.pdf"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-Gemme2.pdf"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-Gemme2.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo da una vigna di cinquanta anni, fermentato spontaneamente e affinato a lungo in acciaio. Frutta rossa matura, tannino levigato e bocca elegante.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "prugna rossa"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa appassita"
+        },
+        {
+          "family": "earthy",
+          "origin": "tertiary",
+          "descriptor": "sottobosco"
+        }
+      ]
+    },
+    {
+      "name": "Piana delle Grazie",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "vineyard_name": "Madonna delle Grazie",
+      "soil": [
+        "argilloso"
+      ],
+      "altitude_min_m": 0,
+      "altitude_max_m": 100,
+      "training_system": "cordone speronato",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "aging_months": 18,
+      "maceration_days": 30,
+      "mentions": [
+        "superiore"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Piana-Delle-Grazie.pdf"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Piana-Delle-Grazie.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Piana-Delle-Grazie.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Piana-Delle-Grazie.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Piana-Delle-Grazie.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Piana-Delle-Grazie.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Piana-Delle-Grazie.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Piana-Delle-Grazie.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Piana-Delle-Grazie.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Piana-Delle-Grazie.pdf"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Piana-Delle-Grazie.pdf"
+        },
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2021/10/scheda-tecnica-Piana-Delle-Grazie.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 5,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo con macerazione di un mese e diciotto mesi in acciaio. Ciliegia matura e spezie, tannino fitto e struttura piena che chiede carne o formaggi stagionati.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 45
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        }
+      ]
+    },
+    {
+      "name": "Riserva",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "vineyard_name": "Vecchio Mulino",
+      "soil": [
+        "medio impasto"
+      ],
+      "altitude_min_m": 50,
+      "altitude_max_m": 50,
+      "training_system": "cordone speronato",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "yield_q_ha": 40,
+      "aging_months": 24,
+      "bottle_aging_months": 36,
+      "yeast": "indigenous",
+      "mentions": [
+        "superiore",
+        "riserva"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        },
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://lnx.vinidellaquila.it/wp-content/uploads/2024/07/Scheda-tecnica-RISERVA.pdf"
+        }
+      },
+      "profile": {
+        "color": "garnet",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 4,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Gaglioppo di bassa resa, due anni in acciaio e tre in bottiglia. Frutta rossa matura, spezie e tabacco, tannino ormai levigato e finale molto lungo.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 45
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia sotto spirito"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        },
+        {
+          "family": "earthy",
+          "origin": "tertiary",
+          "descriptor": "sottobosco"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "fico secco"
+        }
+      ]
+    }
+  ]
+}

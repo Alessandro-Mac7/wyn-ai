@@ -1,0 +1,565 @@
+{
+  "producer": {
+    "name": "Odoardi",
+    "slug": "odoardi",
+    "region": "Calabria",
+    "province": "CZ",
+    "municipality": "Nocera Terinese",
+    "website": "https://www.cantineodoardi.it",
+    "hectares": 55,
+    "history": "La famiglia Odoardi fa risalire la propria storia al 1480, nel territorio di Nocera Terinese. Nel 1965 il professor G. B. Odoardi, medico, avviò l'ammodernamento di uliveti e vigneti della tenuta, oggi guidata da Gregorio Lillo Odoardi e Barbara Spalletta."
+  },
+  "producer_sources": {
+    "region": "https://www.cantineodoardi.it/contatti/",
+    "province": "https://www.cantineodoardi.it/contatti/",
+    "municipality": "https://www.cantineodoardi.it/contatti/",
+    "website": "https://www.cantineodoardi.it",
+    "hectares": "https://www.cantineodoardi.it/vigneti/",
+    "history": "https://www.cantineodoardi.it/"
+  },
+  "labels": [
+    {
+      "name": "GB",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "formats_ml": [
+        750,
+        1500
+      ],
+      "farming": "integrated",
+      "sources": {
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/produzione/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/vigneti/"
+        }
+      },
+      "profile": {
+        "color": "garnet",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Il rosso di punta della cantina: denso, con frutti rossi e di bosco, note speziate e tostate e un sorso ampio, pieno e lungo. Ha struttura per piatti importanti.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ribes"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "lampone"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "note legnose"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "nocciola tostata"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna rossa matura"
+        }
+      ]
+    },
+    {
+      "name": "1480 l'inizio",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "farming": "integrated",
+      "sources": {
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/vigneti/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso scuro dai frutti neri e rossi, con mandorla tostata e una vena di vaniglia e fumo. In bocca è elegante e persistente, con tannino morbido.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "first",
+          "main"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora selvatica"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti rossi"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "mandorla tostata"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "affumicato"
+        }
+      ]
+    },
+    {
+      "name": "Terra Damia",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "farming": "integrated",
+      "sources": {
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/vigneti/"
+        }
+      },
+      "profile": {
+        "color": "purple",
+        "color_intensity": 5,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 5,
+        "flavor_intensity": 5,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Rosso cupo e profondo, con piccoli frutti neri, caffè, cacao e un finale di grafite. Sorso ampio e potente, lungo, dai toni tostati.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mirtillo"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora selvatica"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "caffè"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "nocciola"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "grafite"
+        }
+      ]
+    },
+    {
+      "name": "Vino Rosso",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "farming": "integrated",
+      "sources": {
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/vigneti/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso caldo e avvolgente da uvaggio, con frutta rossa matura, amarena, spezie, cacao e cuoio. Morbido, di buona beva a tavola.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "first",
+          "main"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 15
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia marasca"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di rovo"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "amarena appassita"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "cuoio"
+        }
+      ]
+    },
+    {
+      "name": "GB Calabria Bianco",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Traminer aromatico",
+          "percent": 70
+        },
+        {
+          "name": "Pinot bianco",
+          "percent": 30
+        }
+      ],
+      "soil": [
+        "argilloso-calcareo"
+      ],
+      "training_system": "Guyot e cordone speronato",
+      "fermentation_vessels": [
+        "acciaio inox"
+      ],
+      "aging_vessels": [
+        "acciaio inox"
+      ],
+      "aging_months": 3,
+      "formats_ml": [
+        750
+      ],
+      "farming": "integrated",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/wp-content/uploads/2022/06/Odoardi_GB_Calabria_IGT_bianco_it.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/wp-content/uploads/2022/06/Odoardi_GB_Calabria_IGT_bianco_it.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/wp-content/uploads/2022/06/Odoardi_GB_Calabria_IGT_bianco_it.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/wp-content/uploads/2022/06/Odoardi_GB_Calabria_IGT_bianco_it.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/wp-content/uploads/2022/06/Odoardi_GB_Calabria_IGT_bianco_it.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/wp-content/uploads/2022/06/Odoardi_GB_Calabria_IGT_bianco_it.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/wp-content/uploads/2022/06/Odoardi_GB_Calabria_IGT_bianco_it.pdf"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/vigneti/"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Bianco da Traminer aromatico e Pinot bianco tenuto in acciaio: aromatico, floreale e fruttato, secco, morbido e minerale, con buona persistenza.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        },
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "litchi"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie dolci"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca gialla"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "pietra"
+        }
+      ]
+    },
+    {
+      "name": "Vino Bianco",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Traminer aromatico"
+        },
+        {
+          "name": "Chardonnay"
+        },
+        {
+          "name": "Pinot bianco"
+        },
+        {
+          "name": "Riesling italico"
+        }
+      ],
+      "soil": [
+        "argilloso-calcareo"
+      ],
+      "fermentation_vessels": [
+        "acciaio inox"
+      ],
+      "aging_vessels": [
+        "acciaio inox"
+      ],
+      "aging_months": 3,
+      "formats_ml": [
+        750
+      ],
+      "farming": "integrated",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/wp-content/uploads/2024/11/scheta-tecnica-vino-bianco-ex-Nzeme_ita.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/wp-content/uploads/2024/11/scheta-tecnica-vino-bianco-ex-Nzeme_ita.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/wp-content/uploads/2024/11/scheta-tecnica-vino-bianco-ex-Nzeme_ita.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/wp-content/uploads/2024/11/scheta-tecnica-vino-bianco-ex-Nzeme_ita.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/wp-content/uploads/2024/11/scheta-tecnica-vino-bianco-ex-Nzeme_ita.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/wp-content/uploads/2024/11/scheta-tecnica-vino-bianco-ex-Nzeme_ita.pdf"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.cantineodoardi.it/vigneti/"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Blend di quattro bianchi, tutto in acciaio: colore dorato con riflessi chiari, sorso morbido e gradevolmente persistente, con un tocco aromatico.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "note aromatiche"
+        }
+      ]
+    }
+  ]
+}

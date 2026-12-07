@@ -1,0 +1,1040 @@
+{
+  "producer": {
+    "name": "Colacino Wines",
+    "slug": "colacino-wines",
+    "province": "CS",
+    "municipality": "Marzi",
+    "website": "https://colacinowines.com/",
+    "history": "Colacino Wines nasce nel 1968 da Vittorio Colacino, che valorizza i vigneti storici di famiglia a Marzi e recupera i vitigni autoctoni del Savuto. Oggi la famiglia continua con tecniche di cantina moderne.",
+    "region": "Calabria"
+  },
+  "producer_sources": {
+    "province": "https://colacinowines.com/pages/la-nostra-storia",
+    "municipality": "https://colacinowines.com/pages/la-nostra-storia",
+    "website": "https://colacinowines.com/",
+    "history": "https://colacinowines.com/pages/la-nostra-storia",
+    "region": "https://colacinowines.com/"
+  },
+  "labels": [
+    {
+      "name": "Britto",
+      "wine_type": "red",
+      "denomination": "savuto",
+      "grape_varieties": [
+        {
+          "name": "Arvino"
+        },
+        {
+          "name": "Greco nero"
+        },
+        {
+          "name": "Magliocco"
+        }
+      ],
+      "vineyard_name": "Britto",
+      "altitude_min_m": 450,
+      "altitude_max_m": 500,
+      "training_system": "alberello",
+      "harvest": "manual",
+      "exposure": "sud, filari nord-sud",
+      "mentions": [
+        "classico",
+        "superiore"
+      ],
+      "oak": "barrique",
+      "aging_vessels": [
+        "barrique francesi",
+        "acciaio"
+      ],
+      "bottle_aging_months": 6,
+      "malolactic": "full",
+      "filtration": "no",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto"
+        },
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto"
+        },
+        "malolactic": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto"
+        },
+        "filtration": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 5,
+        "flavor_intensity": 5,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Rosso di collina maturato per lo piu in acciaio, con una parte in barrique. Frutta matura, spezie e tabacco, corpo pieno e tannino levigato, adatto a selvaggina e brace.",
+        "serving_temp_min": 20,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 45
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutta matura"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie"
+        }
+      ]
+    },
+    {
+      "name": "Colle Barabba",
+      "wine_type": "red",
+      "denomination": "savuto",
+      "grape_varieties": [
+        {
+          "name": "Arvino"
+        },
+        {
+          "name": "Greco nero"
+        },
+        {
+          "name": "Magliocco"
+        }
+      ],
+      "vineyard_name": "Colle Barabba",
+      "altitude_min_m": 450,
+      "altitude_max_m": 500,
+      "training_system": "guyot",
+      "harvest": "manual",
+      "mentions": [
+        "classico"
+      ],
+      "oak": "none",
+      "bottle_aging_months": 3,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/colle-barabba"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/colle-barabba"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/colle-barabba"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/colle-barabba"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/colle-barabba"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/colle-barabba"
+        },
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/colle-barabba"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/colle-barabba"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/colle-barabba"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso viola di frutta fresca e spezie mediterranee, senza legno. Morbido e di media struttura, per primi e carni bianche o alla griglia.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta fresca"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie mediterranee"
+        }
+      ]
+    },
+    {
+      "name": "Quarto",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Pecorello",
+          "percent": 90
+        },
+        {
+          "name": "Malvasia",
+          "percent": 10
+        }
+      ],
+      "vineyard_name": "Sozze",
+      "altitude_min_m": 450,
+      "altitude_max_m": 500,
+      "training_system": "guyot",
+      "harvest": "manual",
+      "oak": "none",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/quarto"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/quarto"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/quarto"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/quarto"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/quarto"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/quarto"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/quarto"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/quarto"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/quarto"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco di Pecorello e un poco di Malvasia, in acciaio. Fiori freschi e frutta, bocca morbida con una nota acida invitante, versatile con pesce e crostacei.",
+        "serving_temp_min": 13,
+        "serving_temp_max": 13,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori freschi"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "frutta a polpa gialla"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Sì Savuto Bianco",
+      "wine_type": "white",
+      "denomination": "savuto",
+      "grape_varieties": [
+        {
+          "name": "Mantonico"
+        },
+        {
+          "name": "Greco bianco"
+        },
+        {
+          "name": "Pecorello"
+        }
+      ],
+      "vineyard_name": "Sozze",
+      "altitude_min_m": 550,
+      "altitude_max_m": 550,
+      "training_system": "guyot",
+      "harvest": "manual",
+      "oak": "none",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-bianco"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-bianco"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-bianco"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-bianco"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-bianco"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-bianco"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-bianco"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-bianco"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-bianco"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco di altura da Mantonico, Greco e Pecorello, in acciaio. Frutta tropicale delicata, fresco e leggermente salino, adatto a crostacei e pasta con gamberi.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "frutta tropicale"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota salina"
+        }
+      ]
+    },
+    {
+      "name": "Sì Savuto Rosato",
+      "wine_type": "rose",
+      "denomination": "savuto",
+      "grape_varieties": [
+        {
+          "name": "Arvino"
+        },
+        {
+          "name": "Magliocco canino"
+        }
+      ],
+      "vineyard_name": "Sozze",
+      "altitude_min_m": 500,
+      "altitude_max_m": 500,
+      "training_system": "guyot",
+      "harvest": "manual",
+      "oak": "none",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di Arvino e Magliocco canino con poche ore sulle bucce. Rosa, ginestra e spezie, acidita elegante e buona persistenza, versatile a tavola.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 16,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "ginestra"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        }
+      ]
+    },
+    {
+      "name": "Sì Savuto Rosso",
+      "wine_type": "red",
+      "denomination": "savuto",
+      "grape_varieties": [
+        {
+          "name": "Arvino"
+        },
+        {
+          "name": "Magliocco canino"
+        }
+      ],
+      "vineyard_name": "Sozze",
+      "altitude_min_m": 500,
+      "altitude_max_m": 500,
+      "training_system": "guyot",
+      "harvest": "manual",
+      "oak": "none",
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosso"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosso"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosso"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosso"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosso"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosso"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosso"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosso"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosso"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso di altura maturato in acciaio. Frutti di bosco, ciliegia e liquirizia, concentrato ma equilibrato, con tannino medio e finale di amarena.",
+        "serving_temp_min": 19,
+        "serving_temp_max": 19,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        }
+      ]
+    },
+    {
+      "name": "Amanzio",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco",
+          "percent": 100
+        }
+      ],
+      "vineyard_name": "Sozze",
+      "altitude_min_m": 450,
+      "altitude_max_m": 450,
+      "training_system": "guyot",
+      "harvest": "manual",
+      "exposure": "sud, filari nord-sud",
+      "oak": "none",
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/amanzio"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/amanzio"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/amanzio"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/amanzio"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/amanzio"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/amanzio"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/amanzio"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/amanzio"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/amanzio"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/amanzio"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Magliocco in purezza non barricato, fresco e fruttato. Rotondo, con tannino contenuto, buono con pasta fresca, carni bianche e pesce alla griglia.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "earthy",
+          "origin": "primary",
+          "descriptor": "sottobosco"
+        }
+      ]
+    },
+    {
+      "name": "Magliocco",
+      "wine_type": "rose",
+      "denomination": "terre-di-cosenza",
+      "grape_varieties": [
+        {
+          "name": "Magliocco",
+          "percent": 100
+        }
+      ],
+      "vineyard_name": "Sozze",
+      "altitude_min_m": 500,
+      "altitude_max_m": 500,
+      "training_system": "guyot",
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato-copia"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato-copia"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato-copia"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato-copia"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato-copia"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato-copia"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato-copia"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/si-savuto-rosato-copia"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato tenue di Magliocco con breve contatto sulle bucce. Rosa, ginestra e pesca, rinfrescante con una lieve speziatura.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 15,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "ginestra"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "leggera speziatura"
+        }
+      ]
+    },
+    {
+      "name": "Pecorello",
+      "wine_type": "white",
+      "denomination": "terre-di-cosenza",
+      "grape_varieties": [
+        {
+          "name": "Pecorello",
+          "percent": 100
+        }
+      ],
+      "vineyard_name": "Sozze",
+      "altitude_min_m": 450,
+      "altitude_max_m": 500,
+      "training_system": "alberello",
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto-copia"
+        },
+        "vineyard_name": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto-copia"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto-copia"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto-copia"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto-copia"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto-copia"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://colacinowines.com/products/britto-copia"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Pecorello in purezza fermentato in acciaio. Fiori freschi e miele, bocca morbida con una nota acida invitante, da pesce, crostacei e formaggi di media stagionatura.",
+        "serving_temp_min": 15,
+        "serving_temp_max": 15,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori freschi"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "primary",
+          "descriptor": "miele"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    }
+  ]
+}

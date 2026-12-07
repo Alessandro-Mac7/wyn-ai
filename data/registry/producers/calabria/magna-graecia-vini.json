@@ -1,0 +1,757 @@
+{
+  "producer": {
+    "name": "Magna Graecia Vini",
+    "province": "CS",
+    "municipality": "Spezzano della Sila",
+    "region": "Calabria",
+    "website": "https://www.magnagraeciavini.it",
+    "history": "Azienda di famiglia a Spezzano della Sila, giunta alla quarta generazione e dedicata alla riscoperta dei vitigni autoctoni. Coltiva con basse rese vigneti sull'altopiano della Sila e nell'area del Pollino.",
+    "slug": "magna-graecia-vini"
+  },
+  "producer_sources": {
+    "province": "https://www.magnagraeciavini.it/conosciamoci/",
+    "municipality": "https://www.magnagraeciavini.it/conosciamoci/",
+    "region": "https://www.magnagraeciavini.it/conosciamoci/",
+    "website": "https://www.magnagraeciavini.it/",
+    "history": "https://www.magnagraeciavini.it/mission/"
+  },
+  "labels": [
+    {
+      "name": "Zephiros",
+      "wine_type": "dessert",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 500,
+      "altitude_max_m": 650,
+      "soil": [
+        "misto, argilla e roccia"
+      ],
+      "training_system": "alberello",
+      "harvest": "manual",
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "bottle_aging_months": 8,
+      "formats_ml": [
+        375
+      ],
+      "bottles_produced": 1000,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2022/06/BrocchureZephirosIta.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2022/06/BrocchureZephirosIta.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2022/06/BrocchureZephirosIta.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2022/06/BrocchureZephirosIta.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2022/06/BrocchureZephirosIta.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2022/06/BrocchureZephirosIta.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2022/06/BrocchureZephirosIta.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2022/06/BrocchureZephirosIta.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2022/06/BrocchureZephirosIta.pdf"
+        },
+        "bottles_produced": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2022/06/BrocchureZephirosIta.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 4,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Passito di magliocco appassito in cassetta al vento del Pollino, rosso rubino con sfumature granata. Confettura di prugna e uva passa, vellutato, caldo e minerale.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "dessert",
+        "opening": "none",
+        "meal_stages": [
+          "dessert",
+          "meditation"
+        ],
+        "tannin_quality": "silky"
+      },
+      "aromas": [
+        {
+          "family": "cooked_fruit",
+          "origin": "tertiary",
+          "descriptor": "confettura di prugna"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "uva passa"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        }
+      ]
+    },
+    {
+      "name": "VI Secolo",
+      "wine_type": "red",
+      "denomination": "terre-di-cosenza",
+      "grape_varieties": [
+        {
+          "name": "Magliocco",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 500,
+      "altitude_max_m": 650,
+      "soil": [
+        "misto, argilla e roccia"
+      ],
+      "training_system": "alberello",
+      "harvest": "manual",
+      "maceration_days": 20,
+      "aging_months": 24,
+      "oak": "barrique",
+      "bottle_aging_months": 24,
+      "formats_ml": [
+        750
+      ],
+      "bottles_produced": 1000,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/vi-secolo/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/vi-secolo/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/vi-secolo/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/vi-secolo/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/vi-secolo/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/vi-secolo/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/vi-secolo/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/vi-secolo/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/vi-secolo/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/vi-secolo/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/vi-secolo/"
+        },
+        "bottles_produced": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/vi-secolo/"
+        }
+      },
+      "profile": {
+        "color": "garnet",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 5,
+        "flavor_intensity": 5,
+        "persistence": 5,
+        "flavor_quality": 5,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Magliocco in purezza da vigne in quota, due anni in barrique e due in bottiglia. Frutti di bosco, cacao e pepe, ampio, vellutato e molto persistente.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese",
+          "meditation"
+        ],
+        "tannin_quality": "silky",
+        "opening_minutes": 120
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe nero"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        }
+      ]
+    },
+    {
+      "name": "Baronè Rosso",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Guarnaccia nera",
+          "percent": 100
+        }
+      ],
+      "training_system": "alberello",
+      "oak": "barrique",
+      "aging_months": 8,
+      "bottle_aging_months": 6,
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosso-Barone-2020-1.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosso-Barone-2020-1.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosso-Barone-2020-1.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosso-Barone-2020-1.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosso-Barone-2020-1.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosso-Barone-2020-1.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Guarnaccia nera in purezza con otto mesi di barrique. Frutta rossa matura e spezie, secco, caldo, tannino leggero e buona struttura.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta rossa matura"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "tostato"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2016,
+          "abv": 14.5,
+          "drink_from": 2020,
+          "drink_until": 2027
+        }
+      ]
+    },
+    {
+      "name": "Baronè Bianco",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Pecorello",
+          "percent": 100
+        }
+      ],
+      "training_system": "alberello",
+      "bottle_aging_months": 4,
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Bianco-Barone_2021-1.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Bianco-Barone_2021-1.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Bianco-Barone_2021-1.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Bianco-Barone_2021-1.pdf"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Pecorello in purezza da vigne ad alberello, fermentato a temperatura controllata. Bouquet ampio, corpo pieno, caldo e morbido.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "pera"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "erbe aromatiche"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2020,
+          "abv": 14.5,
+          "drink_from": 2021,
+          "drink_until": 2025
+        }
+      ]
+    },
+    {
+      "name": "Gaudio Bianco",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Pecorello"
+        },
+        {
+          "name": "Chardonnay"
+        }
+      ],
+      "training_system": "alberello",
+      "bottle_aging_months": 1,
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Bianco-Gaudio-2021.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Bianco-Gaudio-2021.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Bianco-Gaudio-2021.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Bianco-Gaudio-2021.pdf"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Pecorello e chardonnay, profumo complesso di frutta esotica e fiori. Morbido, sapido e setoso, di bella struttura e lunga persistenza.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "frutta esotica"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "sale"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2020,
+          "abv": 14.5,
+          "drink_from": 2021,
+          "drink_until": 2025
+        }
+      ]
+    },
+    {
+      "name": "Gaudio Rosato",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco"
+        },
+        {
+          "name": "Merlot"
+        }
+      ],
+      "training_system": "alberello",
+      "bottle_aging_months": 1,
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosato-Gaudio-2021.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosato-Gaudio-2021.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosato-Gaudio-2021.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosato-Gaudio-2021.pdf"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 2,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di magliocco e merlot con breve macerazione. Note floreali e frutta fresca, rotondo e sapido, piuttosto alcolico.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "first",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2020,
+          "abv": 14.5,
+          "drink_from": 2021,
+          "drink_until": 2024
+        }
+      ]
+    },
+    {
+      "name": "Gaudio Rosso",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco"
+        },
+        {
+          "name": "Merlot"
+        }
+      ],
+      "training_system": "alberello",
+      "bottle_aging_months": 3,
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosso-gaudio-2020.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosso-gaudio-2020.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosso-gaudio-2020.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.magnagraeciavini.it/wp-content/uploads/2020/05/Rosso-gaudio-2020.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Magliocco e merlot con breve macerazione. Bacche nere e piccoli frutti di bosco, morbido, caldo, tannino rotondo.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "bacche nere"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2017,
+          "abv": 14.5,
+          "drink_from": 2019,
+          "drink_until": 2025
+        }
+      ]
+    }
+  ]
+}

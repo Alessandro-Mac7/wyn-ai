@@ -1,0 +1,1033 @@
+{
+  "producer": {
+    "name": "Cantine Benvenuto",
+    "province": "VV",
+    "municipality": "Francavilla Angitola",
+    "website": "https://cantinebenvenuto.it/",
+    "history": "Il titolare, cresciuto in Marsica, si è trasferito in Calabria a diciotto anni per riportare in vita lo Zibibbo calabrese, ottenendo dopo oltre dieci anni il riconoscimento come IGP Calabria. Le vigne sono nel Parco regionale delle Serre su suolo granitico e la conduzione è biologica.",
+    "slug": "cantine-benvenuto",
+    "region": "Calabria"
+  },
+  "producer_sources": {
+    "province": "https://cantinebenvenuto.it/azienda/",
+    "municipality": "https://cantinebenvenuto.it/azienda/",
+    "website": "https://cantinebenvenuto.it/azienda/",
+    "history": "https://cantinebenvenuto.it/azienda/",
+    "region": "https://cantinebenvenuto.it/azienda/"
+  },
+  "labels": [
+    {
+      "name": "Benvenuto",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Zibibbo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "granitico"
+      ],
+      "altitude_min_m": 350,
+      "altitude_max_m": 350,
+      "training_system": "cordone speronato",
+      "yield_q_ha": 70,
+      "harvest": "manual",
+      "yeast": "indigenous",
+      "aging_vessels": [
+        "steel"
+      ],
+      "batonnage": true,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/benvenuto-igp-calabria-bianco-zibibbo"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/benvenuto-igp-calabria-bianco-zibibbo"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/benvenuto-igp-calabria-bianco-zibibbo"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/benvenuto-igp-calabria-bianco-zibibbo"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/benvenuto-igp-calabria-bianco-zibibbo"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/benvenuto-igp-calabria-bianco-zibibbo"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/benvenuto-igp-calabria-bianco-zibibbo"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/benvenuto-igp-calabria-bianco-zibibbo"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/benvenuto-igp-calabria-bianco-zibibbo"
+        },
+        "batonnage": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/benvenuto-igp-calabria-bianco-zibibbo"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Zibibbo secco di suoli granitici, vinificato in acciaio con lieviti indigeni: zagara, agrumi ed erbe aromatiche, fresco e minerale.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "zagara"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "erbe aromatiche"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "note minerali"
+        }
+      ]
+    },
+    {
+      "name": "Bianco di Falco",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Zibibbo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "granitico"
+      ],
+      "training_system": "cordone speronato e alberello",
+      "harvest": "manual",
+      "aging_vessels": [
+        "barrique"
+      ],
+      "oak": "barrique",
+      "batonnage": true,
+      "bottle_aging_months": 12,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/bianco-di-falco-vino-igp-calabria-bianco-zibibbo"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/bianco-di-falco-vino-igp-calabria-bianco-zibibbo"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/bianco-di-falco-vino-igp-calabria-bianco-zibibbo"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/bianco-di-falco-vino-igp-calabria-bianco-zibibbo"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/bianco-di-falco-vino-igp-calabria-bianco-zibibbo"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/bianco-di-falco-vino-igp-calabria-bianco-zibibbo"
+        },
+        "batonnage": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/bianco-di-falco-vino-igp-calabria-bianco-zibibbo"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/bianco-di-falco-vino-igp-calabria-bianco-zibibbo"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 5,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 4,
+        "flavor_intensity": 5,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Zibibbo delle vigne più vecchie di contrada Falco, fermentato in barrique di primo passaggio: zagara, violetta, salvia e vaniglia, pieno, sapido e lunghissimo.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "starter",
+          "main"
+        ],
+        "opening_minutes": 15
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "zagara"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "violetta"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "salvia"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "mineralità"
+        }
+      ]
+    },
+    {
+      "name": "Mare",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Zibibbo"
+        },
+        {
+          "name": "Malvasia"
+        }
+      ],
+      "soil": [
+        "granitico"
+      ],
+      "altitude_min_m": 350,
+      "altitude_max_m": 350,
+      "training_system": "cordone speronato",
+      "yield_q_ha": 80,
+      "vine_age_years": 25,
+      "harvest": "manual",
+      "aging_vessels": [
+        "steel"
+      ],
+      "batonnage": true,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/mare-igp-calabria-bianco"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/mare-igp-calabria-bianco"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/mare-igp-calabria-bianco"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/mare-igp-calabria-bianco"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/mare-igp-calabria-bianco"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/mare-igp-calabria-bianco"
+        },
+        "vine_age_years": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/mare-igp-calabria-bianco"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/mare-igp-calabria-bianco"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/mare-igp-calabria-bianco"
+        },
+        "batonnage": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/mare-igp-calabria-bianco"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Zibibbo e Malvasia in acciaio sulle fecce fini: frutta esotica e fiori, sapido e fresco, di beva facile.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "frutta esotica"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Celeste",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Greco nero"
+        },
+        {
+          "name": "Calabrese"
+        },
+        {
+          "name": "Magliocco canino"
+        }
+      ],
+      "soil": [
+        "granitico"
+      ],
+      "altitude_min_m": 350,
+      "altitude_max_m": 350,
+      "training_system": "cordone speronato",
+      "yield_q_ha": 80,
+      "harvest": "manual",
+      "lees_months": 6,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/celeste-igp-calabria-rosato"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/celeste-igp-calabria-rosato"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/celeste-igp-calabria-rosato"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/celeste-igp-calabria-rosato"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/celeste-igp-calabria-rosato"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/celeste-igp-calabria-rosato"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/celeste-igp-calabria-rosato"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/celeste-igp-calabria-rosato"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di Greco nero, Calabrese e Magliocco canino con sei mesi sulle fecce: fragola, pompelmo rosa e ribes, partenza acida e finale morbido.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "pompelmo rosa"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ribes"
+        }
+      ]
+    },
+    {
+      "name": "Orange",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Zibibbo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "granitico"
+      ],
+      "altitude_min_m": 350,
+      "altitude_max_m": 350,
+      "training_system": "cordone speronato",
+      "yield_q_ha": 70,
+      "harvest": "manual",
+      "yeast": "indigenous",
+      "skin_contact_white": true,
+      "maceration_days": 120,
+      "aging_vessels": [
+        "steel"
+      ],
+      "filtration": "no",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/orange-vino-bianco-macerato"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/orange-vino-bianco-macerato"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/orange-vino-bianco-macerato"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/orange-vino-bianco-macerato"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/orange-vino-bianco-macerato"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/orange-vino-bianco-macerato"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/orange-vino-bianco-macerato"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/orange-vino-bianco-macerato"
+        },
+        "skin_contact_white": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/orange-vino-bianco-macerato"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/orange-vino-bianco-macerato"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/orange-vino-bianco-macerato"
+        },
+        "filtration": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/orange-vino-bianco-macerato"
+        }
+      },
+      "profile": {
+        "color": "amber",
+        "color_intensity": 4,
+        "aroma_intensity": 5,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 2,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 4,
+        "body": 4,
+        "flavor_intensity": 5,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Zibibbo macerato sulle bucce per circa quattro mesi e imbottigliato senza filtrare: agrumi, zagara ed erbe balsamiche, secco, potente e con tannino sensibile.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 14,
+        "glass_type": "white",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "rough",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi e pompelmo"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "zagara"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "erbe balsamiche"
+        },
+        {
+          "family": "oxidative",
+          "origin": "tertiary",
+          "descriptor": "nota ossidativa leggera"
+        }
+      ]
+    },
+    {
+      "name": "Terra",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco canino"
+        },
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "soil": [
+        "granitico"
+      ],
+      "altitude_min_m": 350,
+      "altitude_max_m": 350,
+      "training_system": "cordone speronato",
+      "yield_q_ha": 80,
+      "vine_age_years": 20,
+      "harvest": "manual",
+      "oak": "none",
+      "malolactic": "full",
+      "batonnage": true,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/terra-igp-calabria-rosso"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/terra-igp-calabria-rosso"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/terra-igp-calabria-rosso"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/terra-igp-calabria-rosso"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/terra-igp-calabria-rosso"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/terra-igp-calabria-rosso"
+        },
+        "vine_age_years": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/terra-igp-calabria-rosso"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/terra-igp-calabria-rosso"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/terra-igp-calabria-rosso"
+        },
+        "malolactic": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/terra-igp-calabria-rosso"
+        },
+        "batonnage": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-vini/terra-igp-calabria-rosso"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Magliocco canino e Greco nero senza legno, con lunga macerazione: frutta rossa matura, pepe nero, cuoio e liquirizia, tannini morbidi.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta rossa matura"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe nero e liquirizia"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "cuoio"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao"
+        }
+      ]
+    },
+    {
+      "name": "Alchimia",
+      "wine_type": "dessert",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Zibibbo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "granitico",
+        "sabbioso"
+      ],
+      "altitude_min_m": 290,
+      "altitude_max_m": 290,
+      "training_system": "cordone speronato",
+      "yield_q_ha": 50,
+      "harvest": "manual",
+      "yeast": "indigenous",
+      "grape_drying": "in_loft",
+      "aging_vessels": [
+        "steel"
+      ],
+      "batonnage": true,
+      "vinification_notes": "Primo appassimento sulla pianta, poi secondo appassimento in essiccatoio naturale.",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/alchimia-vino-igp-calabria-bianco-zibibbo-passito"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/alchimia-vino-igp-calabria-bianco-zibibbo-passito"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/alchimia-vino-igp-calabria-bianco-zibibbo-passito"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/alchimia-vino-igp-calabria-bianco-zibibbo-passito"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/alchimia-vino-igp-calabria-bianco-zibibbo-passito"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/alchimia-vino-igp-calabria-bianco-zibibbo-passito"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/alchimia-vino-igp-calabria-bianco-zibibbo-passito"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/alchimia-vino-igp-calabria-bianco-zibibbo-passito"
+        },
+        "grape_drying": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/alchimia-vino-igp-calabria-bianco-zibibbo-passito"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/alchimia-vino-igp-calabria-bianco-zibibbo-passito"
+        },
+        "batonnage": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/alchimia-vino-igp-calabria-bianco-zibibbo-passito"
+        },
+        "vinification_notes": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/alchimia-vino-igp-calabria-bianco-zibibbo-passito"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 4,
+        "alcohol": 4,
+        "softness": 5,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 5,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Passito di solo Zibibbo appassito due volte: fichi secchi, datteri, miele e mirto, caldo e morbido con una scia agrumata.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "dessert",
+        "opening": "none",
+        "meal_stages": [
+          "dessert",
+          "cheese"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "fichi secchi e datteri"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "tertiary",
+          "descriptor": "miele"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "mirto"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Mishalai",
+      "wine_type": "sparkling",
+      "denomination": null,
+      "sparkling_method": "tank",
+      "aging_vessels": [
+        "steel"
+      ],
+      "vinification_notes": "Rifermentazione e affinamento in autoclave per circa 6-8 mesi, poi in bottiglia. Macerazione a freddo di circa 24 ore prima della pressatura.",
+      "sources": {
+        "sparkling_method": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/mishalai-vino-spumante"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/mishalai-vino-spumante"
+        },
+        "vinification_notes": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/mishalai-vino-spumante"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 2,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "sparkling",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Spumante da serbatoio, fresco e floreale: mela, ananas e crosta di pane, leggero, adatto all'aperitivo.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "flute",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        },
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "ananas"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "crosta di pane"
+        }
+      ]
+    },
+    {
+      "name": "Sughero Storto",
+      "wine_type": "sparkling",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Zibibbo",
+          "percent": 100
+        }
+      ],
+      "sparkling_method": "classic",
+      "aging_months": 12,
+      "aging_vessels": [
+        "steel"
+      ],
+      "lees_months": 24,
+      "vinification_notes": "Sboccatura manuale e tappo a fungo.",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/sughero-storto-vino-spumante-bianco-zibibbo"
+        },
+        "sparkling_method": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/sughero-storto-vino-spumante-bianco-zibibbo"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/sughero-storto-vino-spumante-bianco-zibibbo"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/sughero-storto-vino-spumante-bianco-zibibbo"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/sughero-storto-vino-spumante-bianco-zibibbo"
+        },
+        "vinification_notes": {
+          "type": "producer_sheet",
+          "url": "https://cantinebenvenuto.it/i-nostri-vini/sughero-storto-vino-spumante-bianco-zibibbo"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "sparkling",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Zibibbo metodo classico con due anni sui lieviti: crosta di pane, frutta secca, miele d'acacia e albicocca candita, spuma compatta e acidità importante.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "flute",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "crosta di pane"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "frutta secca e uva passa"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "tertiary",
+          "descriptor": "miele d'acacia"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "albicocca candita e pesca"
+        }
+      ]
+    }
+  ]
+}

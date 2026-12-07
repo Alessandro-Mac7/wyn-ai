@@ -1,0 +1,196 @@
+{
+  "producer": {
+    "name": "Agricola Granata",
+    "slug": "agricola-granata",
+    "province": "CS",
+    "municipality": "Spezzano della Sila",
+    "region": "Calabria",
+    "website": "https://www.agricolagranata.it",
+    "history": "L'azienda produce dal 1828 ed è della famiglia Granata da generazioni. I vigneti sono in quota, sulla Sila."
+  },
+  "producer_sources": {
+    "province": "https://www.agricolagranata.it",
+    "municipality": "https://www.agricolagranata.it",
+    "website": "https://www.agricolagranata.it",
+    "history": "https://www.agricolagranata.it",
+    "region": "https://www.agricolagranata.it"
+  },
+  "labels": [
+    {
+      "name": "U Notaro",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco"
+        },
+        {
+          "name": "Calabrese"
+        },
+        {
+          "name": "Merlot"
+        },
+        {
+          "name": "Aglianico"
+        }
+      ],
+      "oak": "barrique",
+      "altitude_min_m": 850,
+      "altitude_max_m": 850,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.agricolagranata.it/prodotto/il-notaro-rosso-igp-calabria-barrique/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.agricolagranata.it/prodotto/il-notaro-rosso-igp-calabria-barrique/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.agricolagranata.it/prodotto/il-notaro-rosso-igp-calabria-barrique/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.agricolagranata.it/prodotto/il-notaro-rosso-igp-calabria-barrique/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Rosso di montagna maturato in barrique, con ciliegia e amarena e una nota eterea. Corpo pieno, tannino morbido e persistenza buona.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "lampone"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "ethereal",
+          "origin": "tertiary",
+          "descriptor": "nota eterea"
+        }
+      ]
+    },
+    {
+      "name": "Si Là Si Fa",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Chardonnay"
+        },
+        {
+          "name": "Pinot"
+        }
+      ],
+      "altitude_min_m": 1300,
+      "altitude_max_m": 1300,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.agricolagranata.it/prodotto/si-la-si-fa-vino-bianco-di-montagna-igp-calabria-13vol/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.agricolagranata.it/prodotto/si-la-si-fa-vino-bianco-di-montagna-igp-calabria-13vol/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.agricolagranata.it/prodotto/si-la-si-fa-vino-bianco-di-montagna-igp-calabria-13vol/"
+        }
+      },
+      "profile": {
+        "color": "greenish",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 2,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Bianco di alta quota: fiori e agrumi, acidità netta, sapidità e una vena minerale. Fresco e lungo.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota minerale"
+        }
+      ]
+    }
+  ]
+}

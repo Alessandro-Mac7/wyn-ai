@@ -1,0 +1,939 @@
+{
+  "producer": {
+    "name": "Fezzigna Vignaioli",
+    "province": "KR",
+    "municipality": "Umbriatico",
+    "region": "Calabria",
+    "website": "https://www.fezzignavini.it",
+    "producer_type": "estate",
+    "hectares": 4,
+    "bottles_per_year": 8000,
+    "own_grapes_only": true,
+    "history": "L'azienda agricola nasce nel 1957 con Francesco Fezzigna ed è arrivata alla terza generazione. Quattro ettari di vigna nello stesso appezzamento della cantina, a Caraconessa tra Umbriatico e Cirò. Biologico e DOC Melissa certificati dal 2015.",
+    "slug": "fezzigna-vignaioli"
+  },
+  "producer_sources": {
+    "province": "https://www.fezzignavini.it/about-us/",
+    "municipality": "https://www.fezzignavini.it/about-us/",
+    "region": "https://www.fezzignavini.it/about-us/",
+    "website": "https://www.fezzignavini.it/",
+    "producer_type": "https://www.fezzignavini.it/about-us/",
+    "hectares": "https://www.fezzignavini.it/about-us/",
+    "bottles_per_year": "https://www.fezzignavini.it/about-us/",
+    "own_grapes_only": "https://www.fezzignavini.it/about-us/",
+    "history": "https://www.fezzignavini.it/about-us/"
+  },
+  "labels": [
+    {
+      "name": "Cirò Bianco",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 60,
+      "altitude_max_m": 60,
+      "soil": [
+        "argilloso"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "bottle_aging_months": 1,
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-bianco/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-bianco/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-bianco/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-bianco/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-bianco/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-bianco/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Greco bianco in purezza, vinificato in bianco in acciaio. Fruttato e fresco, con una vena salina, di corpo medio.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "sale"
+        }
+      ]
+    },
+    {
+      "name": "Cirò Rosato",
+      "wine_type": "rose",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 60,
+      "altitude_max_m": 60,
+      "soil": [
+        "argilloso"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "bottle_aging_months": 1,
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosato/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosato/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosato/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosato/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosato/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosato/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosato/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosato/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di gaglioppo da solo mosto fiore, color rame. Sapido e salino, con frutta rossa leggera.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "tulip",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragolina"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "melograno"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "sale"
+        }
+      ]
+    },
+    {
+      "name": "Cirò Rosso",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 60,
+      "altitude_max_m": 60,
+      "soil": [
+        "argilloso"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "aging_months": 12,
+      "bottle_aging_months": 1,
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosso/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosso/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosso/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosso/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosso/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosso/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosso/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosso/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-ciro-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Gaglioppo in purezza maturato un anno in acciaio, senza legno. Frutto rosso e spezie, tannino ben presente e un po' asciutto.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "rough",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        }
+      ]
+    },
+    {
+      "name": "Caraconessa Bianco",
+      "wine_type": "white",
+      "denomination": "melissa",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 95
+        },
+        {
+          "name": "Malvasia",
+          "percent": 5
+        }
+      ],
+      "altitude_min_m": 100,
+      "altitude_max_m": 100,
+      "soil": [
+        "deposito sabbioso di medio impasto"
+      ],
+      "harvest": "manual",
+      "training_system": "alberello",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "bottle_aging_months": 1,
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-melissa-rosso-caraconessa-750-ml-2/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-melissa-rosso-caraconessa-750-ml-2/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-melissa-rosso-caraconessa-750-ml-2/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-melissa-rosso-caraconessa-750-ml-2/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-melissa-rosso-caraconessa-750-ml-2/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-melissa-rosso-caraconessa-750-ml-2/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-melissa-rosso-caraconessa-750-ml-2/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-melissa-rosso-caraconessa-750-ml-2/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-melissa-rosso-caraconessa-750-ml-2/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-melissa-rosso-caraconessa-750-ml-2/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Greco bianco con un tocco di malvasia, giallo paglierino e di bassa gradazione. Fruttato, sapido e leggero.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca bianca"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "sale"
+        }
+      ]
+    },
+    {
+      "name": "Caraconessa Rosso",
+      "wine_type": "red",
+      "denomination": "melissa",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 75
+        },
+        {
+          "name": "Greco nero",
+          "percent": 25
+        }
+      ],
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-melissa-rosso-caraconessa-750-ml/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/doc-melissa-rosso-caraconessa-750-ml/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Gaglioppo con greco nero, rosso di frutta rossa e corpo pieno. Tannino presente ma regolare, buona beva quotidiana.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "dense"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti rossi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        }
+      ]
+    },
+    {
+      "name": "Fren",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco"
+        },
+        {
+          "name": "Malvasia"
+        },
+        {
+          "name": "Moscato"
+        },
+        {
+          "name": "Pecorello"
+        },
+        {
+          "name": "Chardonnay"
+        },
+        {
+          "name": "Trebbiano"
+        }
+      ],
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-bianco-fren-750-ml/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-bianco-fren-750-ml/"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco da più uve, di colore dorato e profumo intenso di agrumi, pesca e fiori. In bocca morbido e avvolgente.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "pompelmo"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "zagara"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "fico"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        }
+      ]
+    },
+    {
+      "name": "Romido",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "altitude_min_m": 100,
+      "altitude_max_m": 100,
+      "soil": [
+        "deposito arenario di medio impasto"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "bottle_aging_months": 1,
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosato-romido-750-ml/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosato-romido-750-ml/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosato-romido-750-ml/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosato-romido-750-ml/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosato-romido-750-ml/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosato-romido-750-ml/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosato-romido-750-ml/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosato-romido-750-ml/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosato-romido-750-ml/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 2,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato da gaglioppo e greco nero, limpido e fresco. Frutta rossa e fiori, sapido sul finale.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "tulip",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        }
+      ]
+    },
+    {
+      "name": "Mico",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 60
+        },
+        {
+          "name": "Greco nero"
+        },
+        {
+          "name": "Cabernet Sauvignon"
+        },
+        {
+          "name": "Nerello di Calabria"
+        }
+      ],
+      "altitude_min_m": 100,
+      "altitude_max_m": 100,
+      "soil": [
+        "deposito arenario di medio impasto"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "aging_months": 12,
+      "bottle_aging_months": 1,
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosso-mico-750-ml/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosso-mico-750-ml/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosso-mico-750-ml/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosso-mico-750-ml/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosso-mico-750-ml/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosso-mico-750-ml/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosso-mico-750-ml/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosso-mico-750-ml/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosso-mico-750-ml/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.fezzignavini.it/product/igt-calabria-rosso-mico-750-ml/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo con greco nero, cabernet e nerello, lunga macerazione e un anno in acciaio. Colore intenso, molto tannico, frutto scuro e spezie.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe nero"
+        },
+        {
+          "family": "herbaceous",
+          "origin": "primary",
+          "descriptor": "peperone"
+        }
+      ]
+    }
+  ]
+}

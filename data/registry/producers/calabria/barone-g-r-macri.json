@@ -1,0 +1,784 @@
+{
+  "producer": {
+    "name": "Barone G.R. Macrì",
+    "slug": "barone-g-r-macri",
+    "province": "RC",
+    "municipality": "Locri",
+    "region": "Calabria",
+    "website": "https://www.baronemacri.it/",
+    "history": "L'azienda nasce in Calabria nel 1991, affacciata sul mare Ionio."
+  },
+  "producer_sources": {
+    "province": "https://www.baronemacri.it",
+    "municipality": "https://www.baronemacri.it",
+    "region": "https://www.baronemacri.it",
+    "website": "https://www.baronemacri.it",
+    "history": "https://www.baronemacri.it"
+  },
+  "labels": [
+    {
+      "name": "Terre di Gerace Rosso",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Nerello calabrese",
+          "percent": 40
+        },
+        {
+          "name": "Greco nero",
+          "percent": 60
+        }
+      ],
+      "aging_months": 8,
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igt-calabria-rosso/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igt-calabria-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igt-calabria-rosso/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igt-calabria-rosso/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igt-calabria-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso giovane e fresco, con amarena, caramella e petali di rosa secchi. Corpo medio, tannino fine e finale morbido.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 16,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "first",
+          "main"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "fermentative",
+          "origin": "secondary",
+          "descriptor": "caramella"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "petali di rosa secchi"
+        }
+      ]
+    },
+    {
+      "name": "Terre di Gerace Rosato",
+      "wine_type": "rose",
+      "denomination": "locride",
+      "grape_varieties": [
+        {
+          "name": "Nerello calabrese",
+          "percent": 100
+        }
+      ],
+      "aging_months": 8,
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "altitude_min_m": 250,
+      "altitude_max_m": 250,
+      "training_system": "Guyot",
+      "yield_q_ha": 75,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-rosato/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-rosato/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-rosato/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-rosato/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-rosato/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-rosato/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-rosato/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-rosato/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato cerasuolo da Nerello, pulito e di intensità media. Fresco ed equilibrato, corpo medio.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        }
+      ]
+    },
+    {
+      "name": "Terre di Gerace Bianco",
+      "wine_type": "white",
+      "denomination": "locride",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 60
+        },
+        {
+          "name": "Inzolia",
+          "percent": 40
+        }
+      ],
+      "aging_months": 8,
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "altitude_min_m": 220,
+      "altitude_max_m": 220,
+      "yield_q_ha": 75,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-bianco/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-bianco/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-bianco/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-bianco/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-bianco/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/terre-di-gerace-igp-locride-bianco/"
+        }
+      },
+      "profile": {
+        "color": "greenish",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco criomacerato, aromatico: agrumi, fiori bianchi e menta. Fresco e di buona freschezza, da bere giovane.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "menta"
+        }
+      ]
+    },
+    {
+      "name": "Centocamere Metodo Classico Bianco",
+      "wine_type": "sparkling",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Mantonico",
+          "percent": 100
+        }
+      ],
+      "sparkling_method": "classic",
+      "dosage": "brut",
+      "lees_months": 16,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere/"
+        },
+        "sparkling_method": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere/"
+        },
+        "dosage": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere/"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere/"
+        }
+      },
+      "profile": {
+        "color": "greenish",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 2,
+        "alcohol": 3,
+        "softness": 2,
+        "acidity": 5,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "sparkling",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Metodo classico da Mantonico in purezza, brut: agrumi, fiori bianchi e un fondo di lievito. Acidità alta e mineralità marcata.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "flute",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "menta"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "crosta di pane"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "mineralità"
+        }
+      ]
+    },
+    {
+      "name": "Centocamere Metodo Classico Rosé",
+      "wine_type": "sparkling",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Nerello mascalese",
+          "percent": 100
+        }
+      ],
+      "sparkling_method": "classic",
+      "dosage": "brut",
+      "lees_months": 16,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-spumantemetodo-classico-rose/"
+        },
+        "sparkling_method": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-spumantemetodo-classico-rose/"
+        },
+        "dosage": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-spumantemetodo-classico-rose/"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-spumantemetodo-classico-rose/"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 2,
+        "alcohol": 3,
+        "softness": 2,
+        "acidity": 5,
+        "tannin": 2,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "sparkling",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Metodo classico rosé da Nerello mascalese: frutta a polpa bianca, crosta di pane e fiori. Acidità marcata, struttura tesa e minerale.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "flute",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ],
+        "tannin_quality": "dense"
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta a polpa bianca"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "crosta di pane"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "mineralità"
+        }
+      ]
+    },
+    {
+      "name": "Centocamere Passito",
+      "wine_type": "dessert",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Greco",
+          "percent": 100
+        }
+      ],
+      "aging_months": 15,
+      "aging_vessels": [
+        "steel",
+        "oak"
+      ],
+      "oak": "barrique",
+      "oak_toast": "light",
+      "altitude_min_m": 220,
+      "altitude_max_m": 220,
+      "training_system": "Guyot",
+      "yield_q_ha": 80,
+      "vinification_notes": "Appassimento naturale in cassette per circa 30 giorni, lontano dal sole diretto. Zuccheri residui 100 g/l.",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-passito/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-passito/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-passito/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-passito/"
+        },
+        "oak_toast": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-passito/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-passito/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-passito/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-passito/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-passito/"
+        },
+        "vinification_notes": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/centocamere-passito/"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 4,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "softness",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Passito con mandorla e frutta a polpa bianca, affinato in barrique francese: dolce ma non stucchevole, con una buona traccia di freschezza.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 14,
+        "glass_type": "dessert",
+        "opening": "none",
+        "meal_stages": [
+          "dessert",
+          "meditation"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "mandorla"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta a polpa bianca"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "tertiary",
+          "descriptor": "miele"
+        }
+      ]
+    },
+    {
+      "name": "Pozzello Rosso",
+      "wine_type": "red",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Greco nero",
+          "percent": 100
+        }
+      ],
+      "oak": "barrique",
+      "oak_toast": "light",
+      "altitude_min_m": 220,
+      "altitude_max_m": 220,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/pozzello/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/pozzello/"
+        },
+        "oak_toast": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/pozzello/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/pozzello/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/pozzello/"
+        }
+      },
+      "profile": {
+        "color": "purple",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Greco nero in purezza con barrique a tostatura leggera: amarena e una lieve nota tostata. Struttura da invecchiamento e tannino elegante.",
+        "serving_temp_min": 15,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "tostato leggero"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        }
+      ]
+    },
+    {
+      "name": "Pozzello Bianco",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Greco bianco"
+        }
+      ],
+      "altitude_min_m": 220,
+      "altitude_max_m": 220,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/pozzello-bianco-greco-bianco/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/pozzello-bianco-greco-bianco/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.baronemacri.it/prodotto/pozzello-bianco-greco-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Greco bianco ricco di agrumi, pesca e fiori, con mandorla tostata e macchia mediterranea. Fresco, pieno e con una leggera amarezza finale.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca gialla"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "ginestra"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "mandorla tostata"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "macchia mediterranea"
+        }
+      ]
+    }
+  ]
+}

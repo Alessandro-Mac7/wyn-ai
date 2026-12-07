@@ -1,0 +1,2278 @@
+[
+  {
+    "name": "'A Vita",
+    "slug": "a-vita",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.avitavini.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Agricola Calabretta",
+    "slug": "agricola-calabretta",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Agricola Giuntabosca",
+    "slug": "agricola-giuntabosca",
+    "province": "CS",
+    "municipality": "Bisignano",
+    "website": "https://www.giuntabosca.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Agricola Granata",
+    "slug": "agricola-granata",
+    "province": "CS",
+    "municipality": "Spezzano della Sila",
+    "website": "https://www.agricolagranata.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Agricola Maradei",
+    "slug": "agricola-maradei",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Akroneo",
+    "slug": "akroneo",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Altomonte Antonino",
+    "slug": "altomonte-antonino",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Antiche Vigne Pironti",
+    "slug": "antiche-vigne-pironti",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.antichevigne.com",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": 4.0,
+      "bottles_per_year": 2000,
+      "url": "https://www.antichevigne.com"
+    }
+  },
+  {
+    "name": "Antichi Vigneti F.lli Sculco",
+    "slug": "antichi-vigneti-f-lli-sculco",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "http://www.antichivigneti.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Antico Casato dei Raneta",
+    "slug": "antico-casato-dei-raneta",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Antonella Lombardo",
+    "slug": "antonella-lombardo",
+    "province": "RC",
+    "municipality": "Bianco",
+    "website": "https://antonellalombardo.com/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Baccellieri",
+    "slug": "baccellieri",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.baccellieri.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Barone G.R. Macrì",
+    "slug": "barone-g-r-macri",
+    "province": "RC",
+    "municipality": "Gerace",
+    "website": "https://www.baronemacri.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Baroni Capoano",
+    "slug": "baroni-capoano",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://www.capoano.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Biagio Diana",
+    "slug": "biagio-diana",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Brigante Vigneti & Cantina",
+    "slug": "brigante-vigneti-e-cantina",
+    "province": "KR",
+    "municipality": "Cirò",
+    "website": "https://vinocirobrigante.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": 10.0,
+      "bottles_per_year": null,
+      "url": "https://vinocirobrigante.it/"
+    }
+  },
+  {
+    "name": "Brigha Società Agricola",
+    "slug": "brigha-societa-agricola",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.brigha.com",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantina Campana",
+    "slug": "cantina-campana",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://www.cantinacampana.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantina Filippo Brancati",
+    "slug": "cantina-filippo-brancati",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantina Malena",
+    "slug": "cantina-malena",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://malena.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantina Masicei",
+    "slug": "cantina-masicei",
+    "province": "VV",
+    "municipality": "Brattirò di Drapia",
+    "website": "https://www.cantinamasicei.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantina Mauro Salvatore",
+    "slug": "cantina-mauro-salvatore",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantina Merenda (La Collinetta di Nicola Merenda)",
+    "slug": "cantina-merenda",
+    "province": "CZ",
+    "municipality": "Satriano",
+    "website": "https://www.cantina-merenda.com",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": 5.0,
+      "bottles_per_year": null,
+      "url": "https://www.cantina-merenda.com"
+    }
+  },
+  {
+    "name": "Cantina Nesci dal 1898",
+    "slug": "cantina-nesci-dal-1898",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantina Visalli",
+    "slug": "cantina-visalli",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.cantinavisalli.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantine Artese",
+    "slug": "cantine-artese",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.viniartese.it/it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantine Benvenuto",
+    "slug": "cantine-benvenuto",
+    "province": "VV",
+    "municipality": "Francavilla Angitola",
+    "website": "https://cantinebenvenuto.it/",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantine Bruni",
+    "slug": "cantine-bruni",
+    "province": "KR",
+    "municipality": "Melissa",
+    "website": "https://www.cantinebruni.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "medium",
+    "size_source": {
+      "hectares": 70.0,
+      "bottles_per_year": null,
+      "url": "https://www.cantinebruni.it"
+    }
+  },
+  {
+    "name": "Cantine Caccamo",
+    "slug": "cantine-caccamo",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantine De Luca",
+    "slug": "cantine-de-luca",
+    "province": "KR",
+    "municipality": "Melissa",
+    "website": "https://www.vinideluca.com",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.docbivongi.it/aziende/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "medium",
+    "size_source": {
+      "hectares": 26.72,
+      "bottles_per_year": null,
+      "url": "https://www.vinideluca.com"
+    }
+  },
+  {
+    "name": "Cantine De Mare",
+    "slug": "cantine-de-mare",
+    "province": null,
+    "municipality": null,
+    "website": "https://cantinedemare.it/",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantine Garrubba",
+    "slug": "cantine-garrubba",
+    "province": "KR",
+    "municipality": "Melissa",
+    "website": "https://cantinegarrubba.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": 15.0,
+      "bottles_per_year": null,
+      "url": "https://cantinegarrubba.it/"
+    }
+  },
+  {
+    "name": "Cantine Giraldi & Giraldi",
+    "slug": "cantine-giraldi-e-giraldi",
+    "province": null,
+    "municipality": null,
+    "website": "https://cantinegiraldi.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantine Greco",
+    "slug": "cantine-greco",
+    "province": "KR",
+    "municipality": "Crucoli",
+    "website": "https://www.cantinegreco.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantine Iusi",
+    "slug": "cantine-iusi",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.cantineiusi.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantine Lavorata",
+    "slug": "cantine-lavorata",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.docbivongi.it/aziende/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantine Lento",
+    "slug": "cantine-lento",
+    "province": "CZ",
+    "municipality": "Amato",
+    "website": "https://www.cantinelento.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantine Stoli",
+    "slug": "cantine-stoli",
+    "province": null,
+    "municipality": null,
+    "website": "https://cantinestoli.it/",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cantine Viola",
+    "slug": "cantine-viola",
+    "province": "CS",
+    "municipality": "Saraceno",
+    "website": "https://www.cantineviola.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Caparra & Siciliani",
+    "slug": "caparra-e-siciliani",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://caparraesiciliani.com",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Casa Comerci",
+    "slug": "casa-comerci",
+    "province": "VV",
+    "municipality": "Nicotera",
+    "website": "https://www.casacomerci.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": "medium",
+    "size_source": {
+      "hectares": 30.0,
+      "bottles_per_year": null,
+      "url": "https://www.casacomerci.it"
+    }
+  },
+  {
+    "name": "Casa Ponziana",
+    "slug": "casa-ponziana",
+    "province": "RC",
+    "municipality": "Riace",
+    "website": "https://www.casaponziana.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.docbivongi.it/aziende/"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": 10.5,
+      "bottles_per_year": null,
+      "url": "https://www.casaponziana.it"
+    }
+  },
+  {
+    "name": "Casa Vinicola Criserà",
+    "slug": "casa-vinicola-crisera",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.vinicrisera.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Casa Vinicola Gialdino Franco",
+    "slug": "casa-vinicola-gialdino-franco",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.casavinicolagialdino.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Casale Cappellieri",
+    "slug": "casale-cappellieri",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Ceratti Pasquale",
+    "slug": "ceratti-pasquale",
+    "province": "RC",
+    "municipality": "Casignana",
+    "website": "https://ceratti.it/",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Ceraudo",
+    "slug": "ceraudo",
+    "province": "KR",
+    "municipality": "Strongoli",
+    "website": "https://www.dattilo.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "medium",
+    "size_source": {
+      "hectares": 60.0,
+      "bottles_per_year": null,
+      "url": "https://www.dattilo.it"
+    }
+  },
+  {
+    "name": "Cerminara",
+    "slug": "cerminara",
+    "province": null,
+    "municipality": null,
+    "website": "https://cerminaravini.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Chimento",
+    "slug": "chimento",
+    "province": null,
+    "municipality": null,
+    "website": "https://cantinechimento.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly25/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Colacino Wines",
+    "slug": "colacino-wines",
+    "province": "CS",
+    "municipality": "Marzi",
+    "website": "https://colacinowines.com/",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Corte Domina",
+    "slug": "corte-domina",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cosimo Murace",
+    "slug": "cosimo-murace",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.docbivongi.it/aziende/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Cote di Franze",
+    "slug": "cote-di-franze",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.cotedifranze.it/home/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": 9.0,
+      "bottles_per_year": null,
+      "url": "https://www.cotedifranze.it/home/"
+    }
+  },
+  {
+    "name": "Azienda Agricola Dell'Aquila",
+    "slug": "dell-aquila",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://lnx.vinidellaquila.it/",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": 5.0,
+      "bottles_per_year": null,
+      "url": "https://lnx.vinidellaquila.it/"
+    }
+  },
+  {
+    "name": "Dell'Aera Vigneti & Cantina",
+    "slug": "dellaera-vigneti-e-cantina",
+    "province": "CZ",
+    "municipality": "Soveria Simeri",
+    "website": "https://dellaeravini.it/",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": "medium",
+    "size_source": {
+      "hectares": 30.0,
+      "bottles_per_year": null,
+      "url": "https://dellaeravini.it/"
+    }
+  },
+  {
+    "name": "Domenico Lavorata",
+    "slug": "domenico-lavorata",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.docbivongi.it/aziende/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Du Cropio",
+    "slug": "du-cropio",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Enotria",
+    "slug": "enotria",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://www.cantinaenotria.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Ernesto Riggio",
+    "slug": "ernesto-riggio",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.docbivongi.it/aziende/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Espedito Arcuri",
+    "slug": "espedito-arcuri",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Farneto del Principe",
+    "slug": "farneto-del-principe",
+    "province": "CS",
+    "municipality": "Altomonte",
+    "website": "https://www.farnetodelprincipe.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/"
+    ],
+    "size_hint": "large",
+    "size_source": {
+      "hectares": 100.0,
+      "bottles_per_year": null,
+      "url": "https://www.farnetodelprincipe.it"
+    }
+  },
+  {
+    "name": "Fattoria San Francesco",
+    "slug": "fattoria-san-francesco",
+    "province": "KR",
+    "municipality": "Cirò",
+    "website": "https://www.fattoriasanfrancesco.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Fattoria Santa Maria (Melissa)",
+    "slug": "fattoria-santa-maria",
+    "province": "KR",
+    "municipality": "Melissa",
+    "website": "https://www.fattoriasantamaria-melissa.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Fattorie Greco",
+    "slug": "fattorie-greco",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Ferrocinto",
+    "slug": "ferrocinto",
+    "province": "CS",
+    "municipality": "Castrovillari",
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Feudo dei Sanseverino",
+    "slug": "feudo-dei-sanseverino",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Feudo Gagliardi",
+    "slug": "feudo-gagliardi",
+    "province": "RC",
+    "municipality": "Roccella Ionica",
+    "website": "https://www.feudogagliardi.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "medium",
+    "size_source": {
+      "hectares": 25.0,
+      "bottles_per_year": null,
+      "url": "https://www.feudogagliardi.it"
+    }
+  },
+  {
+    "name": "Feudo Liguori",
+    "slug": "feudo-liguori",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.feudoliguori.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Feudo Santa Rosa",
+    "slug": "feudo-santa-rosa",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.docbivongi.it/aziende/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Fezzigna Vignaioli",
+    "slug": "fezzigna-vignaioli",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://www.fezzignavini.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": 4.0,
+      "bottles_per_year": 6000,
+      "url": "https://www.fezzignavini.it"
+    }
+  },
+  {
+    "name": "Francesco D'Agostino",
+    "slug": "francesco-dagostino",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Francesco Malena",
+    "slug": "francesco-malena",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Giovanni Pileggi",
+    "slug": "giovanni-pileggi",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.docbivongi.it/aziende/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Grutteria",
+    "slug": "grutteria",
+    "province": "CZ",
+    "municipality": "Lamezia Terme",
+    "website": "https://grutteriavini.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Ippolito 1845",
+    "slug": "ippolito-1845",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://www.ippolito1845.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "large",
+    "size_source": {
+      "hectares": 100.0,
+      "bottles_per_year": null,
+      "url": "https://www.ippolito1845.it"
+    }
+  },
+  {
+    "name": "Kairos 45",
+    "slug": "kairos-45",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "La Peschiera",
+    "slug": "la-peschiera",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "La Pizzuta del Principe",
+    "slug": "la-pizzuta-del-principe",
+    "province": "KR",
+    "municipality": "Strongoli",
+    "website": "https://www.lapizzutadelprincipe.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "large",
+    "size_source": {
+      "hectares": 100.0,
+      "bottles_per_year": null,
+      "url": "https://www.lapizzutadelprincipe.it"
+    }
+  },
+  {
+    "name": "L'Arciglione di Cataldo Calabretta",
+    "slug": "larciglione-di-cataldo-calabretta",
+    "province": null,
+    "municipality": null,
+    "website": "https://larciglione.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Le Conche",
+    "slug": "le-conche",
+    "province": "CS",
+    "municipality": "Bisignano",
+    "website": "https://www.leconche.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "medium",
+    "size_source": {
+      "hectares": 43.0,
+      "bottles_per_year": null,
+      "url": "https://www.leconche.it"
+    }
+  },
+  {
+    "name": "Librandi",
+    "slug": "librandi",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://www.librandi.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Maddalona del Casato",
+    "slug": "maddalona-del-casato",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://www.maddalonadelcasato.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": "medium",
+    "size_source": {
+      "hectares": 63.0,
+      "bottles_per_year": null,
+      "url": "https://www.maddalonadelcasato.it"
+    }
+  },
+  {
+    "name": "Magna Graecia Vini",
+    "slug": "magna-graecia-vini",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.magnagraeciavini.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": null,
+      "bottles_per_year": 8000,
+      "url": "https://www.magnagraeciavini.it"
+    }
+  },
+  {
+    "name": "Malaspina Consolato",
+    "slug": "malaspina-consolato",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Marrelli Wines - Le Verdi Praterie",
+    "slug": "marrelli-wines-le-verdi-praterie",
+    "province": "KR",
+    "municipality": "Isola di Capo Rizzuto",
+    "website": "https://marrelliwines.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": null,
+      "bottles_per_year": 20000,
+      "url": "https://marrelliwines.it"
+    }
+  },
+  {
+    "name": "Masseria Falvo 1727",
+    "slug": "masseria-falvo-1727",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.masseriafalvo.it/it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Mimmo Vinci",
+    "slug": "mimmo-vinci",
+    "province": "KR",
+    "municipality": "Cirò",
+    "website": "https://www.mimmovinci.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Morrone Davide",
+    "slug": "morrone-davide",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Odoardi",
+    "slug": "odoardi",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.cantineodoardi.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Poderi Marini",
+    "slug": "poderi-marini",
+    "province": "CS",
+    "municipality": "San Demetrio Corone",
+    "website": "https://www.poderimarini.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": "large",
+    "size_source": {
+      "hectares": 300.0,
+      "bottles_per_year": 70000,
+      "url": "https://www.poderimarini.it"
+    }
+  },
+  {
+    "name": "Prebenda",
+    "slug": "prebenda",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Rispoli di Procopio Gisella",
+    "slug": "rispoli-di-procopio-gisella",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.docbivongi.it/aziende/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Romano & Adamo",
+    "slug": "romano-e-adamo",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Russo & Longo",
+    "slug": "russo-e-longo",
+    "province": "KR",
+    "municipality": "Strongoli",
+    "website": "https://russoelongo.com/",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "medium",
+    "size_source": {
+      "hectares": 40.0,
+      "bottles_per_year": null,
+      "url": "https://russoelongo.com/"
+    }
+  },
+  {
+    "name": "Salvatore Caparra",
+    "slug": "salvatore-caparra",
+    "province": null,
+    "municipality": null,
+    "website": "https://salvatorecaparra.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Santino Lucà",
+    "slug": "santino-luca",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Scala Vigneti e Cantina",
+    "slug": "scala-vigneti-e-cantina",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.cantinascala.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Senatore Vini",
+    "slug": "senatore-vini",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://www.senatorevini.com",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Serracavallo",
+    "slug": "serracavallo",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.viniserracavallo.com",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": "medium",
+    "size_source": {
+      "hectares": 50.0,
+      "bottles_per_year": null,
+      "url": "https://www.viniserracavallo.com"
+    }
+  },
+  {
+    "name": "Serragiumenta Agricola",
+    "slug": "serragiumenta-agricola",
+    "province": "CS",
+    "municipality": "Altomonte",
+    "website": "https://serragiumenta.com/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Spadafora 1915",
+    "slug": "spadafora-1915",
+    "province": "CS",
+    "municipality": "Mangone",
+    "website": "https://spadafora1915.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Sposato Vineyard",
+    "slug": "sposato-vineyard",
+    "province": "CS",
+    "municipality": "Castrovillari",
+    "website": "https://www.sposatovineyard.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Stamati Viticoltori",
+    "slug": "stamati-viticoltori",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Statti",
+    "slug": "statti",
+    "province": "CZ",
+    "municipality": "Lamezia Terme",
+    "website": "https://www.statti.com",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "large",
+    "size_source": {
+      "hectares": 100.0,
+      "bottles_per_year": null,
+      "url": "https://www.statti.com"
+    }
+  },
+  {
+    "name": "Stragolia",
+    "slug": "stragolia",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Belmonte",
+    "slug": "tenuta-belmonte",
+    "province": "CS",
+    "municipality": "Altomonte",
+    "website": "https://www.tenutabelmonte.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Celimarro",
+    "slug": "tenuta-celimarro",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Contessa",
+    "slug": "tenuta-contessa",
+    "province": "CS",
+    "municipality": "Lattarico",
+    "website": "https://www.tenutacontessa.com",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Corno Valano",
+    "slug": "tenuta-corno-valano",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta del Castello",
+    "slug": "tenuta-del-castello",
+    "province": "CS",
+    "municipality": "Montegiordano",
+    "website": "https://www.tenutadelcastello.it/it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": 12.0,
+      "bottles_per_year": null,
+      "url": "https://www.tenutadelcastello.it/it"
+    }
+  },
+  {
+    "name": "Tenuta del Conte",
+    "slug": "tenuta-del-conte",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta del Travale",
+    "slug": "tenuta-del-travale",
+    "province": "CS",
+    "municipality": "Rovito",
+    "website": "https://www.tenutadeltravale.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Dieci Mani",
+    "slug": "tenuta-dieci-mani",
+    "province": null,
+    "municipality": null,
+    "website": "https://tenutadiecimani.com/en",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.docbivongi.it/aziende/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Ferrari",
+    "slug": "tenuta-ferrari",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Fonte",
+    "slug": "tenuta-fonte",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.docbivongi.it/aziende/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Iannibelli",
+    "slug": "tenuta-iannibelli",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Iuzzolini",
+    "slug": "tenuta-iuzzolini",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://www.tenutaiuzzolini.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Lonetti",
+    "slug": "tenuta-lonetti",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Macchione",
+    "slug": "tenuta-macchione",
+    "province": "CZ",
+    "municipality": "Nocera Terinese",
+    "website": "https://www.tenutamacchione.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Regina di Sant'Angelo",
+    "slug": "tenuta-regina-di-santangelo",
+    "province": "RC",
+    "municipality": "Reggio Calabria",
+    "website": "https://www.tenutareginadisantangelo.it",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Renda",
+    "slug": "tenuta-renda",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Santa Venere / Akra Vini di Calabria",
+    "slug": "tenuta-santa-venere-akra-vini-di-calabria",
+    "province": "CS",
+    "municipality": "Acri",
+    "website": "https://akravinidicalabria.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenuta Strancia",
+    "slug": "tenuta-strancia",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenute De Giglio",
+    "slug": "tenute-de-giglio",
+    "province": null,
+    "municipality": null,
+    "website": "https://tenutedegiglio.it/",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly25/"
+    ],
+    "size_hint": "medium",
+    "size_source": {
+      "hectares": 42.0,
+      "bottles_per_year": null,
+      "url": "https://tenutedegiglio.it/"
+    }
+  },
+  {
+    "name": "Tenute Madeo",
+    "slug": "tenute-madeo",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenute Pacelli",
+    "slug": "tenute-pacelli",
+    "province": "CS",
+    "municipality": "Malvito",
+    "website": "https://www.tenutepacelli.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tenute Paese",
+    "slug": "tenute-paese",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.tenutepaese.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": 7.0,
+      "bottles_per_year": null,
+      "url": "https://www.tenutepaese.it"
+    }
+  },
+  {
+    "name": "Termine Grosso",
+    "slug": "termine-grosso",
+    "province": "KR",
+    "municipality": "Roccabernarda",
+    "website": "https://www.terminegrosso.com",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": 13.0,
+      "bottles_per_year": null,
+      "url": "https://www.terminegrosso.com"
+    }
+  },
+  {
+    "name": "Terre della Costa Viola",
+    "slug": "terre-della-costa-viola",
+    "province": "RC",
+    "municipality": "Marinella di Bagnara Calabra",
+    "website": "https://www.terredellacostaviola.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Terre di Balbia",
+    "slug": "terre-di-balbia",
+    "province": null,
+    "municipality": null,
+    "website": "https://terredibalbia.it/",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Terre di Vita",
+    "slug": "terre-di-vita",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Tramontana Vini",
+    "slug": "tramontana-vini",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Viglianti Maria Immacolata",
+    "slug": "viglianti-maria-immacolata",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Vigna De Franco",
+    "slug": "vigna-de-franco",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Vigneti Ferraro",
+    "slug": "vigneti-ferraro",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.vignetiferraro.it",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Vigneti Vumbaca",
+    "slug": "vigneti-vumbaca",
+    "province": "KR",
+    "municipality": "Cirò",
+    "website": "https://vignetivumbaca.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Vini Giuseppe Pipita",
+    "slug": "vini-giuseppe-pipita",
+    "province": null,
+    "municipality": null,
+    "website": "https://www.vinigiuseppepipita.com",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/"
+    ],
+    "size_hint": "small",
+    "size_source": {
+      "hectares": 8.0,
+      "bottles_per_year": null,
+      "url": "https://www.vinigiuseppepipita.com"
+    }
+  },
+  {
+    "name": "Vini Mauro",
+    "slug": "vini-mauro",
+    "province": null,
+    "municipality": null,
+    "website": null,
+    "website_has_wine_sheets": null,
+    "listed_on": [
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Zagarella",
+    "slug": "zagarella",
+    "province": null,
+    "municipality": null,
+    "website": "https://aziendazagarella.it/",
+    "website_has_wine_sheets": true,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/"
+    ],
+    "size_hint": null,
+    "size_source": null
+  },
+  {
+    "name": "Zito",
+    "slug": "zito",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://zito.it/",
+    "website_has_wine_sheets": false,
+    "listed_on": [
+      "https://www.arsacweb.it/calabria-vinitaly-2026/",
+      "https://www.arsacweb.it/vinitaly25/",
+      "https://www.arsacweb.it/vinitaly-and-the-city-calabria-in-wine-2025/",
+      "https://www.arsacweb.it/calabria-vinitaly-agrifood-and-sol-vinitaly-and-the-city-2023/",
+      "https://www.vinitaly.com/media/eqodx55w/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://www.vinitaly.com/media/a1tptglt/vinitalyandthecity-calabria_lista-espositori.pdf",
+      "https://calabria.meranowinefestival.com/downloads/MWF-CALABRIA-2026.pdf"
+    ],
+    "size_hint": null,
+    "size_source": null
+  }
+]

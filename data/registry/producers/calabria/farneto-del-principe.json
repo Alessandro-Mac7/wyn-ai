@@ -1,0 +1,697 @@
+{
+  "producer": {
+    "name": "Farneto del Principe",
+    "slug": "farneto-del-principe",
+    "province": "CS",
+    "municipality": "Altomonte",
+    "website": "https://www.farnetodelprincipe.it/",
+    "hectares": 100,
+    "history": "Azienda agricola su una collina ai piedi di Altomonte, nel Cosentino, con oltre vent'anni di storia. Lavora in biologico e punta sui vitigni autoctoni: Magliocco, Calabrese, Guarnaccia e Castiglione.",
+    "region": "Calabria"
+  },
+  "producer_sources": {
+    "province": "https://www.farnetodelprincipe.it/",
+    "municipality": "https://www.farnetodelprincipe.it/",
+    "website": "https://www.farnetodelprincipe.it/",
+    "hectares": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-catalogo.pdf",
+    "history": "https://www.farnetodelprincipe.it/",
+    "region": "https://www.farnetodelprincipe.it/"
+  },
+  "labels": [
+    {
+      "name": "Ricupo",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco"
+        },
+        {
+          "name": "Calabrese"
+        },
+        {
+          "name": "Castiglione"
+        }
+      ],
+      "altitude_min_m": 200,
+      "altitude_max_m": 350,
+      "harvest": "manual",
+      "farming": "organic_certified",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio",
+        "barrique di rovere francese"
+      ],
+      "oak": "barrique",
+      "bottle_aging_months": 6,
+      "aging_months": 14,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Ricupo.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Ricupo.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Ricupo.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Ricupo.pdf"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Ricupo.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Ricupo.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Ricupo.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Ricupo.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Ricupo.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Ricupo.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 5,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 5,
+        "sapidity": 3,
+        "body": 5,
+        "flavor_intensity": 5,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Rosso di grande struttura con almeno quattordici mesi di barrique. Frutta nera, spezie e legno, tannino fitto e finale molto lungo.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 60
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        }
+      ]
+    },
+    {
+      "name": "Calabrese",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Calabrese",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 200,
+      "altitude_max_m": 350,
+      "harvest": "manual",
+      "farming": "organic_certified",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "bottle_aging_months": 3,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Calabrese.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Calabrese.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Calabrese.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Calabrese.pdf"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Calabrese.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Calabrese.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Calabrese.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Calabrese.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Calabrese.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Calabrese in purezza maturato in acciaio. Ribes nero e ciliegia, corpo pieno e tannino morbido, da carni e formaggi di media stagionatura.",
+        "serving_temp_min": 17,
+        "serving_temp_max": 19,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "ribes nero"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        }
+      ]
+    },
+    {
+      "name": "Gratus",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 200,
+      "altitude_max_m": 350,
+      "harvest": "manual",
+      "farming": "organic_certified",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "bottle_aging_months": 3,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Gratus.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Gratus.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Gratus.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Gratus.pdf"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Gratus.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Gratus.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Gratus.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Gratus.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Gratus.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Magliocco in purezza, caldo e avvolgente. Piccoli frutti rossi e neri, tannino dolce e morbido.",
+        "serving_temp_min": 17,
+        "serving_temp_max": 19,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mirtillo"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "earthy",
+          "origin": "primary",
+          "descriptor": "sottobosco"
+        }
+      ]
+    },
+    {
+      "name": "Palatinus",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 200,
+      "altitude_max_m": 350,
+      "harvest": "manual",
+      "farming": "organic_certified",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "bottle_aging_months": 3,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Palatinus.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Palatinus.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Palatinus.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Palatinus.pdf"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Palatinus.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Palatinus.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Palatinus.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Palatinus.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Palatinus.pdf"
+        }
+      },
+      "profile": {
+        "color": "deep_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato intenso di Magliocco dolce. Ciliegia e fragolina di bosco, sapido e minerale con finale lungo e un tocco dolce.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragolina di bosco"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "sapidita minerale"
+        }
+      ]
+    },
+    {
+      "name": "Milbesium",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Malvasia aromatica",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 200,
+      "altitude_max_m": 350,
+      "harvest": "manual",
+      "farming": "organic_certified",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "bottle_aging_months": 3,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Milbesium.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Milbesium.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Milbesium.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Milbesium.pdf"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Milbesium.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Milbesium.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Milbesium.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Milbesium.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Milbesium.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Malvasia aromatica in acciaio, di colore chiaro. Frutta matura e fiori bianchi, sapido e minerale, adatto a crudi di mare e zuppe delicate.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "frutta matura"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota minerale"
+        }
+      ]
+    },
+    {
+      "name": "Balbino",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Montonico",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 200,
+      "altitude_max_m": 350,
+      "harvest": "manual",
+      "farming": "organic_certified",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "bottle_aging_months": 3,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Balbino.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Balbino.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Balbino.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Balbino.pdf"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Balbino.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Balbino.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Balbino.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Balbino.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.farnetodelprincipe.it/schede/Farneto-del-Principe-Balbino.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Montonico in acciaio, con fiori bianchi e frutta esotica. Morbido ma con acidita ben presente e bocca minerale, da pesce e formaggi freschi.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "frutta esotica"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota minerale"
+        }
+      ]
+    }
+  ]
+}

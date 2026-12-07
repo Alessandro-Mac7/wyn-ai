@@ -1,0 +1,673 @@
+{
+  "producer": {
+    "name": "Le Conche",
+    "province": "CS",
+    "municipality": "Bisignano",
+    "region": "Calabria",
+    "website": "https://www.leconche.it",
+    "producer_type": "estate",
+    "hectares": 5,
+    "history": "Azienda agricola a Bisignano, sulle colline verso il fiume Duglia a circa 500 metri. Su 43 ettari, cinque sono vigneti di impianto recente condotti in biologico, puntati su magliocco dolce e mantonico bianco, accanto a uliveti e all'allevamento del suino nero di Calabria.",
+    "slug": "le-conche"
+  },
+  "producer_sources": {
+    "province": "https://www.leconche.it/contatti/",
+    "municipality": "https://www.leconche.it/contatti/",
+    "region": "https://www.leconche.it/contatti/",
+    "website": "https://www.leconche.it/",
+    "producer_type": "https://www.leconche.it/i-vini/",
+    "hectares": "https://www.leconche.it/i-vini/",
+    "history": "https://www.leconche.it/i-vini/"
+  },
+  "labels": [
+    {
+      "name": "Quercus",
+      "wine_type": "red",
+      "denomination": "terre-di-cosenza",
+      "altitude_min_m": 570,
+      "altitude_max_m": 570,
+      "soil": [
+        "collina prevalentemente sabbioso e poco fertile"
+      ],
+      "training_system": "cordone speronato",
+      "farming": "organic_certified",
+      "subzone": "Colline del Crati",
+      "mentions": [
+        "riserva"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce",
+          "percent": 100
+        }
+      ],
+      "harvest": "manual",
+      "maceration_days": 2,
+      "aging_months": 18,
+      "oak": "barrique",
+      "aging_vessels": [
+        "barrique di rovere francese"
+      ],
+      "bottle_aging_months": 6,
+      "sources": {
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        },
+        "subzone": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        },
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/quercus-rosso-dop-terre-di-cosenza/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Magliocco dolce in purezza, diciotto mesi in barrique francese. Frutta rossa matura, spezie e note tostate, corpo pieno e tannino vellutato.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "decant_sediment",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "silky",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta rossa matura"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "tostato"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "erbe aromatiche"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2022,
+          "abv": 14,
+          "drink_from": 2025,
+          "drink_until": 2032
+        }
+      ]
+    },
+    {
+      "name": "Flavius",
+      "wine_type": "red",
+      "denomination": "terre-di-cosenza",
+      "altitude_min_m": 570,
+      "altitude_max_m": 570,
+      "soil": [
+        "collina prevalentemente sabbioso e poco fertile"
+      ],
+      "training_system": "cordone speronato",
+      "farming": "organic_certified",
+      "subzone": "Colline del Crati",
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce",
+          "percent": 100
+        }
+      ],
+      "harvest": "manual",
+      "maceration_days": 20,
+      "aging_months": 18,
+      "oak": "barrique",
+      "aging_vessels": [
+        "acciaio",
+        "barrique di rovere francese"
+      ],
+      "sources": {
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/flavius-rosso-dop-terre-di-cosenza/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/flavius-rosso-dop-terre-di-cosenza/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/flavius-rosso-dop-terre-di-cosenza/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/flavius-rosso-dop-terre-di-cosenza/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/flavius-rosso-dop-terre-di-cosenza/"
+        },
+        "subzone": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/flavius-rosso-dop-terre-di-cosenza/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/flavius-rosso-dop-terre-di-cosenza/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/flavius-rosso-dop-terre-di-cosenza/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/flavius-rosso-dop-terre-di-cosenza/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/flavius-rosso-dop-terre-di-cosenza/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/flavius-rosso-dop-terre-di-cosenza/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/flavius-rosso-dop-terre-di-cosenza/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Magliocco dolce, un anno in acciaio e sei mesi in barrique. Frutta matura e liquirizia, secco, caldo e morbido con tannino vellutato.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta matura"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2022,
+          "drink_from": 2024,
+          "drink_until": 2029
+        },
+        {
+          "year": 2023,
+          "drink_from": 2025,
+          "drink_until": 2030
+        }
+      ]
+    },
+    {
+      "name": "Rafiedu",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "altitude_min_m": 570,
+      "altitude_max_m": 570,
+      "soil": [
+        "collina prevalentemente sabbioso e poco fertile"
+      ],
+      "training_system": "cordone speronato",
+      "farming": "organic_certified",
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce",
+          "percent": 80
+        },
+        {
+          "name": "Syrah",
+          "percent": 20
+        }
+      ],
+      "harvest": "manual",
+      "oak": "none",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "sources": {
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/rafiedu-rosso-igp-calabria/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/rafiedu-rosso-igp-calabria/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/rafiedu-rosso-igp-calabria/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/rafiedu-rosso-igp-calabria/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/rafiedu-rosso-igp-calabria/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/rafiedu-rosso-igp-calabria/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/rafiedu-rosso-igp-calabria/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/rafiedu-rosso-igp-calabria/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/rafiedu-rosso-igp-calabria/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/rafiedu-rosso-igp-calabria/"
+        }
+      },
+      "profile": {
+        "color": "purple",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 4,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Magliocco dolce con una quota di syrah, salasso e lunga fermentazione in acciaio. Colore intenso, frutto fresco, secco e sapido.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "dense"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe nero"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        }
+      ]
+    },
+    {
+      "name": "Antonè",
+      "wine_type": "rose",
+      "denomination": "terre-di-cosenza",
+      "altitude_min_m": 570,
+      "altitude_max_m": 570,
+      "soil": [
+        "collina prevalentemente sabbioso e poco fertile"
+      ],
+      "training_system": "cordone speronato",
+      "farming": "organic_certified",
+      "subzone": "Colline del Crati",
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce",
+          "percent": 100
+        }
+      ],
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "sources": {
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/antone-rosato-dop-terre-di-cosenza/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/antone-rosato-dop-terre-di-cosenza/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/antone-rosato-dop-terre-di-cosenza/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/antone-rosato-dop-terre-di-cosenza/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/antone-rosato-dop-terre-di-cosenza/"
+        },
+        "subzone": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/antone-rosato-dop-terre-di-cosenza/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/antone-rosato-dop-terre-di-cosenza/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/antone-rosato-dop-terre-di-cosenza/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di magliocco dolce vinificato in bianco, color cerasuolo. Ciliegia al naso, in bocca fresco e sapido con buona persistenza.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "tulip",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        }
+      ]
+    },
+    {
+      "name": "Ilice",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "altitude_min_m": 570,
+      "altitude_max_m": 570,
+      "soil": [
+        "collina prevalentemente sabbioso e poco fertile"
+      ],
+      "training_system": "cordone speronato",
+      "farming": "organic_certified",
+      "grape_varieties": [
+        {
+          "name": "Mantonico bianco",
+          "percent": 80
+        },
+        {
+          "name": "Chardonnay",
+          "percent": 20
+        }
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "aging_months": 6,
+      "oak": "none",
+      "sources": {
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/ilice-igp-calabria/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/ilice-igp-calabria/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/ilice-igp-calabria/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/ilice-igp-calabria/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/ilice-igp-calabria/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/ilice-igp-calabria/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/ilice-igp-calabria/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/ilice-igp-calabria/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/ilice-igp-calabria/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/ilice-igp-calabria/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.leconche.it/prodotto/ilice-igp-calabria/"
+        }
+      },
+      "profile": {
+        "color": "greenish",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Mantonico bianco con chardonnay, vinificato in acciaio. Pesca gialla e sambuco, secco e fresco con buona sapidità.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca gialla"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "sambuco"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "sale"
+        }
+      ]
+    }
+  ]
+}

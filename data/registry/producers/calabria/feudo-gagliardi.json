@@ -1,0 +1,400 @@
+{
+  "producer": {
+    "name": "Feudo Gagliardi",
+    "province": "RC",
+    "municipality": "Caulonia",
+    "region": "Calabria",
+    "website": "https://www.feudogagliardi.it",
+    "producer_type": "estate",
+    "hectares": 6,
+    "history": "Azienda agricola e agrituristica di famiglia, nata attorno alla tenuta acquistata da Don Ciccio Vozzo nel 1972 e passata ai figli nel 1999. Le terre sono coltivate in biologico dal 1998 e la cantina ha la certificazione dal 2020. Sei ettari di vigneto, rinnovati con vitigni autoctoni.",
+    "slug": "feudo-gagliardi"
+  },
+  "producer_sources": {
+    "province": "https://www.feudogagliardi.it/info-e-prenotazioni/",
+    "municipality": "https://www.feudogagliardi.it/info-e-prenotazioni/",
+    "region": "https://www.feudogagliardi.it/info-e-prenotazioni/",
+    "website": "https://www.feudogagliardi.it/",
+    "producer_type": "https://www.feudogagliardi.it/la-nostra-storia/",
+    "hectares": "https://www.feudogagliardi.it/la-nostra-storia/",
+    "history": "https://www.feudogagliardi.it/la-nostra-storia/"
+  },
+  "labels": [
+    {
+      "name": "Castrum",
+      "wine_type": "red",
+      "denomination": "locride",
+      "grape_varieties": [
+        {
+          "name": "Calabrese",
+          "percent": 40
+        },
+        {
+          "name": "Greco nero",
+          "percent": 30
+        },
+        {
+          "name": "Magliocco",
+          "percent": 30
+        }
+      ],
+      "soil": [
+        "calcareo argilloso"
+      ],
+      "farming": "organic_certified",
+      "oak": "none",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "formats_ml": [
+        750
+      ],
+      "bottles_produced": 5000,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/castrum-feudo-gagliardi-2020/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/castrum-feudo-gagliardi-2020/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/castrum-feudo-gagliardi-2020/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/castrum-feudo-gagliardi-2020/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/castrum-feudo-gagliardi-2020/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/castrum-feudo-gagliardi-2020/"
+        },
+        "bottles_produced": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/castrum-feudo-gagliardi-2020/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso da uve calabresi e greco nero con un po' di magliocco, fermentato in acciaio senza legno. Frutto rosso e spezie, tannino presente ma non aspro, finale caldo.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe nero"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2020,
+          "abv": 13.5,
+          "drink_from": 2023,
+          "drink_until": 2028
+        }
+      ]
+    },
+    {
+      "name": "Biancamusa",
+      "wine_type": "white",
+      "denomination": "locride",
+      "grape_varieties": [
+        {
+          "name": "Mantonico bianco",
+          "percent": 50
+        },
+        {
+          "name": "Insolia",
+          "percent": 30
+        },
+        {
+          "name": "Malvasia",
+          "percent": 20
+        }
+      ],
+      "soil": [
+        "calcareo argilloso"
+      ],
+      "farming": "organic_certified",
+      "oak": "none",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "aging_months": 6,
+      "bottle_aging_months": 4,
+      "formats_ml": [
+        750
+      ],
+      "bottles_produced": 1500,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/biancamusa-feudo-gagliardi-2022/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/biancamusa-feudo-gagliardi-2022/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/biancamusa-feudo-gagliardi-2022/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/biancamusa-feudo-gagliardi-2022/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/biancamusa-feudo-gagliardi-2022/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/biancamusa-feudo-gagliardi-2022/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/biancamusa-feudo-gagliardi-2022/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/biancamusa-feudo-gagliardi-2022/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/biancamusa-feudo-gagliardi-2022/"
+        },
+        "bottles_produced": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/biancamusa-feudo-gagliardi-2022/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco fresco e floreale da mantonico, insolia e malvasia, fermentato a freddo in acciaio. Sale e freschezza sul frutto, corpo medio.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "cedro"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota salmastra"
+        }
+      ]
+    },
+    {
+      "name": "Stincuso",
+      "wine_type": "rose",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "calcareo argilloso"
+      ],
+      "farming": "organic_certified",
+      "oak": "none",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "aging_months": 6,
+      "bottle_aging_months": 4,
+      "maceration_days": 2,
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/stincuso-feudo-gagliardi-2021/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/stincuso-feudo-gagliardi-2021/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/stincuso-feudo-gagliardi-2021/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/stincuso-feudo-gagliardi-2021/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/stincuso-feudo-gagliardi-2021/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/stincuso-feudo-gagliardi-2021/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/stincuso-feudo-gagliardi-2021/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/stincuso-feudo-gagliardi-2021/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/stincuso-feudo-gagliardi-2021/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://www.feudogagliardi.it/product/stincuso-feudo-gagliardi-2021/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 2,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di gaglioppo con due giorni di macerazione, di colore intenso. Frutta rossa, fiori ed erbe, sapido e con un finale leggermente speziato.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "tulip",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "first",
+          "main"
+        ],
+        "tannin_quality": "rough"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "erbe aromatiche"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        }
+      ]
+    }
+  ]
+}

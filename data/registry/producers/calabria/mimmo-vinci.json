@@ -1,0 +1,348 @@
+{
+  "producer": {
+    "name": "Mimmo Vinci",
+    "slug": "mimmo-vinci",
+    "region": "Calabria",
+    "province": "KR",
+    "website": "https://www.mimmovinci.it"
+  },
+  "producer_sources": {
+    "region": "https://www.mimmovinci.it",
+    "province": "https://www.mimmovinci.it/wp-content/uploads/2025/04/chone.pdf",
+    "website": "https://www.mimmovinci.it"
+  },
+  "labels": [
+    {
+      "name": "Joseph47",
+      "wine_type": "rose",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "calcareo-argilloso"
+      ],
+      "training_system": "cordone speronato",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "aging_months": 5,
+      "maceration_days": 0,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/joseph47-–-Vino-Ciro-Doc-Rosato.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/joseph47-–-Vino-Ciro-Doc-Rosato.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/joseph47-–-Vino-Ciro-Doc-Rosato.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/joseph47-–-Vino-Ciro-Doc-Rosato.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/joseph47-–-Vino-Ciro-Doc-Rosato.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/joseph47-–-Vino-Ciro-Doc-Rosato.pdf"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/joseph47-–-Vino-Ciro-Doc-Rosato.pdf"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 2,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di Gaglioppo vinificato in bianco: fresco, leggero e morbido, con piccoli frutti rossi, un tocco floreale e di agrume. Si beve giovane e ben freddo.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragolina"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "lampone"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "petali di rosa"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "scorza di pompelmo rosa"
+        }
+      ]
+    },
+    {
+      "name": "Lacinio",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Pecorello"
+        },
+        {
+          "name": "Mantonico bianco"
+        }
+      ],
+      "soil": [
+        "calcareo-argilloso"
+      ],
+      "training_system": "cordone speronato",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "aging_months": 5,
+      "maceration_days": 0,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/lacinio-–-IGT-Indicazione-Geografica-Tipica-–-Vino-Bianco-prodotto-a-Ciro-1.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/lacinio-–-IGT-Indicazione-Geografica-Tipica-–-Vino-Bianco-prodotto-a-Ciro-1.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/lacinio-–-IGT-Indicazione-Geografica-Tipica-–-Vino-Bianco-prodotto-a-Ciro-1.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/lacinio-–-IGT-Indicazione-Geografica-Tipica-–-Vino-Bianco-prodotto-a-Ciro-1.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/lacinio-–-IGT-Indicazione-Geografica-Tipica-–-Vino-Bianco-prodotto-a-Ciro-1.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/lacinio-–-IGT-Indicazione-Geografica-Tipica-–-Vino-Bianco-prodotto-a-Ciro-1.pdf"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/lacinio-–-IGT-Indicazione-Geografica-Tipica-–-Vino-Bianco-prodotto-a-Ciro-1.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 2,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco da Pecorello e Mantonico, fermentato e affinato in acciaio: profumi floreali e di frutta a polpa bianca, sorso asciutto, fresco e di media struttura.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "pera"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca bianca"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "cedro"
+        }
+      ]
+    },
+    {
+      "name": "Chone",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "mentions": [
+        "classico",
+        "superiore"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "calcareo-argilloso"
+      ],
+      "training_system": "cordone speronato",
+      "maceration_days": 10,
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "aging_months": 13,
+      "bottle_aging_months": 2,
+      "sources": {
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/chone/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/chone.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/chone.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/chone.pdf"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/chone.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/chone.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/chone.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.mimmovinci.it/wp-content/uploads/2025/04/chone.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Gaglioppo in purezza maturato solo in acciaio: frutto rosso maturo netto, tannino evidente e acidità viva. Un rosso diretto, da tavola, che chiede piatti grassi o saporiti.",
+        "serving_temp_min": 15,
+        "serving_temp_max": 17,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "first",
+          "main"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 15
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia matura"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "macchia mediterranea"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        }
+      ]
+    }
+  ]
+}

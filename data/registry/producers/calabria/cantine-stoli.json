@@ -1,0 +1,206 @@
+{
+  "producer": {
+    "name": "Cantine Stoli",
+    "slug": "cantine-stoli",
+    "region": "Calabria",
+    "province": "RC",
+    "municipality": "Sant'Ilario dello Ionio",
+    "website": "https://cantinestoli.it/"
+  },
+  "producer_sources": {
+    "region": "https://cantinestoli.it/",
+    "province": "https://cantinestoli.it/",
+    "municipality": "https://cantinestoli.it/",
+    "website": "https://cantinestoli.it/"
+  },
+  "labels": [
+    {
+      "name": "Testagna",
+      "wine_type": "red",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Cabernet"
+        },
+        {
+          "name": "Nerello Calabrese"
+        },
+        {
+          "name": "Greco Nero"
+        }
+      ],
+      "aging_vessels": [
+        "anfora di ceramica"
+      ],
+      "aging_months": 24,
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinestoli.it/shop/testagna/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinestoli.it/shop/testagna/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinestoli.it/shop/testagna/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://cantinestoli.it/shop/testagna/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 4,
+        "sapidity": 4,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Rosso in anfora di ceramica: melograno e frutta rossa, cuoio e vaniglia. Fresco, succoso e di tannino rustico.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "rough",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "melograno"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "cuoio"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "lampone"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2023,
+          "abv": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Podagna",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco"
+        },
+        {
+          "name": "Malvasia"
+        }
+      ],
+      "aging_vessels": [
+        "anfora di ceramica"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinestoli.it/shop/podagna/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinestoli.it/shop/podagna/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://cantinestoli.it/shop/podagna/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 2,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Bianco in anfora, secco e snello: fieno e pompelmo giallo, finale piacevolmente amarognolo. Fresco.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "pompelmo giallo"
+        },
+        {
+          "family": "herbaceous",
+          "origin": "primary",
+          "descriptor": "fieno"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2022,
+          "abv": 12.5
+        }
+      ]
+    }
+  ]
+}

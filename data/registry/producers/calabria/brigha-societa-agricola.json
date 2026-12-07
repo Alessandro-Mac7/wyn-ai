@@ -1,0 +1,611 @@
+{
+  "producer": {
+    "name": "Brigha Società Agricola",
+    "province": "RC",
+    "municipality": "Bova",
+    "website": "https://www.brigha.com",
+    "history": "Le famiglie dei fondatori coltivano queste terre dai primi del Novecento, quando facevano vino per casa in una piccola cantina accanto al casolare. Brigha prende il nome dalla contrada di Bova, sulle pendici dell'Aspromonte, e unisce le due famiglie in un unico marchio.",
+    "slug": "brigha-societa-agricola",
+    "region": "Calabria"
+  },
+  "producer_sources": {
+    "province": "https://www.brigha.com/",
+    "municipality": "https://www.brigha.com/",
+    "website": "https://www.brigha.com/",
+    "history": "https://www.brigha.com/manifesto/",
+    "region": "https://www.brigha.com/"
+  },
+  "labels": [
+    {
+      "name": "Aspromontis Superior",
+      "wine_type": "red",
+      "denomination": "palizzi",
+      "grape_varieties": [
+        {
+          "name": "Calabrese (Nero d'Avola)",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 800,
+      "altitude_max_m": 800,
+      "soil": [
+        "argilla 40%",
+        "limo 30%",
+        "sabbia 30%"
+      ],
+      "training_system": "alberello",
+      "maceration_days": 6,
+      "aging_months": 18,
+      "aging_vessels": [
+        "steel"
+      ],
+      "bottle_aging_months": 6,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/aspromontis-superior/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/aspromontissuperior_schedatecnica.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/aspromontissuperior_schedatecnica.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/aspromontissuperior_schedatecnica.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/aspromontis-superior/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/aspromontis-superior/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/aspromontis-superior/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/aspromontis-superior/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/aspromontis-superior/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Nero d'Avola in acciaio, senza legno: frutto scuro maturo con un fondo di viola, corpo pieno e tannino presente ma non aspro.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia marasca"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "erbe mediterranee"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2021,
+          "abv": 13.5,
+          "drink_from": 2022,
+          "drink_until": 2027
+        }
+      ]
+    },
+    {
+      "name": "Amandolea Superior",
+      "wine_type": "red",
+      "denomination": "palizzi",
+      "grape_varieties": [
+        {
+          "name": "Calabrese (Nero d'Avola)",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 800,
+      "altitude_max_m": 800,
+      "soil": [
+        "argilla 40%",
+        "limo 30%",
+        "sabbia 30%"
+      ],
+      "training_system": "alberello",
+      "maceration_days": 14,
+      "aging_months": 13,
+      "aging_vessels": [
+        "steel",
+        "barrique"
+      ],
+      "oak": "barrique",
+      "bottle_aging_months": 10,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/amandolea-superior/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/amandoleasuperior_schedatecnica.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/amandoleasuperior_schedatecnica.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/amandoleasuperior_schedatecnica.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/amandolea-superior/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/amandolea-superior/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/amandolea-superior/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/amandolea-superior/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/amandolea-superior/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/amandolea-superior/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 5,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Nero d'Avola di collina con quattordici giorni di macerazione e barrique: frutta nera matura, spezie dolci e un tannino fitto che chiede carne.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola appassita"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti neri maturi"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie dolci da legno"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco dolce"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2021,
+          "abv": 13.5,
+          "drink_from": 2023,
+          "drink_until": 2030
+        }
+      ]
+    },
+    {
+      "name": "Aspromontis",
+      "wine_type": "red",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Syrah"
+        },
+        {
+          "name": "Merlot"
+        }
+      ],
+      "altitude_min_m": 800,
+      "altitude_max_m": 800,
+      "soil": [
+        "argilla 40%",
+        "limo 30%",
+        "sabbia 30%"
+      ],
+      "maceration_days": 5,
+      "aging_months": 15,
+      "aging_vessels": [
+        "steel"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/aspromontis/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/aspromontis_schedatecnica.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/aspromontis_schedatecnica.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/aspromontis_schedatecnica.pdf"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/aspromontis/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/aspromontis/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/aspromontis/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Syrah e Merlot affinati in acciaio: confettura di frutti rossi e una punta di pepe, tannino elegante e buona persistenza.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti rossi"
+        },
+        {
+          "family": "cooked_fruit",
+          "origin": "tertiary",
+          "descriptor": "confettura"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        }
+      ]
+    },
+    {
+      "name": "Amandolea",
+      "wine_type": "red",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Cabernet Sauvignon"
+        },
+        {
+          "name": "Merlot"
+        }
+      ],
+      "altitude_min_m": 800,
+      "altitude_max_m": 800,
+      "soil": [
+        "argilla 40%",
+        "limo 30%",
+        "sabbia 30%"
+      ],
+      "maceration_days": 3,
+      "aging_vessels": [
+        "steel",
+        "barrique"
+      ],
+      "oak": "barrique",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/amandolea/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/amandolea_schedatecnica.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/amandolea_schedatecnica.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/amandolea_schedatecnica.pdf"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/amandolea/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/amandolea/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/amandolea/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Cabernet e Merlot passati in barrique: more e ciliegie mature con una nota speziata, fresco e di buon corpo, ancora un po' rigido.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia matura"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        }
+      ]
+    },
+    {
+      "name": "Stilis",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Chardonnay"
+        },
+        {
+          "name": "Sauvignon Blanc"
+        }
+      ],
+      "altitude_min_m": 800,
+      "altitude_max_m": 800,
+      "soil": [
+        "argilla 40%",
+        "limo 30%",
+        "sabbia 30%"
+      ],
+      "maceration_days": 5,
+      "skin_contact_white": true,
+      "aging_months": 6,
+      "aging_vessels": [
+        "steel"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/stilis/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/stilis_schedatecnica.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/stilis_schedatecnica.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/wp-content/uploads/2023/03/stilis_schedatecnica.pdf"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/stilis/"
+        },
+        "skin_contact_white": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/stilis/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/stilis/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.brigha.com/vini/stilis/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Chardonnay e Sauvignon in acciaio, caldo ma fresco, con albicocca e una sapidità che tiene il finale.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "albicocca"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "herbaceous",
+          "origin": "primary",
+          "descriptor": "note erbacee"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta a polpa bianca"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1068 @@
+{
+  "producer": {
+    "name": "Cantine Bruni",
+    "province": "KR",
+    "municipality": "Melissa",
+    "website": "https://www.cantinebruni.it",
+    "own_grapes_only": true,
+    "history": "La famiglia Bruni, di Melissa, nel 1934 con Mario Bruni imbottigliò per la prima volta un vino con l'etichetta Melissa, premiato con medaglia d'oro alla mostra nazionale dell'agricoltura di Firenze. Oggi l'azienda, alla quarta generazione, lavora solo uve proprie tra Melissa e Carfizzi.",
+    "slug": "cantine-bruni",
+    "region": "Calabria"
+  },
+  "producer_sources": {
+    "province": "https://www.cantinebruni.it/la-storia/",
+    "municipality": "https://www.cantinebruni.it/la-storia/",
+    "website": "https://www.cantinebruni.it/",
+    "own_grapes_only": "https://www.cantinebruni.it/tenuta/",
+    "history": "https://www.cantinebruni.it/la-storia/",
+    "region": "https://www.cantinebruni.it/la-storia/"
+  },
+  "labels": [
+    {
+      "name": "Cirò Rosso",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 90
+        },
+        {
+          "name": "Merlot",
+          "percent": 10
+        }
+      ],
+      "soil": [
+        "argilloso",
+        "calcareo"
+      ],
+      "climate": "mediterranean",
+      "harvest": "manual",
+      "maceration_days": 20,
+      "aging_months": 4,
+      "aging_vessels": [
+        "steel",
+        "barrique"
+      ],
+      "oak": "barrique",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosso/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosso/"
+        },
+        "climate": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosso/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosso/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosso/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosso/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Gaglioppo con un po' di Merlot e quattro mesi di barrique: profumato di fiori e frutta rossa, corposo con tannino non troppo spinto.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta rossa"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie dolci"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti scuri"
+        }
+      ]
+    },
+    {
+      "name": "Cirò Bianco",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 80
+        },
+        {
+          "name": "Malvasia",
+          "percent": 20
+        }
+      ],
+      "soil": [
+        "argilloso",
+        "calcareo"
+      ],
+      "climate": "mediterranean",
+      "harvest": "manual",
+      "aging_vessels": [
+        "steel"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-bianco/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-bianco/"
+        },
+        "climate": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-bianco/"
+        }
+      },
+      "profile": {
+        "color": "greenish",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Greco bianco e Malvasia in acciaio: fiori e frutta, fresco e armonico, per antipasti leggeri e pesce.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta a polpa bianca"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Cirò Rosato",
+      "wine_type": "rose",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "argilloso",
+        "calcareo"
+      ],
+      "climate": "mediterranean",
+      "yield_q_ha": 85,
+      "harvest": "manual",
+      "aging_vessels": [
+        "steel"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosato/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosato/"
+        },
+        "climate": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosato/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosato/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/ciro-doc-rosato/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di Gaglioppo in acciaio: fiori e frutta rossa al naso, gusto ricco e morbido, versatile a tavola.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta rossa"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Nobili Melissesi Bianco",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 50
+        },
+        {
+          "name": "Chardonnay",
+          "percent": 50
+        }
+      ],
+      "soil": [
+        "argilloso",
+        "calcareo"
+      ],
+      "climate": "mediterranean",
+      "harvest": "manual",
+      "aging_vessels": [
+        "steel"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-bianco/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-bianco/"
+        },
+        "climate": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Greco bianco e Chardonnay in acciaio: frutta esotica e fiori, fresco e armonico, vino da piatti delicati.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "frutta esotica"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Nobili Melissesi Rosato",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "argilloso",
+        "calcareo"
+      ],
+      "climate": "mediterranean",
+      "yield_q_ha": 85,
+      "harvest": "manual",
+      "aging_vessels": [
+        "barrique"
+      ],
+      "oak": "barrique",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosato/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosato/"
+        },
+        "climate": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosato/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosato/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosato/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosato/"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di Gaglioppo maturato in barrique: fiori e frutta al naso, morbido e vivace, con più corpo di un rosato d'acciaio.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta rossa"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "nota di legno"
+        }
+      ]
+    },
+    {
+      "name": "Nobili Melissesi Rosso",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 80
+        },
+        {
+          "name": "Cabernet Sauvignon",
+          "percent": 20
+        }
+      ],
+      "soil": [
+        "argilloso",
+        "calcareo"
+      ],
+      "climate": "mediterranean",
+      "harvest": "manual",
+      "maceration_days": 20,
+      "aging_months": 4,
+      "aging_vessels": [
+        "steel",
+        "barrique"
+      ],
+      "oak": "barrique",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosso/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosso/"
+        },
+        "climate": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosso/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosso/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosso/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosso/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/nobili-melissesi-igt-calabria-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Gaglioppo e Cabernet con quattro mesi di barrique: frutti di bosco e spezie, morbido con tannini ben fusi.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia e spezie"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        }
+      ]
+    },
+    {
+      "name": "San Giù",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Cabernet Sauvignon",
+          "percent": 50
+        },
+        {
+          "name": "Syrah",
+          "percent": 25
+        },
+        {
+          "name": "Gaglioppo",
+          "percent": 25
+        }
+      ],
+      "soil": [
+        "argilloso",
+        "calcareo"
+      ],
+      "climate": "mediterranean",
+      "harvest": "manual",
+      "aging_months": 9,
+      "aging_vessels": [
+        "steel",
+        "barrique"
+      ],
+      "oak": "barrique",
+      "bottle_aging_months": 6,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-igt-calabria-rosso-san-giu/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-igt-calabria-rosso-san-giu/"
+        },
+        "climate": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-igt-calabria-rosso-san-giu/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-igt-calabria-rosso-san-giu/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-igt-calabria-rosso-san-giu/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-igt-calabria-rosso-san-giu/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-igt-calabria-rosso-san-giu/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-igt-calabria-rosso-san-giu/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Cabernet, Syrah e Gaglioppo con nove mesi di barrique francese: amarena e mora matura, strutturato e ancora in evoluzione.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora matura"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        }
+      ]
+    },
+    {
+      "name": "San Giù Limited Edition",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "soil": [
+        "argilloso",
+        "calcareo"
+      ],
+      "climate": "mediterranean",
+      "harvest": "manual",
+      "aging_months": 9,
+      "aging_vessels": [
+        "steel",
+        "barrique"
+      ],
+      "oak": "barrique",
+      "bottle_aging_months": 6,
+      "sources": {
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-limited-edition-igt-calabria-rosso-san-giu/"
+        },
+        "climate": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-limited-edition-igt-calabria-rosso-san-giu/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-limited-edition-igt-calabria-rosso-san-giu/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-limited-edition-igt-calabria-rosso-san-giu/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-limited-edition-igt-calabria-rosso-san-giu/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-limited-edition-igt-calabria-rosso-san-giu/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/san-giu-limited-edition-igt-calabria-rosso-san-giu/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 5,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 2,
+        "body": 5,
+        "flavor_intensity": 4,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Selezione di annate migliori di San Giù, nove mesi di barrique: amarena e mora matura, struttura piena e persistenza molto lunga.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora matura"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie sottili"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        }
+      ]
+    },
+    {
+      "name": "Survia",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Cabernet Sauvignon",
+          "percent": 80
+        },
+        {
+          "name": "Syrah",
+          "percent": 20
+        }
+      ],
+      "harvest": "manual",
+      "vinification_notes": "Selezione dei migliori grappoli raccolti a mano, seguita da appassimento naturale.",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/survia-igt-calabria-rosso/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/survia-igt-calabria-rosso/"
+        },
+        "vinification_notes": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/survia-igt-calabria-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 5,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 2,
+        "body": 5,
+        "flavor_intensity": 5,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Cabernet e Syrah da uve appassite: colore profondo, frutti di bosco maturi, molto corposo e caldo.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 45
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        },
+        {
+          "family": "cooked_fruit",
+          "origin": "tertiary",
+          "descriptor": "frutta surmatura"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie"
+        }
+      ]
+    },
+    {
+      "name": "Francesco II",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "sources": {},
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Rosso rubino intenso con frutti di bosco, tabacco e cacao: un vino strutturato da carni rosse, arrosti e selvaggina.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao"
+        }
+      ]
+    },
+    {
+      "name": "Marigiù",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Pecorello"
+        }
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinebruni.it/product/marigiu-pecorello/"
+        }
+      },
+      "profile": {
+        "color": "greenish",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Pecorello di colore chiaro con note erbacee e speziate: fresco e delicato, per antipasti di mare e risotti con salse bianche.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "herbaceous",
+          "origin": "primary",
+          "descriptor": "note erbacee"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "note speziate"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1466 @@
+{
+  "producer": {
+    "name": "Russo & Longo",
+    "slug": "russo-e-longo",
+    "region": "Calabria",
+    "province": "KR",
+    "municipality": "Strongoli",
+    "website": "https://russoelongo.com/",
+    "hectares": 20,
+    "history": "Russo & Longo nasce alla fine dell'Ottocento da un'azienda agricola di famiglia che coltivava vite, olivo e cereali e allevava bestiame. Il fondatore Felice Russo emigrò in America nel 1910 e, tornato dopo circa vent'anni, ampliò i terreni. Oggi l'azienda è alla quarta generazione."
+  },
+  "producer_sources": {
+    "region": "https://russoelongo.com/lazienda/",
+    "province": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf",
+    "municipality": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf",
+    "website": "https://russoelongo.com/",
+    "hectares": "https://russoelongo.com/lazienda/",
+    "history": "https://russoelongo.com/lazienda/"
+  },
+  "labels": [
+    {
+      "name": "Jachello",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "soil": [
+        "argilloso"
+      ],
+      "exposure": "sud-est",
+      "aging_vessels": [
+        "piccole botti di rovere"
+      ],
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Rosso di Gaglioppo e Greco nero affinato in piccole botti di rovere: frutti di bosco e spezie, poi cacao e frutta matura. Pieno, morbido e lungo.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutta matura"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        }
+      ]
+    },
+    {
+      "name": "Jachello XX",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "soil": [
+        "argilloso"
+      ],
+      "exposure": "sud-est",
+      "aging_vessels": [
+        "piccole botti di rovere"
+      ],
+      "sources": {
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/jachello-xx/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/jachello-xx/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/jachello-xx/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Edizione per i vent'anni del rosso simbolo della cantina, dallo stesso impianto e affinamento in rovere del Jachello: frutta nera, spezie e cacao, sorso pieno e persistente.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutta matura"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        }
+      ]
+    },
+    {
+      "name": "Decennio",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        }
+      ],
+      "oak": "large_cask",
+      "fermentation_vessels": [
+        "botti grandi in legno"
+      ],
+      "aging_vessels": [
+        "botti grandi in legno"
+      ],
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/decennio/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 4,
+        "sapidity": 4,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo fermentato e invecchiato in botti grandi di legno, nello stile tradizionale: ciliegia e frutta rossa, spezie e tabacco, tannino fitto e acidità viva.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie dolci"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        }
+      ]
+    },
+    {
+      "name": "Sacro Fuoco",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "training_system": "alberello",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/sacro-fuoco/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/sacro-fuoco/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo in purezza dalla vigna più vecchia, ad alberello e con selezione severa dei grappoli: ciliegia e frutti neri, erbe mediterranee, tannino fitto, lungo.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "macchia mediterranea"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        }
+      ]
+    },
+    {
+      "name": "Barak",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco"
+        }
+      ],
+      "harvest": "manual",
+      "vinification_notes": "Raccolta manuale, poi appassimento delle uve prima della vinificazione.",
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/barak/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/barak/"
+        },
+        "vinification_notes": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/barak/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 5,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 5,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "softness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Magliocco appassito: colore fitto, frutta nera matura e quasi sotto spirito, spezie. Sorso caldo, concentrato e avvolgente, con tannino ben presente.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese",
+          "meditation"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "cooked_fruit",
+          "origin": "tertiary",
+          "descriptor": "prugna cotta"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mirtillo"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe nero"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao"
+        }
+      ]
+    },
+    {
+      "name": "Pietra di Tesauro",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "exposure": "ovest",
+      "maceration_days": 7,
+      "oak": "barrique",
+      "aging_vessels": [
+        "barriques nuove"
+      ],
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/pietra-di-tesauro/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/pietra-di-tesauro/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/pietra-di-tesauro/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/pietra-di-tesauro/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/pietra-di-tesauro/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo e Greco nero con sette giorni di macerazione e passaggio in barriques nuove: spezie, liquirizia e cacao su frutta rossa. Pieno, vellutato e persistente.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao"
+        }
+      ]
+    },
+    {
+      "name": "Serra Barbara",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Sangiovese"
+        }
+      ],
+      "exposure": "nord-ovest",
+      "oak": "barrique",
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/serra-barbara/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/serra-barbara/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/serra-barbara/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 4,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Gaglioppo e Sangiovese con un breve passaggio in barriques: amarena, un accenno di spezia, sorso fresco, pieno e morbido, più agile del Jachello.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "first",
+          "main"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 15
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        }
+      ]
+    },
+    {
+      "name": "Virgani",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Magliocco"
+        }
+      ],
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/virgani/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso di ingresso da Gaglioppo e Magliocco, con un lieve passaggio in legno e imbottigliato in primavera: amarena e frutta matura, fresco e morbido.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 16,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "first",
+          "main"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta rossa matura"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        }
+      ]
+    },
+    {
+      "name": "Ois",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Pecorello"
+        }
+      ],
+      "oak": "large_cask",
+      "fermentation_vessels": [
+        "botti grandi in legno"
+      ],
+      "aging_vessels": [
+        "botti grandi in legno"
+      ],
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/ois/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 3,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Pecorello fermentato e invecchiato in botti grandi di legno: frutta a polpa gialla, fiori e una nota di legno dolce. Bianco di buona struttura e persistenza.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca gialla"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori di campo"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "erbe aromatiche"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia leggera"
+        }
+      ]
+    },
+    {
+      "name": "Malvasia e Sauvignon",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Malvasia"
+        },
+        {
+          "name": "Sauvignon blanc"
+        }
+      ],
+      "soil": [
+        "argilloso-calcareo"
+      ],
+      "training_system": "spalliera",
+      "exposure": "nord-est",
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/malvasia-e-sauvignon/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/malvasia-e-sauvignon/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/malvasia-e-sauvignon/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/malvasia-e-sauvignon/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Malvasia e Sauvignon blanc vinificati a temperatura controllata: frutta esotica, fiori e una punta speziata. Sorso pieno e morbido, con buon retrogusto.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "frutta esotica"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "nota speziata"
+        },
+        {
+          "family": "herbaceous",
+          "origin": "primary",
+          "descriptor": "erba fresca"
+        }
+      ]
+    },
+    {
+      "name": "Terre di Trezzi",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco"
+        }
+      ],
+      "exposure": "nord-est",
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/terre-di-trezzi/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/terre-di-trezzi/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Greco bianco vinificato a freddo con breve sosta sui lieviti: profumo di frutta intenso, sorso pieno, morbido e persistente.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        }
+      ]
+    },
+    {
+      "name": "Almarisa",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        }
+      ],
+      "harvest": "manual",
+      "oak": "large_cask",
+      "aging_vessels": [
+        "botti grandi di rovere"
+      ],
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/almarisa/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/almarisa/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 2,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosato di Gaglioppo con breve macerazione e rimontaggi, poi affinato sulle fecce fini in botti grandi di rovere. Più strutturato di un rosato di pronta beva, fresco e un po' tannico.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 14,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ],
+        "tannin_quality": "silky"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "lieviti"
+        }
+      ]
+    },
+    {
+      "name": "Colli di Ginestra",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        }
+      ],
+      "exposure": "nord-est",
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/colli-di-ginestra/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/colli-di-ginestra/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 2,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di Gaglioppo vinificato a temperatura controllata: profumo fruttato, gusto delicato ma pieno e morbido. Pronta beva.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "lampone"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "petali di rosa"
+        }
+      ]
+    },
+    {
+      "name": "R01 Bianco",
+      "wine_type": "sparkling",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Malvasia bianca"
+        }
+      ],
+      "exposure": "nord-est",
+      "sparkling_method": "tank",
+      "dosage": "extra_dry",
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/r01-bianco/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/r01-bianco/"
+        },
+        "sparkling_method": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/r01-bianco/"
+        },
+        "dosage": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/r01-bianco/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 2,
+        "alcohol": 2,
+        "softness": 2,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "sparkling",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Spumante extra dry di Malvasia bianca rifermentato in autoclave: crosta di pane e fiori, bollicina vivace e dolcezza appena percepibile.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "flute",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "crosta di pane"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "R01 Rosè",
+      "wine_type": "sparkling",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        }
+      ],
+      "training_system": "spalliera",
+      "soil": [
+        "argilloso-calcareo"
+      ],
+      "altitude_min_m": 200,
+      "altitude_max_m": 200,
+      "exposure": "nord-est",
+      "dosage": "extra_dry",
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/r01-rose/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/r01-rose/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/r01-rose/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/r01-rose/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/r01-rose/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/r01-rose/"
+        },
+        "dosage": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/r01-rose/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 2,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "sparkling",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Spumante rosato extra dry di Gaglioppo dopo breve macerazione a freddo: profumo di rosa, perlage persistente, gusto pieno e morbido.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "flute",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragolina"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "lampone"
+        }
+      ]
+    },
+    {
+      "name": "Balhoo",
+      "wine_type": "sparkling",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Greco bianco"
+        }
+      ],
+      "sparkling_method": "tank",
+      "formats_ml": [
+        750
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/balhoo/"
+        },
+        "sparkling_method": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/product/balhoo/"
+        },
+        "formats_ml": {
+          "type": "producer_sheet",
+          "url": "https://russoelongo.com/wp-content/uploads/2025/05/SCHEDE-VINI-2025.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 2,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 2,
+        "flavor_quality": 3,
+        "effervescence": "semi_sparkling",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Frizzante di Greco bianco rifermentato in autoclave, leggero e fresco, con fiori bianchi e agrumi. Si serve molto freddo come aperitivo.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela verde"
+        }
+      ]
+    }
+  ]
+}

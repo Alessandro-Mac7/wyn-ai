@@ -1,0 +1,2418 @@
+{
+  "producer": {
+    "name": "Cantine De Luca",
+    "slug": "cantine-de-luca",
+    "region": "Calabria",
+    "province": "KR",
+    "municipality": "Melissa",
+    "website": "https://www.vinideluca.com",
+    "history": "La sede legale è a Melissa; il sito indica l'attività dal 1994 e cantine a Melissa e a Torre Melissa."
+  },
+  "producer_sources": {
+    "region": "https://www.vinideluca.com",
+    "province": "https://www.vinideluca.com",
+    "municipality": "https://www.vinideluca.com",
+    "website": "https://www.vinideluca.com",
+    "history": "https://www.vinideluca.com"
+  },
+  "labels": [
+    {
+      "name": "Pregiato Rosso",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Nerello Calabrese"
+        },
+        {
+          "name": "Cabernet"
+        }
+      ],
+      "altitude_min_m": 150,
+      "altitude_max_m": 150,
+      "soil": [
+        "medio impasto argilloso e calcareo"
+      ],
+      "harvest": "manual",
+      "aging_vessels": [
+        "steel",
+        "barrique"
+      ],
+      "aging_months": 15,
+      "oak": "barrique",
+      "bottle_aging_months": 3,
+      "exposure": "sud-est",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-rosso/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-rosso/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-rosso/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-rosso/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-rosso/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-rosso/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-rosso/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-rosso/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Rosso pieno con tannino fitto e frutto maturo, speziato per il passaggio in barrique usata. Chiude lungo e asciutto.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora matura"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe nero"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        }
+      ]
+    },
+    {
+      "name": "Primula Rosso",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Merlot"
+        },
+        {
+          "name": "Syrah"
+        }
+      ],
+      "altitude_min_m": 100,
+      "altitude_max_m": 100,
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "training_system": "cordone speronato/Guyot",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosso/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosso/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosso/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosso/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosso/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso fresco e lineare, frutto rosso con una vena balsamica e tannino ben integrato. Da tavola di ogni giorno.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "nota balsamica"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        }
+      ]
+    },
+    {
+      "name": "1949",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Nerello Calabrese"
+        },
+        {
+          "name": "Gaglioppo"
+        }
+      ],
+      "altitude_min_m": 150,
+      "altitude_max_m": 150,
+      "soil": [
+        "argilloso"
+      ],
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "aging_vessels": [
+        "steel",
+        "barrique"
+      ],
+      "aging_months": 22,
+      "oak": "mixed",
+      "oak_toast": "medium",
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/1949/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/1949/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/1949/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/1949/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/1949/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/1949/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/1949/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/1949/"
+        },
+        "oak_toast": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/1949/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/1949/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 5,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 5,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Rosso concentrato, con frutta rossa in confettura e spezie tostate dal legno. Corpo pieno e finale lungo.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 45
+      },
+      "aromas": [
+        {
+          "family": "cooked_fruit",
+          "origin": "tertiary",
+          "descriptor": "confettura di frutti rossi"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "tostato"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        }
+      ]
+    },
+    {
+      "name": "Donna Caterina Rosso",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Nerello Calabrese"
+        },
+        {
+          "name": "Merlot"
+        }
+      ],
+      "altitude_min_m": 160,
+      "altitude_max_m": 160,
+      "soil": [
+        "medio impasto argilloso e calcareo"
+      ],
+      "harvest": "manual",
+      "malolactic": "full",
+      "aging_vessels": [
+        "steel"
+      ],
+      "bottle_aging_months": 3,
+      "training_system": "alberello",
+      "exposure": "sud-est",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-caterina-rosso/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-caterina-rosso/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-caterina-rosso/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-caterina-rosso/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-caterina-rosso/"
+        },
+        "malolactic": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-caterina-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-caterina-rosso/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-caterina-rosso/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-caterina-rosso/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-caterina-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso morbido con frutta rossa e un accenno di spezie. Tannino misurato, adatto a carni alla griglia e salumi piccanti.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        },
+        {
+          "family": "dairy",
+          "origin": "secondary",
+          "descriptor": "nota lattica da malolattica"
+        }
+      ]
+    },
+    {
+      "name": "Melisseo Rosso Superiore",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "mentions": [
+        "superiore"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 200,
+      "altitude_max_m": 200,
+      "soil": [
+        "medio impasto argilloso e calcareo"
+      ],
+      "harvest": "manual",
+      "farming": "organic_certified",
+      "aging_vessels": [
+        "steel",
+        "barrique"
+      ],
+      "aging_months": 20,
+      "oak": "barrique",
+      "bottle_aging_months": 3,
+      "exposure": "sud-est",
+      "sources": {
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melisseo-rosso-superiore/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melisseo-rosso-superiore/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melisseo-rosso-superiore/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melisseo-rosso-superiore/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melisseo-rosso-superiore/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melisseo-rosso-superiore/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melisseo-rosso-superiore/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melisseo-rosso-superiore/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melisseo-rosso-superiore/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melisseo-rosso-superiore/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melisseo-rosso-superiore/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melisseo-rosso-superiore/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo biologico affinato in barrique usata: frutto maturo, note eteree e tannino morbido. Lungo in bocca.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia matura"
+        },
+        {
+          "family": "ethereal",
+          "origin": "tertiary",
+          "descriptor": "note eteree"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie dolci"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        }
+      ]
+    },
+    {
+      "name": "Cirò Rosso",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/ciro-rosso-d-o-p/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Gaglioppo asciutto e caldo, frutto maturo e tannino ancora un poco asciutto. Vino da tavola della tradizione.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "rough"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia matura"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        }
+      ]
+    },
+    {
+      "name": "Melissa Rosso",
+      "wine_type": "red",
+      "denomination": "melissa",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Greco Bianco"
+        }
+      ],
+      "altitude_min_m": 180,
+      "altitude_max_m": 180,
+      "soil": [
+        "medio impasto argilloso e calcareo"
+      ],
+      "harvest": "manual",
+      "aging_vessels": [
+        "steel"
+      ],
+      "aging_months": 8,
+      "bottle_aging_months": 2,
+      "training_system": "cordone orizzontale speronato",
+      "exposure": "sud-est",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-rosso-d-o-c/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-rosso-d-o-c/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-rosso-d-o-c/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-rosso-d-o-c/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-rosso-d-o-c/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-rosso-d-o-c/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-rosso-d-o-c/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-rosso-d-o-c/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-rosso-d-o-c/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-rosso-d-o-c/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso leggero e fruttato, con note floreali. Poco tannino, beva facile con la cucina mediterranea.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori rossi"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        }
+      ]
+    },
+    {
+      "name": "Nettare di Abramo Rosso",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 200,
+      "altitude_max_m": 200,
+      "soil": [
+        "medio impasto argilloso e calcareo"
+      ],
+      "harvest": "manual",
+      "farming": "organic_certified",
+      "aging_vessels": [
+        "steel"
+      ],
+      "aging_months": 12,
+      "oak": "none",
+      "bottle_aging_months": 3,
+      "training_system": "cordone orizzontale speronato e alberello",
+      "exposure": "sud-est",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/nettare-di-abramo-rosso/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/nettare-di-abramo-rosso/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/nettare-di-abramo-rosso/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/nettare-di-abramo-rosso/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/nettare-di-abramo-rosso/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/nettare-di-abramo-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/nettare-di-abramo-rosso/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/nettare-di-abramo-rosso/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/nettare-di-abramo-rosso/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/nettare-di-abramo-rosso/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/nettare-di-abramo-rosso/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/nettare-di-abramo-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo biologico in acciaio, frutta matura e spezie delicate. Tannino presente ma in equilibrio con il corpo.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "dense"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta rossa matura"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie delicate"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        }
+      ]
+    },
+    {
+      "name": "Vintage Rosso",
+      "wine_type": "red",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Sangiovese"
+        },
+        {
+          "name": "Syrah"
+        }
+      ],
+      "altitude_min_m": 100,
+      "altitude_max_m": 100,
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "aging_vessels": [
+        "steel"
+      ],
+      "aging_months": 6,
+      "training_system": "Guyot",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosso/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosso/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosso/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosso/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosso/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosso/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 2,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosso semplice e fruttato con una nota speziata leggera. Fresco, adatto a pizza e piatti al pomodoro.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie delicate"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        }
+      ]
+    },
+    {
+      "name": "Pregiato Bianco",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 180,
+      "altitude_max_m": 180,
+      "soil": [
+        "medio impasto argilloso e calcareo"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "aging_vessels": [
+        "steel",
+        "barrique"
+      ],
+      "oak": "barrique",
+      "training_system": "cordone orizzontale speronato e alberello",
+      "exposure": "sud-est",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-bianco/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-bianco/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-bianco/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-bianco/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-bianco/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-bianco/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-bianco/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/pregiato-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Greco bianco con un breve passaggio in barrique usata: fiori e spezie, freschezza e sapidità. Finale lungo.",
+        "serving_temp_min": 13,
+        "serving_temp_max": 15,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "nota di legno"
+        }
+      ]
+    },
+    {
+      "name": "Primula Bianco",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco"
+        },
+        {
+          "name": "Pecorello"
+        },
+        {
+          "name": "Mantonico"
+        }
+      ],
+      "altitude_min_m": 80,
+      "altitude_max_m": 80,
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-bianco/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-bianco/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-bianco/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-bianco/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-bianco/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco leggero con frutta a polpa gialla e fiori, fresco e sapido.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca gialla"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Donna Cristina Bianco",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 130,
+      "altitude_max_m": 130,
+      "soil": [
+        "medio impasto argilloso e calcareo"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "lees_months": 1,
+      "exposure": "sud-est",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-cristina-bianco/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-cristina-bianco/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-cristina-bianco/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-cristina-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-cristina-bianco/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-cristina-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-cristina-bianco/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-cristina-bianco/"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-cristina-bianco/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-cristina-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Greco bianco con frutta matura e fiori, equilibrato tra freschezza e morbidezza. Qualche settimana sulle fecce gli dà rotondità.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 14,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "frutta matura a polpa gialla"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "fecce fini"
+        }
+      ]
+    },
+    {
+      "name": "Doride Bianco",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 170,
+      "altitude_max_m": 170,
+      "soil": [
+        "medio impasto argilloso e calcareo"
+      ],
+      "harvest": "manual",
+      "farming": "organic_certified",
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "aging_vessels": [
+        "steel",
+        "barrique"
+      ],
+      "oak": "barrique",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/doride-bianco/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/doride-bianco/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/doride-bianco/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/doride-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/doride-bianco/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/doride-bianco/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/doride-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/doride-bianco/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/doride-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Bianco biologico con un passaggio in barrique usata: bouquet ricco, fresco e sapido con finale soddisfacente.",
+        "serving_temp_min": 13,
+        "serving_temp_max": 15,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "cedro"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "nota di legno"
+        }
+      ]
+    },
+    {
+      "name": "Cirò Bianco",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco",
+          "percent": 100
+        }
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/ciro-bianco-d-o-p/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Greco bianco delicato con note floreali, fresco, sapido e rotondo al palato.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        }
+      ]
+    },
+    {
+      "name": "Melissa Bianco",
+      "wine_type": "white",
+      "denomination": "melissa",
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco"
+        },
+        {
+          "name": "Malvasia"
+        }
+      ],
+      "altitude_min_m": 150,
+      "altitude_max_m": 150,
+      "soil": [
+        "medio impasto argilloso e calcareo"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "lees_months": 1,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-bianco-d-o-c/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-bianco-d-o-c/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-bianco-d-o-c/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-bianco-d-o-c/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-bianco-d-o-c/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-bianco-d-o-c/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-bianco-d-o-c/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-bianco-d-o-c/"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/melissa-bianco-d-o-c/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco leggero, floreale e fruttato, fresco ed equilibrato. Adatto all'aperitivo.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca bianca"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Gocce di Marinella Bianco",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 170,
+      "altitude_max_m": 170,
+      "soil": [
+        "tendente argilloso e mediamente calcareo"
+      ],
+      "harvest": "manual",
+      "farming": "organic_certified",
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "lees_months": 1,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/gocce-di-marinella-bianco/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/gocce-di-marinella-bianco/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/gocce-di-marinella-bianco/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/gocce-di-marinella-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/gocce-di-marinella-bianco/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/gocce-di-marinella-bianco/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/gocce-di-marinella-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/gocce-di-marinella-bianco/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/gocce-di-marinella-bianco/"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/gocce-di-marinella-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Greco biologico con fiori e frutta, equilibrio tra freschezza e morbidezza e buona persistenza.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 14,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "fecce fini"
+        }
+      ]
+    },
+    {
+      "name": "Vintage Bianco",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Trebbiano"
+        },
+        {
+          "name": "Zibibbo"
+        }
+      ],
+      "altitude_min_m": 80,
+      "altitude_max_m": 80,
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "aging_months": 4,
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-bianco/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-bianco/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-bianco/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-bianco/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-bianco/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-bianco/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 2,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 2,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 2,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco semplice con frutta bianca e fiori, fresco e fruttato. Pensato per l'aperitivo.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta bianca"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Primula Rosato",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Merlot"
+        },
+        {
+          "name": "Syrah"
+        }
+      ],
+      "altitude_min_m": 100,
+      "altitude_max_m": 100,
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosato/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosato/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosato/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosato/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosato/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosato/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/primula-rosato/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato fresco e sapido con frutta rossa e fiori. Molto beverino.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        }
+      ]
+    },
+    {
+      "name": "Donna Antonietta Rosato",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Nerello Calabrese"
+        }
+      ],
+      "altitude_min_m": 150,
+      "altitude_max_m": 150,
+      "soil": [
+        "medio impasto argilloso e calcareo"
+      ],
+      "exposure": "sud-est",
+      "lees_months": 3,
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-antonietta-rosato/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-antonietta-rosato/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-antonietta-rosato/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-antonietta-rosato/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-antonietta-rosato/"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-antonietta-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-antonietta-rosato/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/donna-antonietta-rosato/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato cerasuolo di buon corpo, fresco, morbido e vivace. Frutto rosso tenero.",
+        "serving_temp_min": 13,
+        "serving_temp_max": 15,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "fecce fini"
+        }
+      ]
+    },
+    {
+      "name": "Cirò Rosato",
+      "wine_type": "rose",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/ciro-rosato-d-o-p/"
+        }
+      },
+      "profile": {
+        "color": "deep_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato intenso di Gaglioppo, fresco, sapido e fruttato.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        }
+      ]
+    },
+    {
+      "name": "Terra Melissese Rosato",
+      "wine_type": "rose",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 70,
+      "altitude_max_m": 70,
+      "soil": [
+        "medio impasto e lievemente calcareo"
+      ],
+      "harvest": "manual",
+      "farming": "organic_certified",
+      "lees_months": 2,
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/terra-melissese-rosato/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/terra-melissese-rosato/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/terra-melissese-rosato/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/terra-melissese-rosato/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/terra-melissese-rosato/"
+        },
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/terra-melissese-rosato/"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/terra-melissese-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/terra-melissese-rosato/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/terra-melissese-rosato/"
+        }
+      },
+      "profile": {
+        "color": "deep_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 4,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato biologico polposo, fresco con una vena minerale e un finale complesso.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 14,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota minerale"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "fecce fini"
+        }
+      ]
+    },
+    {
+      "name": "Vintage Rosato",
+      "wine_type": "rose",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Syrah"
+        }
+      ],
+      "altitude_min_m": 100,
+      "altitude_max_m": 100,
+      "soil": [
+        "medio impasto"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "aging_months": 4,
+      "oak": "none",
+      "training_system": "Guyot",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosato/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosato/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosato/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosato/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosato/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosato/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosato/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosato/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.vinideluca.com/product/vintage-rosato/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 2,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 2,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato morbido e fresco con fiori e frutta, finale delicato.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "lampone"
+        }
+      ]
+    }
+  ]
+}

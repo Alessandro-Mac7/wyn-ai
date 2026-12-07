@@ -1,0 +1,922 @@
+{
+  "producer": {
+    "name": "Caparra & Siciliani",
+    "slug": "caparra-e-siciliani",
+    "region": "Calabria",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://caparraesiciliani.com",
+    "producer_type": "cooperative"
+  },
+  "producer_sources": {
+    "region": "https://caparraesiciliani.com",
+    "province": "https://caparraesiciliani.com",
+    "municipality": "https://caparraesiciliani.com",
+    "website": "https://caparraesiciliani.com",
+    "producer_type": "https://caparraesiciliani.com"
+  },
+  "labels": [
+    {
+      "name": "Solagi",
+      "wine_type": "red",
+      "denomination": "ciro-classico",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/solagi/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/solagi/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/solagi/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Gaglioppo in acciaio, fiori appassiti e frutta sotto spirito. Pulito e fresco, di buona struttura.",
+        "serving_temp_min": 14,
+        "serving_temp_max": 16,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense"
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori appassiti"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "cooked_fruit",
+          "origin": "tertiary",
+          "descriptor": "frutta sotto spirito"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2024,
+          "abv": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Lice",
+      "wine_type": "red",
+      "denomination": "ciro-classico",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "argilloso-sabbioso"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/lice/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/lice/"
+        }
+      },
+      "profile": {
+        "color": "garnet",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 3,
+        "sapidity": 4,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo evoluto, con agrumi, macchia mediterranea e spezie. Fresco e fine, tannino setoso, complesso.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "silky",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "scorza d'arancia"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "macchia mediterranea"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2022,
+          "abv": 14
+        }
+      ]
+    },
+    {
+      "name": "Le Formelle",
+      "wine_type": "rose",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "vinification_notes": "Macerazione a freddo per esaltare i profumi di frutta.",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/le-formelle/"
+        },
+        "vinification_notes": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/le-formelle/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato tra corallo e cerasuolo, fruttato e di buon corpo. Deciso e armonico.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2025,
+          "abv": 13
+        }
+      ]
+    },
+    {
+      "name": "Curiale",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco"
+        },
+        {
+          "name": "Pecorello"
+        }
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/curiale/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco giallo paglierino scarico, vinoso e gradevole. Armonico, vivace e delicato.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2025,
+          "abv": 13
+        }
+      ]
+    },
+    {
+      "name": "Pecorello",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Pecorello",
+          "percent": 100
+        }
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/pecorello/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Pecorello luminoso con fiori, agrumi ed erbe mediterranee. Fresco ed elegante, finale minerale.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "erbe mediterranee"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota minerale"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2025,
+          "abv": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Mastrogiurato",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 70
+        },
+        {
+          "name": "Greco Nero",
+          "percent": 30
+        }
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/mastrogiurato/"
+        }
+      },
+      "profile": {
+        "color": "garnet",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "softness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Rosso denso dal colore granato con riflessi aranciati: piccoli frutti rossi, lampone. Morbido, tannini eleganti e affinati.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "lampone"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "nota evoluta"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2023,
+          "abv": 14
+        }
+      ]
+    },
+    {
+      "name": "Volvito",
+      "wine_type": "red",
+      "denomination": "ciro-classico",
+      "mentions": [
+        "superiore",
+        "riserva"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "rovere di Allier"
+      ],
+      "sources": {
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/volvito/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/volvito/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/volvito/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Riserva di Gaglioppo in rovere: frutto maturo e cacao amaro. Tannino sapido e succoso, lungo.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 45
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutto maturo"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao amaro"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie da legno"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2023,
+          "abv": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Vintage Edition",
+      "wine_type": "red",
+      "denomination": "ciro-classico",
+      "mentions": [
+        "superiore"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "rovere"
+      ],
+      "sources": {
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/ciro-rosso-classico-superiore-vintage-edition/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/ciro-rosso-classico-superiore-vintage-edition/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/ciro-rosso-classico-superiore-vintage-edition/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo con selce, ciliegia, arancia rossa e tabacco. Tannino fine, ottima acidità, finale piacevole.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "pietra focaia"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "arancia rossa"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2022,
+          "abv": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Cirò Rosso Classico",
+      "wine_type": "red",
+      "denomination": "ciro-classico",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/ciro-gaglioppo-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/ciro-gaglioppo-rosso/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/ciro-gaglioppo-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso corposo e armonico, fiori e amarena. Va ossigenato prima di servirlo.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2024,
+          "abv": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Cirò Rosato",
+      "wine_type": "rose",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "vinification_notes": "Breve macerazione sulle bucce per un colore delicato.",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/ciro-gaglioppo-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/ciro-gaglioppo-rosato/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/ciro-gaglioppo-rosato/"
+        },
+        "vinification_notes": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/ciro-gaglioppo-rosato/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 2,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato delicato e vinoso, caldo e armonico. Morbido e molto gradevole.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "fermentative",
+          "origin": "secondary",
+          "descriptor": "vinoso"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2025,
+          "abv": 13
+        }
+      ]
+    },
+    {
+      "name": "Cirò Bianco",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/ciro-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/ciro-bianco/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://caparraesiciliani.com/ciro-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 2,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Greco bianco secco e delicato, vivace. Profumo genuino, ottimo con pesce e antipasti leggeri.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2025,
+          "abv": 12
+        }
+      ]
+    }
+  ]
+}

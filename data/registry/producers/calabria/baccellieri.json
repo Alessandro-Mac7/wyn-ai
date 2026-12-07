@@ -1,0 +1,850 @@
+{
+  "producer": {
+    "name": "Baccellieri",
+    "slug": "baccellieri",
+    "province": "RC",
+    "municipality": "Bianco",
+    "region": "Calabria",
+    "website": "https://www.baccellieri.it/",
+    "history": "Molte generazioni della famiglia hanno condotto l'azienda con dedizione e rispetto per la terra, a Bianco."
+  },
+  "producer_sources": {
+    "province": "https://www.baccellieri.it",
+    "municipality": "https://www.baccellieri.it",
+    "region": "https://www.baccellieri.it",
+    "website": "https://www.baccellieri.it",
+    "history": "https://www.baccellieri.it"
+  },
+  "labels": [
+    {
+      "name": "Attafi",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Mantonico bianco"
+        }
+      ],
+      "yeast": "indigenous",
+      "aging_months": 8,
+      "lees_months": 8,
+      "aging_vessels": [
+        "steel"
+      ],
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/attafi/"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/attafi/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/attafi/"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/attafi/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/attafi/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/attafi/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Mantonico fermentato con lieviti indigeni e affinato otto mesi sulle fecce fini: frutta bianca matura, lieve tostato, sapido e minerale.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta bianca matura"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "nota tostata"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "mineralità"
+        },
+        {
+          "family": "yeast_bakery",
+          "origin": "secondary",
+          "descriptor": "fecce fini"
+        }
+      ]
+    },
+    {
+      "name": "Dromos Orange",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Greco bianco"
+        },
+        {
+          "name": "Mantonico bianco"
+        }
+      ],
+      "maceration_days": 5,
+      "skin_contact_white": true,
+      "yeast": "indigenous",
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "lees_months": 5,
+      "filtration": "no",
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-orange/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-orange/"
+        },
+        "skin_contact_white": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-orange/"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-orange/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-orange/"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-orange/"
+        },
+        "filtration": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-orange/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-orange/"
+        }
+      },
+      "profile": {
+        "color": "amber",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 2,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Bianco macerato cinque giorni sulle bucce: frutta bianca e fiori, un grip tannino lieve, sapido e avvolgente.",
+        "serving_temp_min": 13,
+        "serving_temp_max": 15,
+        "glass_type": "white",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ],
+        "tannin_quality": "rough",
+        "opening_minutes": 15
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta bianca"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "mineralità"
+        }
+      ]
+    },
+    {
+      "name": "Piroci",
+      "wine_type": "red",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Nerello calabrese",
+          "percent": 100
+        }
+      ],
+      "maceration_days": 10,
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "oak": "tonneau",
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/vino-piroci/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/vino-piroci/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/vino-piroci/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/vino-piroci/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/vino-piroci/"
+        }
+      },
+      "profile": {
+        "color": "garnet",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Nerello da vigna centenaria a piede franco, con tonneau francese: frutta scura e spezie, tannino fitto, struttura calda e finale speziato.",
+        "serving_temp_min": 17,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        }
+      ]
+    },
+    {
+      "name": "Dromos Rosso",
+      "wine_type": "red",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        },
+        {
+          "name": "Nerello calabrese"
+        }
+      ],
+      "maceration_days": 10,
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "oak": "barrique",
+      "training_system": "alberello",
+      "vine_age_years": 50,
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-rosso/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-rosso/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-rosso/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-rosso/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-rosso/"
+        },
+        "vine_age_years": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-rosso/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Rosso da vecchio alberello, con breve passaggio in barrique: frutta matura, mora e spezie, finale lievemente balsamico. Tannico e strutturato.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta rossa matura"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "nota balsamica"
+        }
+      ]
+    },
+    {
+      "name": "Violet",
+      "wine_type": "rose",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Nerello"
+        },
+        {
+          "name": "Gaglioppo"
+        }
+      ],
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "aging_months": 4,
+      "lees_months": 1,
+      "oak": "none",
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/violet/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/violet/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/violet/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/violet/"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/violet/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/violet/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/violet/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato dal colore intenso, con frutti rossi e fiori. Pieno ma elegante, adatto all'aperitivo e alla cucina mediterranea.",
+        "serving_temp_min": 13,
+        "serving_temp_max": 15,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti rossi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        }
+      ]
+    },
+    {
+      "name": "Mantonico",
+      "wine_type": "dessert",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Mantonico",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "chestnut"
+      ],
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/mantonico/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/mantonico/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/mantonico/"
+        }
+      },
+      "profile": {
+        "color": "amber",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 3,
+        "sweetness": 4,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Passito in botti di castagno: frutta matura e liquirizia, dolce, morbido e caldo. Di lunga evoluzione.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "dessert",
+        "opening": "none",
+        "meal_stages": [
+          "dessert",
+          "meditation"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "frutta secca"
+        },
+        {
+          "family": "cooked_fruit",
+          "origin": "tertiary",
+          "descriptor": "frutta matura"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "tertiary",
+          "descriptor": "miele"
+        }
+      ]
+    },
+    {
+      "name": "Greco di Bianco",
+      "wine_type": "dessert",
+      "denomination": "greco-di-bianco",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 100
+        }
+      ],
+      "aging_months": 13,
+      "oak": "tonneau",
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/greco-di-bianco/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/greco-di-bianco/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/greco-di-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/greco-di-bianco/"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 4,
+        "aroma_intensity": 5,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 4,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 5,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "softness",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Passito da uve appassite al sole: agrumi, bergamotto, fico secco e miele, dolce e caldo. Finale speziato e molto lungo.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "dessert",
+        "opening": "none",
+        "meal_stages": [
+          "dessert",
+          "meditation"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "bergamotto"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "fico secco"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "tertiary",
+          "descriptor": "miele"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori di agrumi"
+        },
+        {
+          "family": "ethereal",
+          "origin": "tertiary",
+          "descriptor": "note eteree"
+        }
+      ]
+    },
+    {
+      "name": "Siccagno",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Greco bianco"
+        }
+      ],
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/siccagno/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/siccagno/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/siccagno/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Greco di Bianco vinificato secco: frutta bianca e pesca, sapido e ben bilanciato con una lieve morbidezza fruttata.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta bianca"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Dromos Bianco",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Mantonico bianco"
+        }
+      ],
+      "fermentation_vessels": [
+        "steel"
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-bianco/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-bianco/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.baccellieri.it/prodotti/dromos-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Mantonico in acciaio: fiori e poi frutta gialla, fresco, minerale e persistente. Gradazione contenuta.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 13,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "frutta gialla matura"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "mineralità"
+        }
+      ]
+    }
+  ]
+}

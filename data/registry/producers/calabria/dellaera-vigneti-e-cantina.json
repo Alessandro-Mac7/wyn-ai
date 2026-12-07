@@ -1,0 +1,709 @@
+{
+  "producer": {
+    "name": "Dell'Aera Vigneti & Cantina",
+    "slug": "dellaera-vigneti-e-cantina",
+    "province": "CZ",
+    "municipality": "Soveria Simeri",
+    "website": "https://dellaeravini.it/",
+    "producer_type": "estate",
+    "hectares": 30,
+    "history": "La famiglia Dell'Aera arriva dalla Puglia e dal 1973 coltiva nella valle del Grandine, a Soveria Simeri. Dal 2008 Matteo, della terza generazione, ha costruito la cantina e imbottiglia i vini dalle quattro tenute di famiglia.",
+    "region": "Calabria"
+  },
+  "producer_sources": {
+    "province": "https://dellaeravini.it/",
+    "municipality": "https://dellaeravini.it/",
+    "website": "https://dellaeravini.it/",
+    "producer_type": "https://dellaeravini.it/tenute/",
+    "hectares": "https://dellaeravini.it/tenute/",
+    "history": "https://dellaeravini.it/storia/",
+    "region": "https://dellaeravini.it/"
+  },
+  "labels": [
+    {
+      "name": "Krio",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "farming": "integrated",
+      "soil": [
+        "argilloso calcareo"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Calabrese"
+        },
+        {
+          "name": "Merlot"
+        }
+      ],
+      "altitude_min_m": 70,
+      "altitude_max_m": 70,
+      "exposure": "Sud-Ovest",
+      "training_system": "guyot e cordone speronato",
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "lees_months": 5,
+      "vinification_notes": "Crio macerazione prefermentativa, pressatura soffice, fermentazione a temperatura controllata.",
+      "sources": {
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Krio-ITA.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Krio-ITA.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Krio-ITA.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Krio-ITA.pdf"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Krio-ITA.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Krio-ITA.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Krio-ITA.pdf"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Krio-ITA.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Krio-ITA.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Krio-ITA.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Krio-ITA.pdf"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Krio-ITA.pdf"
+        },
+        "vinification_notes": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Krio-ITA.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 2,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosso fresco e fruttato, pensato per essere servito fresco. Tannino leggero, bocca morbida e sapida, adatto a un aperitivo con salumi.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 16,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti rossi"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mirtillo"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        }
+      ]
+    },
+    {
+      "name": "Grandane",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "farming": "integrated",
+      "soil": [
+        "argilloso calcareo"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Calabrese"
+        }
+      ],
+      "altitude_min_m": 70,
+      "altitude_max_m": 110,
+      "exposure": "Sud-Est",
+      "training_system": "cordone speronato",
+      "aging_vessels": [
+        "botti di rovere",
+        "acciaio"
+      ],
+      "aging_months": 12,
+      "bottle_aging_months": 6,
+      "vinification_notes": "Lunga macerazione a temperatura controllata, pressatura soffice, fermentazione malolattica in botti di rovere.",
+      "sources": {
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Grandane-ITA.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Grandane-ITA.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Grandane-ITA.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Grandane-ITA.pdf"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Grandane-ITA.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Grandane-ITA.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Grandane-ITA.pdf"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Grandane-ITA.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Grandane-ITA.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Grandane-ITA.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Grandane-ITA.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Grandane-ITA.pdf"
+        },
+        "vinification_notes": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Grandane-ITA.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso pieno e morbido, con frutta di bosco e una nota tostata dal legno. Tannino ben presente ma levigato, adatto a carni alla griglia e formaggi stagionati.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        },
+        {
+          "family": "cooked_fruit",
+          "origin": "tertiary",
+          "descriptor": "frutta sotto spirito"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "note tostate"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie fini"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2021,
+          "drink_from": 2022,
+          "drink_until": 2027
+        },
+        {
+          "year": 2022,
+          "drink_from": 2023,
+          "drink_until": 2028
+        },
+        {
+          "year": 2023,
+          "drink_from": 2024,
+          "drink_until": 2029
+        }
+      ]
+    },
+    {
+      "name": "Semirus",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "farming": "integrated",
+      "soil": [
+        "argilloso calcareo"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        }
+      ],
+      "altitude_min_m": 70,
+      "altitude_max_m": 100,
+      "exposure": "Est",
+      "training_system": "cordone speronato",
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "lees_months": 4,
+      "sources": {
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Semirus-ITA.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Semirus-ITA.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Semirus-ITA.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Semirus-ITA.pdf"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Semirus-ITA.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Semirus-ITA.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Semirus-ITA.pdf"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Semirus-ITA.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Semirus-ITA.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Semirus-ITA.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Semirus-ITA.pdf"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Semirus-ITA.pdf"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di Gaglioppo dal colore tenue e dalla frutta matura, pesca e fragola. In bocca e morbido, sapido e lungo.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 14,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "melone"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa canina"
+        }
+      ]
+    },
+    {
+      "name": "Kometes",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "farming": "integrated",
+      "soil": [
+        "argilloso calcareo"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Malvasia"
+        }
+      ],
+      "altitude_min_m": 70,
+      "altitude_max_m": 70,
+      "exposure": "Sud-Ovest",
+      "training_system": "guyot",
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "lees_months": 5,
+      "sources": {
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Kometes-ITA.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Kometes-ITA.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Kometes-ITA.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Kometes-ITA.pdf"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Kometes-ITA.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Kometes-ITA.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Kometes-ITA.pdf"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Kometes-ITA.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Kometes-ITA.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Kometes-ITA.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Kometes-ITA.pdf"
+        },
+        "lees_months": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Kometes-ITA.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco di Malvasia aromatico e fresco, con frutta esotica, agrumi e fiori bianchi. Beva scorrevole e sapida, da pesce crudo e formaggi freschi.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "frutta esotica"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        }
+      ]
+    },
+    {
+      "name": "Vanitas",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "farming": "integrated",
+      "soil": [
+        "argilloso calcareo"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Mantonico"
+        }
+      ],
+      "altitude_min_m": 70,
+      "altitude_max_m": 110,
+      "exposure": "Est",
+      "training_system": "cordone speronato",
+      "aging_vessels": [
+        "botti di rovere",
+        "acciaio"
+      ],
+      "aging_months": 12,
+      "bottle_aging_months": 2,
+      "bottles_produced": 1800,
+      "sources": {
+        "farming": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Vanitas-ITA.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Vanitas-ITA.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Vanitas-ITA.pdf"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Vanitas-ITA.pdf"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Vanitas-ITA.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Vanitas-ITA.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Vanitas-ITA.pdf"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Vanitas-ITA.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Vanitas-ITA.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Vanitas-ITA.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Vanitas-ITA.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Vanitas-ITA.pdf"
+        },
+        "bottles_produced": {
+          "type": "producer_sheet",
+          "url": "https://dellaeravini.it/wp-content/uploads/2022/04/scheda-Vanitas-ITA.pdf"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Mantonico maturato in botte e acciaio, dorato, con frutta matura, nota tostata e finale balsamico. Largo e morbido, con una vena minerale.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 14,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "frutta matura"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "note tostate"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "balsamico"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "mineralita"
+        }
+      ]
+    }
+  ]
+}

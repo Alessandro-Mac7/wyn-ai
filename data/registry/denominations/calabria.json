@@ -1,0 +1,587 @@
+[
+  {
+    "name": "Cirò Classico",
+    "slug": "ciro-classico",
+    "level": "DOCG",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Gaglioppo",
+        "min_percent": 90,
+        "max_percent": null,
+        "applies_to": "rosso"
+      },
+      {
+        "name": "Magliocco e Greco nero (da soli o insieme)",
+        "min_percent": null,
+        "max_percent": 10,
+        "applies_to": "rosso"
+      }
+    ],
+    "min_abv": 13.0,
+    "rules_summary": "DOCG riservata al solo vino rosso, prodotto nell'intero territorio dei comuni di Cirò e Cirò Marina (KR). Si immette al consumo dopo almeno 36 mesi di invecchiamento, di cui almeno 6 in legno, dal 1 gennaio successivo alla vendemmia. Resa massima 8 t/ha.",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'Cirò Classico.pdf'). Stato DOCG confermato da due fonti ufficiali: (1) elenco MASAF dei vini DOP, riga 'Cirò Classico, DOP, DOCG, PDO-IT-03209, CALABRIA'; (2) intestazione del disciplinare MASAF: 'Approvato con Reg. UE di esecuzione n. 2025/1518 del 18/07/2025, G.U.U.E. Serie L del 25/07/2025'. Il regolamento EUR-Lex 2025/1518 non e' stato aperto direttamente (WebFetch vuoto, curl bloccato); la data e' confermata dal solo intestazione MASAF e da risultato di ricerca su eur-lex.europa.eu (documento unico GUUE C/2025/1933 che usa 'DOP (DOCG)'). Non verificato: data del decreto nazionale di riconoscimento/GURI."
+  },
+  {
+    "name": "Cirò",
+    "slug": "ciro",
+    "level": "DOC",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "white",
+      "rose"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Gaglioppo",
+        "min_percent": 80,
+        "max_percent": null,
+        "applies_to": "rosso e rosato"
+      },
+      {
+        "name": "Greco bianco",
+        "min_percent": 80,
+        "max_percent": null,
+        "applies_to": "bianco"
+      }
+    ],
+    "min_abv": 11.0,
+    "rules_summary": "Rosso, rosato e bianco da uve dei comuni di Cirò e Cirò Marina e parte di Melissa e Crucoli (KR). Il rosso con 13% naturale e 13,5% complessivo puo' dirsi 'superiore'; il superiore invecchiato almeno due anni (dal 1 gennaio successivo) puo' dirsi 'riserva'. Il rosso non esce prima del 1 giugno dell'anno dopo la vendemmia.",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'Cirò.pdf'). Disciplinare modificato con decreto 28.07.2025 (GURI n. 185 dell'11.08.2025; GUUE serie C del 19.11.2025). Nel testo vigente non compare piu' la menzione 'Classico' per la DOC (rimane solo 'superiore' e 'superiore riserva'). min_abv 11,0 e' il bianco; rosso/rosato 12,5."
+  },
+  {
+    "name": "Bivongi",
+    "slug": "bivongi",
+    "level": "DOC",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "white",
+      "rose"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Gaglioppo/Greco nero",
+        "min_percent": 30,
+        "max_percent": 50,
+        "applies_to": "rosso e rosato"
+      },
+      {
+        "name": "Nocera/Calabrese/Castiglione",
+        "min_percent": 30,
+        "max_percent": 50,
+        "applies_to": "rosso e rosato"
+      },
+      {
+        "name": "Greco bianco/Guardavalle/Montonico bianco",
+        "min_percent": 30,
+        "max_percent": 50,
+        "applies_to": "bianco"
+      },
+      {
+        "name": "Malvasia bianca/Ansonica",
+        "min_percent": 30,
+        "max_percent": 50,
+        "applies_to": "bianco"
+      }
+    ],
+    "min_abv": 10.5,
+    "rules_summary": "Rosso, rosato, bianco, rosso riserva (invecchiamento almeno due anni dal 1 novembre della vendemmia) e novello, in 10 comuni tra le province di Reggio Calabria (Bivongi, Stilo, Caulonia, ecc.) e Catanzaro (Guardavalle).",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'Bivongi.pdf'). Le percentuali sono intervalli per gruppi di vitigni (ognuno 30-50%, da soli o congiuntamente)."
+  },
+  {
+    "name": "Melissa",
+    "slug": "melissa",
+    "level": "DOC",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "white"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Gaglioppo",
+        "min_percent": 75,
+        "max_percent": 95,
+        "applies_to": "rosso"
+      },
+      {
+        "name": "Greco bianco",
+        "min_percent": 80,
+        "max_percent": 95,
+        "applies_to": "bianco"
+      }
+    ],
+    "min_abv": 11.5,
+    "rules_summary": "Bianco e rosso (anche superiore) nella provincia di Crotone: comuni di Melissa, Belvedere Spinello, Carfizzi, San Nicola dell'Alto, Umbriatico e parti di altri. Il rosso invecchiato almeno due anni dal 1 novembre puo' dirsi 'superiore'.",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'Melissa.pdf'). "
+  },
+  {
+    "name": "Greco di Bianco",
+    "slug": "greco-di-bianco",
+    "level": "DOC",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "dessert"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Greco bianco",
+        "min_percent": 95,
+        "max_percent": null,
+        "applies_to": "bianco passito"
+      }
+    ],
+    "min_abv": 17.0,
+    "rules_summary": "Solo bianco passito da Greco bianco, nel comune di Bianco e in parte di Casignana (RC). Alcol totale minimo 17% (effettivo 14%); non si vende prima del 1 novembre dell'anno successivo alla vendemmia.",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'Greco di Bianco.pdf'). min_abv 17,0 e' il titolo totale minimo al consumo (effettivo minimo 14,0)."
+  },
+  {
+    "name": "Lamezia",
+    "slug": "lamezia",
+    "level": "DOC",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "white",
+      "rose",
+      "sparkling",
+      "dessert"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Greco bianco",
+        "min_percent": 50,
+        "max_percent": null,
+        "applies_to": "bianco"
+      },
+      {
+        "name": "Gaglioppo e Magliocco",
+        "min_percent": 35,
+        "max_percent": 45,
+        "applies_to": "rosso, rosato, novello"
+      },
+      {
+        "name": "Greco nero e Marsigliana",
+        "min_percent": 25,
+        "max_percent": 45,
+        "applies_to": "rosso, rosato, novello"
+      },
+      {
+        "name": "Greco, Greco nero, Gaglioppo, Mantonico (varietali)",
+        "min_percent": 85,
+        "max_percent": null,
+        "applies_to": "tipologie con nome di vitigno"
+      }
+    ],
+    "min_abv": 10.0,
+    "rules_summary": "Bianco, rosso (anche riserva e novello), rosato, passito, spumante e spumante rosato (solo metodo classico, almeno 9 mesi sui lieviti), piu' le versioni varietali Greco, Greco nero, Gaglioppo, Mantonico. Zona: parte di comuni del Catanzarese (Lamezia Terme, Maida, Curinga, ecc.). Il rosso con 18 mesi di invecchiamento (12 in legno, 6 in bottiglia) puo' dirsi 'riserva'.",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'Lamezia.pdf'). min_abv 10,0 corrisponde a Mantonico e spumanti; il bianco base e' 11,0."
+  },
+  {
+    "name": "Savuto",
+    "slug": "savuto",
+    "level": "DOC",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "white",
+      "rose"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Gaglioppo (Arvino)",
+        "min_percent": null,
+        "max_percent": 45,
+        "applies_to": "rosso e rosato"
+      },
+      {
+        "name": "Aglianico",
+        "min_percent": null,
+        "max_percent": 45,
+        "applies_to": "rosso e rosato"
+      },
+      {
+        "name": "Greco nero/Nerello cappuccio",
+        "min_percent": null,
+        "max_percent": 10,
+        "applies_to": "rosso e rosato"
+      },
+      {
+        "name": "Montonico",
+        "min_percent": null,
+        "max_percent": 40,
+        "applies_to": "bianco"
+      },
+      {
+        "name": "Chardonnay",
+        "min_percent": null,
+        "max_percent": 30,
+        "applies_to": "bianco"
+      }
+    ],
+    "min_abv": 10.5,
+    "rules_summary": "Bianco, rosso (anche classico e superiore) e rosato (anche classico) da parte di comuni del Cosentino (Rogliano, Marzi, Amantea, ecc.). Il rosso invecchiato almeno 3 anni dal 1 novembre della vendemmia puo' dirsi 'superiore'.",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'Savuto.pdf'). Il disciplinare esprime i vitigni solo come massimi (fino al...), riportati cosi' come scritti. Un secondo vitigno 'altri a bacca nera' fino al 45% e' omesso."
+  },
+  {
+    "name": "Scavigna",
+    "slug": "scavigna",
+    "level": "DOC",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "white",
+      "rose"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Traminer aromatico",
+        "min_percent": null,
+        "max_percent": 50,
+        "applies_to": "bianco"
+      },
+      {
+        "name": "Chardonnay",
+        "min_percent": null,
+        "max_percent": 30,
+        "applies_to": "bianco"
+      },
+      {
+        "name": "Aglianico",
+        "min_percent": null,
+        "max_percent": 60,
+        "applies_to": "rosso e rosato"
+      },
+      {
+        "name": "Magliocco",
+        "min_percent": null,
+        "max_percent": 20,
+        "applies_to": "rosso e rosato"
+      },
+      {
+        "name": "Marsigliana nera",
+        "min_percent": null,
+        "max_percent": 20,
+        "applies_to": "rosso e rosato"
+      }
+    ],
+    "min_abv": 10.5,
+    "rules_summary": "Bianco, rosso e rosato da parte dei comuni di Nocera Terinese e Falerna (CZ). Non si immettono al consumo prima del 1 gennaio successivo alla vendemmia.",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'Scavigna.pdf'). I vitigni sono espressi solo come massimi, come nel testo ufficiale."
+  },
+  {
+    "name": "S. Anna di Isola Capo Rizzuto",
+    "slug": "sant-anna-di-isola-capo-rizzuto",
+    "level": "DOC",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "rose"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Gaglioppo",
+        "min_percent": 40,
+        "max_percent": 60,
+        "applies_to": "rosso e rosato"
+      }
+    ],
+    "min_abv": 12.0,
+    "rules_summary": "Rosso e rosato dall'intero comune di Isola Capo Rizzuto e parte di Crotone e Cutro. Gaglioppo 40-60% con altri vitigni (Nocera, Nerelli, Malvasie, Greco bianco) 40-60% (bianchi max 35%).",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'S. Anna di Isola Capo Rizzuto.pdf'). Alcol totale minimo al consumo 12,0 per rosso e rosato (naturale minimo uve 11,5)."
+  },
+  {
+    "name": "Terre di Cosenza",
+    "slug": "terre-di-cosenza",
+    "level": "DOC",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "white",
+      "rose",
+      "sparkling",
+      "dessert"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Magliocco",
+        "min_percent": 60,
+        "max_percent": null,
+        "applies_to": "rosso"
+      },
+      {
+        "name": "Greco bianco/Guarnaccia bianca/Pecorello/Montonico",
+        "min_percent": 60,
+        "max_percent": null,
+        "applies_to": "bianco"
+      },
+      {
+        "name": "Magliocco (tipologia varietale)",
+        "min_percent": 85,
+        "max_percent": null,
+        "applies_to": "Magliocco"
+      },
+      {
+        "name": "Vitigno indicato in etichetta",
+        "min_percent": 85,
+        "max_percent": null,
+        "applies_to": "tipologie varietali"
+      }
+    ],
+    "min_abv": 10.5,
+    "rules_summary": "Intera provincia di Cosenza. Rosso (anche riserva dopo 24 mesi dal 1 novembre, passito, vendemmia tardiva, novello), rosato, bianco, spumanti (rifermentazione in bottiglia, 9 mesi sui lieviti) e molte tipologie varietali. Sottozone: Condoleo, Donnici, Esaro, Pollino, San Vito di Luzzi, Colline del Crati, Verbicaro.",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'Terre di Cosenza.pdf'). Le sottozone sono regolate da allegati e in parte con percentuali diverse (es. Colline del Crati 70%). Non dettagliate."
+  },
+  {
+    "name": "Calabria",
+    "slug": "calabria",
+    "level": "IGT",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "white",
+      "rose",
+      "sparkling",
+      "dessert"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Vitigno indicato in etichetta",
+        "min_percent": 85,
+        "max_percent": null,
+        "applies_to": "tipologie varietali"
+      }
+    ],
+    "min_abv": 10.5,
+    "rules_summary": "Intero territorio delle cinque province calabresi. Bianco, rosso, rosato (anche frizzante, spumante, passito, novello) e versioni con nome di vitigno (min 85%).",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'IGT Calabria.pdf'). Il testo non riporta una base ampelografica percentuale per le tipologie non varietali. min_abv e' il minimo titolo alcolometrico volumico totale piu' basso tra i tipi base letti nel testo; l'estrazione PDF non associa sempre in modo certo il valore al tipo."
+  },
+  {
+    "name": "Arghillà",
+    "slug": "arghilla",
+    "level": "IGT",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "rose"
+    ],
+    "allowed_grapes": [],
+    "min_abv": 11.0,
+    "rules_summary": "Rosso e rosato (anche novello) da Calanna, Campo Calabro, Fiumara, Villa San Giovanni e parte di Reggio Calabria (RC).",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'IGT Arghillà.pdf'). Il testo non riporta una base ampelografica percentuale per le tipologie non varietali. min_abv e' il minimo titolo alcolometrico volumico totale piu' basso tra i tipi base letti nel testo; l'estrazione PDF non associa sempre in modo certo il valore al tipo."
+  },
+  {
+    "name": "Costa Viola",
+    "slug": "costa-viola",
+    "level": "IGT",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "white",
+      "rose"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Vitigno indicato in etichetta",
+        "min_percent": 85,
+        "max_percent": null,
+        "applies_to": "tipologie varietali"
+      }
+    ],
+    "min_abv": 11.0,
+    "rules_summary": "Bianco, rosso, rosato (anche novello) e versioni varietali, da Bagnara Calabra, Palmi, Scilla e Seminara (RC).",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'IGT Costa Viola.pdf'). Il testo non riporta una base ampelografica percentuale per le tipologie non varietali. min_abv e' il minimo titolo alcolometrico volumico totale piu' basso tra i tipi base letti nel testo; l'estrazione PDF non associa sempre in modo certo il valore al tipo."
+  },
+  {
+    "name": "Lipuda",
+    "slug": "lipuda",
+    "level": "IGT",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "white",
+      "rose"
+    ],
+    "allowed_grapes": [],
+    "min_abv": 10.5,
+    "rules_summary": "Bianco, rosso e rosato (anche frizzante, rosso novello) da Carfizzi, Casabona, Cirò, Cirò Marina, Crucoli, Melissa, Strongoli, Umbriatico (KR).",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'IGT Lipuda.pdf'). Il testo non riporta una base ampelografica percentuale per le tipologie non varietali. min_abv e' il minimo titolo alcolometrico volumico totale piu' basso tra i tipi base letti nel testo; l'estrazione PDF non associa sempre in modo certo il valore al tipo."
+  },
+  {
+    "name": "Locride",
+    "slug": "locride",
+    "level": "IGT",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "white",
+      "rose",
+      "dessert"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Montonico",
+        "min_percent": 85,
+        "max_percent": null,
+        "applies_to": "Montonico bianco passito"
+      }
+    ],
+    "min_abv": 10.5,
+    "rules_summary": "Bianco, Montonico bianco passito, rosso (anche novello) e rosato da 25 comuni della Locride (RC).",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'IGT Locride.pdf'). Il testo non riporta una base ampelografica percentuale per le tipologie non varietali. min_abv e' il minimo titolo alcolometrico volumico totale piu' basso tra i tipi base letti nel testo; l'estrazione PDF non associa sempre in modo certo il valore al tipo."
+  },
+  {
+    "name": "Palizzi",
+    "slug": "palizzi",
+    "level": "IGT",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "rose"
+    ],
+    "allowed_grapes": [],
+    "min_abv": 11.0,
+    "rules_summary": "Rosso (anche novello) e rosato da Bova, Bova Marina, Brancaleone, Condofuri, Palizzi, Staiti (RC).",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'IGT Palizzi.pdf'). Il testo non riporta una base ampelografica percentuale per le tipologie non varietali. min_abv e' il minimo titolo alcolometrico volumico totale piu' basso tra i tipi base letti nel testo; l'estrazione PDF non associa sempre in modo certo il valore al tipo."
+  },
+  {
+    "name": "Pellaro",
+    "slug": "pellaro",
+    "level": "IGT",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "rose"
+    ],
+    "allowed_grapes": [],
+    "min_abv": 11.0,
+    "rules_summary": "Rosso (anche novello) e rosato da Motta San Giovanni e frazioni di Reggio Calabria (RC).",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'IGT Pellaro.pdf'). Il testo non riporta una base ampelografica percentuale per le tipologie non varietali. min_abv e' il minimo titolo alcolometrico volumico totale piu' basso tra i tipi base letti nel testo; l'estrazione PDF non associa sempre in modo certo il valore al tipo."
+  },
+  {
+    "name": "Scilla",
+    "slug": "scilla",
+    "level": "IGT",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "rose"
+    ],
+    "allowed_grapes": [],
+    "min_abv": 11.0,
+    "rules_summary": "Rosso (anche novello) e rosato dal comune di Scilla (RC).",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'IGT Scilla.pdf'). Il testo non riporta una base ampelografica percentuale per le tipologie non varietali. min_abv e' il minimo titolo alcolometrico volumico totale piu' basso tra i tipi base letti nel testo; l'estrazione PDF non associa sempre in modo certo il valore al tipo."
+  },
+  {
+    "name": "Val di Neto",
+    "slug": "val-di-neto",
+    "level": "IGT",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "white",
+      "rose",
+      "dessert"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Vitigno indicato in etichetta",
+        "min_percent": 85,
+        "max_percent": null,
+        "applies_to": "tipologie varietali"
+      }
+    ],
+    "min_abv": 10.5,
+    "rules_summary": "Bianco (anche frizzante, passito), rosso (anche frizzante, passito, novello), rosato (anche frizzante) e versioni varietali da 22 comuni della provincia di Crotone.",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'IGT Val di Neto.pdf'). Il testo non riporta una base ampelografica percentuale per le tipologie non varietali. min_abv e' il minimo titolo alcolometrico volumico totale piu' basso tra i tipi base letti nel testo; l'estrazione PDF non associa sempre in modo certo il valore al tipo."
+  },
+  {
+    "name": "Valdamato",
+    "slug": "valdamato",
+    "level": "IGT",
+    "regions": [
+      "Calabria"
+    ],
+    "allowed_types": [
+      "red",
+      "white",
+      "rose",
+      "sparkling",
+      "dessert"
+    ],
+    "allowed_grapes": [
+      {
+        "name": "Vitigno indicato in etichetta",
+        "min_percent": 85,
+        "max_percent": null,
+        "applies_to": "tipologie varietali"
+      }
+    ],
+    "min_abv": 10.5,
+    "rules_summary": "Bianco, rosso, rosato (anche frizzante, passito, spumante, novello) e versioni varietali da Curinga, Feroleto, Gizzeria, Lamezia Terme, Maida, Pianopoli, San Pietro a Maida (CZ).",
+    "rules_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "confidence_note": "Letto il disciplinare ufficiale MASAF (archivio zip scaricato dalla pagina rules_url, file 'IGT Valdamato.pdf'). Il testo non riporta una base ampelografica percentuale per le tipologie non varietali. min_abv e' il minimo titolo alcolometrico volumico totale piu' basso tra i tipi base letti nel testo; l'estrazione PDF non associa sempre in modo certo il valore al tipo."
+  }
+]

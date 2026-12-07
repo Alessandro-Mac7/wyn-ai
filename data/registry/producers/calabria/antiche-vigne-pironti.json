@@ -1,0 +1,1363 @@
+{
+  "producer": {
+    "name": "Antiche Vigne Pironti",
+    "slug": "antiche-vigne-pironti",
+    "province": "CS",
+    "municipality": "Rogliano",
+    "region": "Calabria",
+    "website": "https://www.antichevigne.com/"
+  },
+  "producer_sources": {
+    "province": "https://www.antichevigne.com",
+    "municipality": "https://www.antichevigne.com",
+    "region": "https://www.antichevigne.com",
+    "website": "https://www.antichevigne.com"
+  },
+  "labels": [
+    {
+      "name": "Terra di Ginestre",
+      "wine_type": "white",
+      "denomination": "savuto",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco"
+        },
+        {
+          "name": "Mantonico"
+        },
+        {
+          "name": "Pecorello"
+        }
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "altitude_min_m": 750,
+      "altitude_max_m": 750,
+      "yield_q_ha": 80,
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/ginestre/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/ginestre/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/ginestre/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/ginestre/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/ginestre/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/ginestre/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/ginestre/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco di altura da uve autoctone, fresco e sapido, con pesca bianca, frutta esotica e fiori di ginestra. Pulito e di buona persistenza.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca bianca"
+        },
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "frutta esotica"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "ginestra"
+        }
+      ]
+    },
+    {
+      "name": "021",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Pecorello",
+          "percent": 100
+        }
+      ],
+      "yeast": "indigenous",
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "altitude_min_m": 500,
+      "altitude_max_m": 500,
+      "yield_q_ha": 70,
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/021/"
+        },
+        "yeast": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/021/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/021/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/021/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/021/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/021/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/021/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/021/"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 2,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Bianco a maturazione tardiva con tratto arancio: albicocca matura, miele e un leggero grip tannino. Corpo pieno e calore alcolico evidente.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 14,
+        "glass_type": "white",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "starter",
+          "main"
+        ],
+        "tannin_quality": "rough",
+        "opening_minutes": 15
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "albicocca matura"
+        },
+        {
+          "family": "honey_wax",
+          "origin": "tertiary",
+          "descriptor": "miele"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        }
+      ]
+    },
+    {
+      "name": "Annalì",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce"
+        }
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "altitude_min_m": 600,
+      "altitude_max_m": 600,
+      "yield_q_ha": 70,
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/annali/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/annali/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/annali/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/annali/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/annali/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/annali/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/annali/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di colore antico, con ciliegia matura e confettura, sostenuto da freschezza e buona struttura. Persistente.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia matura"
+        },
+        {
+          "family": "cooked_fruit",
+          "origin": "tertiary",
+          "descriptor": "confettura"
+        }
+      ]
+    },
+    {
+      "name": "Don Anto",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Pecorello",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "altitude_min_m": 500,
+      "altitude_max_m": 500,
+      "yield_q_ha": 65,
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/don-anto/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/don-anto/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/don-anto/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/don-anto/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/don-anto/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/don-anto/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/don-anto/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Pecorello in purezza: fiori, frutta bianca e tropicale con una punta speziata. Gradazione alta, equilibrata da sapidità e mineralità.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta bianca"
+        },
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "frutta tropicale"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "mineralità"
+        }
+      ]
+    },
+    {
+      "name": "Gida",
+      "wine_type": "rose",
+      "denomination": "savuto",
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce"
+        },
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "altitude_min_m": 500,
+      "altitude_max_m": 500,
+      "yield_q_ha": 65,
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/gida/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/gida/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/gida/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/gida/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/gida/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/gida/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/gida/"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato tenue con piccoli frutti rossi, rosa e viola. Acidità decisa e buona persistenza, leggero.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa selvatica"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        }
+      ]
+    },
+    {
+      "name": "L'Unico",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce"
+        }
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "altitude_min_m": 600,
+      "altitude_max_m": 600,
+      "yield_q_ha": 70,
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/lunico/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/lunico/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/lunico/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/lunico/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/lunico/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/lunico/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/lunico/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco ottenuto da uve nere vinificate in bianco: nespola e pesca bianca con un tocco floreale. Fresco, fruttato e con una vena minerale.",
+        "serving_temp_min": 12,
+        "serving_temp_max": 15,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca bianca"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "nespola"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        }
+      ]
+    },
+    {
+      "name": "Succo di Pietra",
+      "wine_type": "red",
+      "denomination": "savuto",
+      "mentions": [
+        "superiore"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce"
+        },
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "aging_months": 60,
+      "bottle_aging_months": 6,
+      "oak": "tonneau",
+      "altitude_min_m": 600,
+      "altitude_max_m": 600,
+      "yield_q_ha": 15,
+      "harvest": "manual",
+      "vine_age_years": 50,
+      "training_system": "alberello",
+      "sources": {
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/succo-di-pietra/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/succo-di-pietra/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/succo-di-pietra/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/succo-di-pietra/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/succo-di-pietra/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/succo-di-pietra/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/succo-di-pietra/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/succo-di-pietra/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/succo-di-pietra/"
+        },
+        "vine_age_years": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/succo-di-pietra/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/succo-di-pietra/"
+        }
+      },
+      "profile": {
+        "color": "garnet",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 4,
+        "body": 5,
+        "flavor_intensity": 5,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Rosso da vecchie viti, cinque anni in tonneau: prugna secca, ciliegia sotto spirito, mirtillo e spezie dolci. Tannino fitto ma maturo, molto persistente.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "decant_sediment",
+        "meal_stages": [
+          "main",
+          "cheese",
+          "meditation"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 60
+      },
+      "aromas": [
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "prugna secca"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mirtillo"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie dolci"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "cuoio"
+        }
+      ]
+    },
+    {
+      "name": "Iuvenis",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce"
+        },
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "altitude_min_m": 500,
+      "altitude_max_m": 500,
+      "yield_q_ha": 65,
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/iuvenis/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/iuvenis/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/iuvenis/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/iuvenis/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/iuvenis/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/iuvenis/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/iuvenis/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 2,
+        "sapidity": 2,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosso giovane e scorrevole: lampone, mirtillo e mora, struttura delicata e tannino appena accennato. Da bere fresco.",
+        "serving_temp_min": 14,
+        "serving_temp_max": 16,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "first",
+          "main"
+        ],
+        "tannin_quality": "silky"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "lampone"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mirtillo"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        }
+      ]
+    },
+    {
+      "name": "Savuto Classico",
+      "wine_type": "red",
+      "denomination": "savuto",
+      "mentions": [
+        "classico"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce"
+        },
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "aging_months": 6,
+      "bottle_aging_months": 6,
+      "oak": "tonneau",
+      "altitude_min_m": 500,
+      "altitude_max_m": 500,
+      "yield_q_ha": 60,
+      "harvest": "manual",
+      "sources": {
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-classico/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-classico/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-classico/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-classico/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-classico/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-classico/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-classico/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-classico/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-classico/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 4,
+        "sapidity": 4,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Rosso di Savuto con amarena, ribes e frutti maturi, viola e note balsamiche. Acidità buona e tannino fitto che si ammorbidisce col tempo.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "ribes nero"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "balsamico"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        }
+      ]
+    },
+    {
+      "name": "Savuto Superiore",
+      "wine_type": "red",
+      "denomination": "savuto",
+      "mentions": [
+        "superiore"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce"
+        },
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "aging_months": 24,
+      "bottle_aging_months": 6,
+      "oak": "tonneau",
+      "altitude_min_m": 500,
+      "altitude_max_m": 500,
+      "yield_q_ha": 35,
+      "harvest": "manual",
+      "vine_age_years": 35,
+      "training_system": "alberello",
+      "sources": {
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-superiore/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-superiore/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-superiore/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-superiore/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-superiore/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-superiore/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-superiore/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-superiore/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-superiore/"
+        },
+        "vine_age_years": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-superiore/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/savuto-superiore/"
+        }
+      },
+      "profile": {
+        "color": "garnet",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 4,
+        "body": 5,
+        "flavor_intensity": 5,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Rosso strutturato da viti di 35 anni, due anni in tonneau: ciliegia, prugna, cannella e noce moscata, liquirizia nel finale. Tannino vellutato e finale lungo.",
+        "serving_temp_min": 18,
+        "serving_temp_max": 20,
+        "glass_type": "large_red",
+        "opening": "decant_sediment",
+        "meal_stages": [
+          "main",
+          "cheese",
+          "meditation"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 45
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "cannella"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "noce moscata"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        }
+      ]
+    },
+    {
+      "name": "AV Bianco",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Pecorello"
+        },
+        {
+          "name": "Greco bianco"
+        }
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "altitude_min_m": 500,
+      "altitude_max_m": 500,
+      "yield_q_ha": 80,
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-bianco/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-bianco/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-bianco/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-bianco/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco secco e morbido, con frutta bianca matura e pesca gialla e una lieve nota speziata. Equilibrato e di facile beva.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "frutta bianca matura"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca gialla"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "nota speziata"
+        }
+      ]
+    },
+    {
+      "name": "AV Rosato",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce"
+        },
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "altitude_min_m": 500,
+      "altitude_max_m": 500,
+      "yield_q_ha": 65,
+      "harvest": "manual",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-rosato/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-rosato/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-rosato/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-rosato/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-rosato/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-rosato/"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato color petali di pesco, con ciliegia selvatica e frutti di bosco. Fresco, elegante e leggero.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia selvatica"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        }
+      ]
+    },
+    {
+      "name": "AV Rosso",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Magliocco dolce"
+        },
+        {
+          "name": "Greco nero"
+        }
+      ],
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-rosso/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.antichevigne.com/prodotto/filarini-av-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosso semplice da acciaio, con mora e mirtillo e tannino equilibrato. Secco, armonico e adatto a piatti quotidiani.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "first",
+          "main"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mirtillo"
+        }
+      ]
+    }
+  ]
+}

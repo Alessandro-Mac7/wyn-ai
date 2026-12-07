@@ -1,0 +1,652 @@
+{
+  "producer": {
+    "name": "Cantina Campana",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://www.cantinacampana.it",
+    "history": "Cantina nata a Cirò Marina da un'idea innovativa radicata nelle tradizioni rurali di Cirò. Unisce la conoscenza del territorio alla scelta accurata delle materie prime e punta a portare i suoi vini sui mercati italiani ed esteri.",
+    "slug": "cantina-campana",
+    "region": "Calabria"
+  },
+  "producer_sources": {
+    "province": "https://www.cantinacampana.it/index.php",
+    "municipality": "https://www.cantinacampana.it/index.php",
+    "website": "https://www.cantinacampana.it/index.php",
+    "history": "https://www.cantinacampana.it/index.php",
+    "region": "https://www.cantinacampana.it/index.php"
+  },
+  "labels": [
+    {
+      "name": "Armacèra",
+      "wine_type": "rose",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "calcareo-argilloso"
+      ],
+      "altitude_min_m": 30,
+      "altitude_max_m": 30,
+      "training_system": "cordone speronato",
+      "yield_q_ha": 75,
+      "aging_months": 4,
+      "aging_vessels": [
+        "steel"
+      ],
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---ARMACERA.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---ARMACERA.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---ARMACERA.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---ARMACERA.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---ARMACERA.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---ARMACERA.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---ARMACERA.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---ARMACERA.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---ARMACERA.pdf"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato di Gaglioppo vinificato in acciaio con pressatura soffice: piccoli frutti rossi e fiori, delicato e morbido, da bere giovane.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "piccoli frutti rossi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "note speziate"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2024,
+          "abv": 12.5,
+          "drink_from": 2025,
+          "drink_until": 2026
+        }
+      ]
+    },
+    {
+      "name": "Casamatta Saracena",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "mentions": [
+        "classico",
+        "superiore"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "calcareo-argilloso"
+      ],
+      "altitude_min_m": 30,
+      "altitude_max_m": 30,
+      "training_system": "cordone speronato",
+      "yield_q_ha": 75,
+      "harvest": "manual",
+      "aging_months": 15,
+      "aging_vessels": [
+        "steel",
+        "barrique"
+      ],
+      "oak": "barrique",
+      "bottle_aging_months": 1,
+      "sources": {
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---CASAMATTA-SARACENA.pdf"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---CASAMATTA-SARACENA.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---CASAMATTA-SARACENA.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---CASAMATTA-SARACENA.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---CASAMATTA-SARACENA.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---CASAMATTA-SARACENA.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---CASAMATTA-SARACENA.pdf"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---CASAMATTA-SARACENA.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---CASAMATTA-SARACENA.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---CASAMATTA-SARACENA.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---CASAMATTA-SARACENA.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---CASAMATTA-SARACENA.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo di vigne vicine al mare, affinato un anno in barrique: frutti rossi maturi su una base minerale, tannino fitto e finale lungo.",
+        "serving_temp_min": 14,
+        "serving_temp_max": 16,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "dense",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutti rossi maturi"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "nota minerale"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "spezie dolci"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2022,
+          "abv": 14,
+          "drink_from": 2024,
+          "drink_until": 2030
+        }
+      ]
+    },
+    {
+      "name": "Gulìa",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Calabrese",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "calcareo-argilloso"
+      ],
+      "altitude_min_m": 50,
+      "altitude_max_m": 80,
+      "training_system": "alberello e spalliera",
+      "yield_q_ha": 75,
+      "aging_months": 12,
+      "aging_vessels": [
+        "barrique",
+        "steel"
+      ],
+      "oak": "barrique",
+      "bottle_aging_months": 1,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---GULIA.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---GULIA.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---GULIA.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---GULIA.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---GULIA.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---GULIA.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---GULIA.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---GULIA.pdf"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---GULIA.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---GULIA.pdf"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Calabrese in purezza con sei mesi di barrique: ciliegia, fiori secchi e spezie, morbido e caldo, di struttura piena.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 30
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori secchi"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2023,
+          "abv": 14.5,
+          "drink_from": 2025,
+          "drink_until": 2029
+        }
+      ]
+    },
+    {
+      "name": "Harenae",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 100
+        }
+      ],
+      "soil": [
+        "sabbioso"
+      ],
+      "altitude_min_m": 3,
+      "altitude_max_m": 3,
+      "training_system": "cordone speronato",
+      "yield_q_ha": 75,
+      "aging_months": 4,
+      "aging_vessels": [
+        "steel"
+      ],
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---HARENAE.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---HARENAE.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---HARENAE.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---HARENAE.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---HARENAE.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---HARENAE.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---HARENAE.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---HARENAE.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---HARENAE.pdf"
+        }
+      },
+      "profile": {
+        "color": "greenish",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 2,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Greco bianco di sabbia sul mare, in acciaio: fiori bianchi, agrumi ed erbe aromatiche, fresco e sapido, da pesce crudo.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "erbe aromatiche"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "sapidità marina"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2024,
+          "abv": 12.0,
+          "drink_from": 2025,
+          "drink_until": 2026
+        }
+      ]
+    },
+    {
+      "name": "Luna Platino",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Chardonnay",
+          "percent": 55
+        },
+        {
+          "name": "Inzolia",
+          "percent": 45
+        }
+      ],
+      "soil": [
+        "argilloso",
+        "calcareo"
+      ],
+      "altitude_min_m": 20,
+      "altitude_max_m": 20,
+      "training_system": "cordone speronato",
+      "yield_q_ha": 75,
+      "aging_months": 4,
+      "aging_vessels": [
+        "steel"
+      ],
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---LUNA-PLATINO.pdf"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---LUNA-PLATINO.pdf"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---LUNA-PLATINO.pdf"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---LUNA-PLATINO.pdf"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---LUNA-PLATINO.pdf"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---LUNA-PLATINO.pdf"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---LUNA-PLATINO.pdf"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---LUNA-PLATINO.pdf"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.cantinacampana.it/files/DESCRIZIONE---SCHEDA-TECNICA---LUNA-PLATINO.pdf"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Chardonnay e Inzolia in acciaio: frutta esotica e fiori, morbido e fruttato con acidità media, adatto al pesce.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "frutti esotici"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ],
+      "vintages": [
+        {
+          "year": 2024,
+          "abv": 12.0,
+          "drink_from": 2025,
+          "drink_until": 2026
+        }
+      ]
+    }
+  ]
+}

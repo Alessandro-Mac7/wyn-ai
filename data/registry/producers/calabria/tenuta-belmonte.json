@@ -1,0 +1,408 @@
+{
+  "producer": {
+    "name": "Tenuta Belmonte",
+    "slug": "tenuta-belmonte",
+    "region": "Calabria",
+    "province": "CS",
+    "municipality": "Altomonte",
+    "website": "https://www.tenutabelmonte.it"
+  },
+  "producer_sources": {
+    "region": "https://www.tenutabelmonte.it/menu_type/vini/",
+    "province": "https://www.tenutabelmonte.it/menu_type/vini/",
+    "municipality": "https://www.tenutabelmonte.it/menu_type/vini/",
+    "website": "https://www.tenutabelmonte.it/"
+  },
+  "labels": [
+    {
+      "name": "Monte Re 1958 Rosso",
+      "wine_type": "red",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Cabernet Sauvignon",
+          "percent": 100
+        }
+      ],
+      "training_system": "guyot semplice",
+      "soil": [
+        "tufaceo-calcareo"
+      ],
+      "altitude_min_m": 400,
+      "altitude_max_m": 400,
+      "exposure": "ovest",
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-rosso/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-rosso/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-rosso/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-rosso/"
+        },
+        "altitude_max_m": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-rosso/"
+        },
+        "exposure": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-rosso/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-rosso/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-rosso/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Cabernet Sauvignon in purezza, solo acciaio: colore non molto carico, frutti scuri maturi e sentori di sottobosco. Pieno ed elegante, chiude morbido.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "first",
+          "main"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 15
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti neri maturi"
+        },
+        {
+          "family": "earthy",
+          "origin": "tertiary",
+          "descriptor": "sottobosco"
+        },
+        {
+          "family": "herbaceous",
+          "origin": "primary",
+          "descriptor": "nota vegetale"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe"
+        }
+      ]
+    },
+    {
+      "name": "Monte Re 1958 Bianco",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Chardonnay"
+        }
+      ],
+      "training_system": "guyot semplice",
+      "soil": [
+        "tufaceo-calcareo"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "bottle_aging_months": 6,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-bianco/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-bianco/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-bianco/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-bianco/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-bianco/"
+        }
+      },
+      "profile": {
+        "color": "greenish",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Uvaggio a base Chardonnay fermentato in acciaio e riposato in bottiglia: note floreali, agrumi e canditi, sorso secco e sapido con chiusura di mandorla.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "cooked_fruit",
+          "origin": "tertiary",
+          "descriptor": "scorze candite"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "mandorla"
+        }
+      ]
+    },
+    {
+      "name": "Monte Re 1958 Bianco Tondo",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Greco"
+        },
+        {
+          "name": "Montonico"
+        }
+      ],
+      "training_system": "guyot semplice",
+      "soil": [
+        "tufaceo-calcareo"
+      ],
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "bottle_aging_months": 6,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-bianco-tondo/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-bianco-tondo/"
+        },
+        "soil": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-bianco-tondo/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-bianco-tondo/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-bianco-tondo/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/monte-re-1958-bianco-tondo/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Greco e Montonico, fermentati in acciaio: aromatico, con frutta esotica, pesca e albicocca appassita, corpo pieno e rotondo, minerale in fondo.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "first",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca gialla"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "albicocca"
+        },
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "frutta esotica"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "mineralità"
+        }
+      ]
+    },
+    {
+      "name": "Monte Re 1958 Chiaretto di Montino",
+      "wine_type": "rose",
+      "denomination": null,
+      "harvest": "manual",
+      "fermentation_vessels": [
+        "acciaio"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "sources": {
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/chiaretto-di-montino/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/chiaretto-di-montino/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.tenutabelmonte.it/prodotti/chiaretto-di-montino/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Chiaretto da uve rosse fruttate raccolte a mano e vinificate in bianco, affinato in acciaio: frutta rossa fresca, sorso fresco e di media struttura.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragola"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "rosa"
+        }
+      ]
+    }
+  ]
+}

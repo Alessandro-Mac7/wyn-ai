@@ -1,0 +1,895 @@
+{
+  "producer": {
+    "name": "Cantine De Mare",
+    "slug": "cantine-de-mare",
+    "region": "Calabria",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://cantinedemare.it/"
+  },
+  "producer_sources": {
+    "region": "https://cantinedemare.it/",
+    "province": "https://cantinedemare.it/",
+    "municipality": "https://cantinedemare.it/",
+    "website": "https://cantinedemare.it/"
+  },
+  "labels": [
+    {
+      "name": "Altura",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "altitude_min_m": 200,
+      "yield_q_ha": 60,
+      "maceration_days": 15,
+      "aging_vessels": [
+        "steel"
+      ],
+      "aging_months": 12,
+      "oak": "none",
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/altura/"
+        },
+        "altitude_min_m": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/altura/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/altura/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/altura/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/altura/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/altura/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/altura/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/altura/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo di quota, vellutato, con frutta e spezie e un tocco etereo. Tannino morbido e finale persistente.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 20
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "ethereal",
+          "origin": "tertiary",
+          "descriptor": "note eteree"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        }
+      ]
+    },
+    {
+      "name": "Amarillo",
+      "wine_type": "red",
+      "denomination": "ciro-classico",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        }
+      ],
+      "yield_q_ha": 60,
+      "maceration_days": 5,
+      "aging_vessels": [
+        "steel"
+      ],
+      "aging_months": 6,
+      "oak": "none",
+      "bottle_aging_months": 6,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/amarillo/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/amarillo/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/amarillo/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/amarillo/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/amarillo/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/amarillo/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/amarillo/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 3,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso fresco con frutta rossa, sottobosco e una nota di menta. Tannino vivace ma vellutato e finale caldo.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "main"
+        ],
+        "tannin_quality": "polished"
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta rossa"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "spezie"
+        },
+        {
+          "family": "earthy",
+          "origin": "tertiary",
+          "descriptor": "sottobosco"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "menta"
+        },
+        {
+          "family": "ethereal",
+          "origin": "tertiary",
+          "descriptor": "note eteree"
+        }
+      ]
+    },
+    {
+      "name": "Camelia Bianco",
+      "wine_type": "sparkling",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Malvasia"
+        },
+        {
+          "name": "Chardonnay"
+        }
+      ],
+      "yield_q_ha": 60,
+      "sparkling_method": "tank",
+      "aging_vessels": [
+        "steel"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/camelia-bianco/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/camelia-bianco/"
+        },
+        "sparkling_method": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/camelia-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/camelia-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 2,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "sparkling",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Spumante metodo Charmat dal profumo di frutta gialla e fiori. Equilibrato e vivace, con finale fragrante.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "flute",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "frutta gialla"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "ciclamino"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        }
+      ]
+    },
+    {
+      "name": "Camelia Rosato",
+      "wine_type": "sparkling",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "yield_q_ha": 60,
+      "sparkling_method": "tank",
+      "aging_vessels": [
+        "steel"
+      ],
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/camelia-rosato/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/camelia-rosato/"
+        },
+        "sparkling_method": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/camelia-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/camelia-rosato/"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 2,
+        "alcohol": 2,
+        "softness": 4,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "sparkling",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Spumante rosa metodo Charmat, floreale con frutta tropicale. Morbido, fresco e fragrante.",
+        "serving_temp_min": 6,
+        "serving_temp_max": 8,
+        "glass_type": "flute",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "frutta tropicale"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragolina"
+        }
+      ]
+    },
+    {
+      "name": "Madonna",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Mantonico"
+        }
+      ],
+      "yield_q_ha": 50,
+      "training_system": "alberello",
+      "fermentation_vessels": [
+        "barrique"
+      ],
+      "aging_vessels": [
+        "barrique"
+      ],
+      "aging_months": 9,
+      "oak": "barrique",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/madonna/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/madonna/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/madonna/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/madonna/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/madonna/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/madonna/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/madonna/"
+        }
+      },
+      "profile": {
+        "color": "golden",
+        "color_intensity": 4,
+        "aroma_intensity": 5,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 5,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 5,
+        "flavor_intensity": 5,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Mantonico fermentato e affinato in barrique: frutta matura, vaniglia, mandorla, un fondo di agrumi. Rotondo, intenso, molto lungo.",
+        "serving_temp_min": 11,
+        "serving_temp_max": 13,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "tropical_fruit",
+          "origin": "primary",
+          "descriptor": "ananas"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "pompelmo"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "tertiary",
+          "descriptor": "mandorla"
+        },
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "frutta matura"
+        }
+      ]
+    },
+    {
+      "name": "Pecorello Matto",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Pecorello",
+          "percent": 100
+        }
+      ],
+      "yield_q_ha": 60,
+      "aging_vessels": [
+        "steel"
+      ],
+      "oak": "none",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/pecorello-matto/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/pecorello-matto/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/pecorello-matto/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/pecorello-matto/"
+        }
+      },
+      "profile": {
+        "color": "greenish",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Pecorello in purezza: macchia mediterranea, agrumi e pera. Rotondo, con buona persistenza.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "macchia mediterranea"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "pera"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        }
+      ]
+    },
+    {
+      "name": "Prima Luce",
+      "wine_type": "rose",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo"
+        }
+      ],
+      "yield_q_ha": 60,
+      "training_system": "cordone speronato",
+      "aging_vessels": [
+        "steel"
+      ],
+      "aging_months": 4,
+      "oak": "none",
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/prima-luce/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/prima-luce/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/prima-luce/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/prima-luce/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/prima-luce/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/prima-luce/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/prima-luce/"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato tenue con riflessi arancio, profuma di pesca e frutta rossa. Rotondo, equilibrato e persistente.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "frutta rossa"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        }
+      ]
+    },
+    {
+      "name": "Sant'Angelo",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Greco Bianco",
+          "percent": 100
+        }
+      ],
+      "yield_q_ha": 60,
+      "training_system": "cordone speronato",
+      "aging_vessels": [
+        "steel"
+      ],
+      "aging_months": 4,
+      "oak": "none",
+      "bottle_aging_months": 2,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/santangelo/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/santangelo/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/santangelo/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/santangelo/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/santangelo/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/santangelo/"
+        },
+        "bottle_aging_months": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/santangelo/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 3,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Greco bianco da vigna sul mare: pesca matura, frutta gialla e fiori. Sapido, rotondo, con venatura minerale.",
+        "serving_temp_min": 10,
+        "serving_temp_max": 12,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca matura"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "salmastro"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Tempo Reale",
+      "wine_type": "red",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "yield_q_ha": 60,
+      "training_system": "alberello",
+      "maceration_days": 15,
+      "aging_vessels": [
+        "steel",
+        "barrique"
+      ],
+      "oak": "barrique",
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/tempo-reale/"
+        },
+        "yield_q_ha": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/tempo-reale/"
+        },
+        "training_system": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/tempo-reale/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/tempo-reale/"
+        },
+        "maceration_days": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/tempo-reale/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/tempo-reale/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://cantinedemare.it/prodotto/tempo-reale/"
+        }
+      },
+      "profile": {
+        "color": "garnet",
+        "color_intensity": 4,
+        "aroma_intensity": 5,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 5,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 5,
+        "flavor_intensity": 5,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Gaglioppo strutturato con barrique: melograno e frutta rossa, poi tabacco, caffè, vaniglia e menta. Tannino vellutato, finale molto lungo.",
+        "serving_temp_min": 17,
+        "serving_temp_max": 19,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ],
+        "tannin_quality": "polished",
+        "opening_minutes": 45
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "melograno"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "caffè"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "menta"
+        }
+      ]
+    }
+  ]
+}
