@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import { TurnLink } from '@/components/ui/PageTurn'
 import { WynLogo } from '@/components/brand'
 
 export const metadata: Metadata = { title: 'Privacy e condizioni — WYN' }
@@ -51,9 +51,9 @@ export default function PrivacyPage() {
       <main id="main-content" className="mx-auto max-w-xl px-6 pb-16 pt-5">
         <header className="flex items-center justify-between text-sm text-muted-foreground">
           <WynLogo state="still" className="h-7" />
-          <Link href="/" className="underline underline-offset-4">
+          <TurnLink href="/" className="underline underline-offset-4">
             Torna all&apos;inizio
-          </Link>
+          </TurnLink>
         </header>
 
         <h1 className="mt-12 font-display text-6xl leading-[0.95]">Privacy e condizioni</h1>

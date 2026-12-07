@@ -249,6 +249,34 @@
   to { transform: translateX(-50%); }
 }
 
+/* ---------- The turn of a page: wine rises over the screen and leaves from the top ---------- */
+.wyn-turn {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  overflow: visible;
+  pointer-events: none;
+  visibility: hidden;
+  transform: translateY(100%);
+}
+.wyn-turn .wyn-pour__wave { margin-top: -12px; flex: none; }
+.wyn-turn__wine { flex: 1; background: hsl(var(--wyn-rosso)); }
+.wyn-turn--cover {
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+  transition: transform .48s cubic-bezier(.6, 0, .3, 1);
+}
+.wyn-turn--reveal {
+  visibility: visible;
+  transform: translateY(-100%);
+  transition: transform .62s cubic-bezier(.6, 0, .2, 1);
+}
+/* Leaving, the wine drags a last wave behind it. */
+.wyn-turn--reveal .wyn-turn__wine { border-radius: 0 0 50% 50% / 0 0 28px 28px; }
+
 /* ---------- The map of where a wine comes from ---------- */
 /* The region draws itself, the zone lights up, then the view closes in. */
 .wyn-map { overflow: visible; }

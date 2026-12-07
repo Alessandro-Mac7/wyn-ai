@@ -19,6 +19,7 @@ The interface is being rebuilt screen by screen (order in `docs/ROADMAP.md`). Ol
 - Type: `font-sans` for text, `font-display` for headings and wine names.
 - Before adding a component, look in `components/ui/` and `components/brand/` and extend what is there. One component per concept.
 - Overlays are slide-in panels from the right, never centered modals. Use `components/ui/side-panel.tsx` (`SidePanel`); do not build another.
+- Links between the guest's pages turn the page with wine: use `TurnLink` from `components/ui/PageTurn.tsx` instead of `next/link`.
 - Animation variants come from `lib/motion.ts`; do not define framer-motion variants inline. Respect `prefers-reduced-motion`.
 - A wine is marked by its ring, `WineRing` from `components/brand/`: colour is the type, shape is the profile. Type names and colours come from `lib/wine-types.ts` only.
 - Restaurateur screens stay minimal: availability and price are one tap or one field away, and nothing is asked that is not needed to put a wine on the list.

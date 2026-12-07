@@ -2,7 +2,7 @@
 
 import { useState, useCallback, useEffect, useRef } from 'react'
 import { motion } from 'framer-motion'
-import Link from 'next/link'
+import { TurnLink } from '@/components/ui/PageTurn'
 import { WynLogo, WynRing, type RingState } from '@/components/brand'
 import { VenueSearch } from '@/components/home/VenueSearch'
 import { homeRevealVariants } from '@/lib/motion'
@@ -138,13 +138,13 @@ export default function HomePage() {
               initial="hidden"
               animate="visible"
             >
-              <Link href="/come-funziona" className="wyn-how flex min-h-12 items-center gap-3">
+              <TurnLink href="/come-funziona" className="wyn-how flex min-h-12 items-center gap-3">
                 <WynRing state="thinking" tone="rose" size={32} />
                 <span className="wyn-how__words font-display text-2xl italic leading-none">Come funziona</span>
-              </Link>
-              <Link href="/privacy" className="flex min-h-12 items-center text-sm text-muted-foreground underline-offset-4 hover:underline">
+              </TurnLink>
+              <TurnLink href="/privacy" className="flex min-h-12 items-center text-sm text-muted-foreground underline-offset-4 hover:underline">
                 Privacy
-              </Link>
+              </TurnLink>
             </motion.footer>
           </>
         )}

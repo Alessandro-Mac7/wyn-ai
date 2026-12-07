@@ -7,6 +7,7 @@ import { ArrowLeft, X } from 'lucide-react'
 import { WynRing } from '@/components/brand'
 import { PEN_LOOP } from '@/components/table/CircledList'
 import { Line } from '@/components/ui/Line'
+import { TurnLink } from '@/components/ui/PageTurn'
 import { StepBars } from '@/components/ui/StepBars'
 import { wordListVariants } from '@/lib/motion'
 import { formatPrice } from '@/lib/utils'
@@ -14,6 +15,8 @@ import { formatPrice } from '@/lib/utils'
 const WORDS = ['Carne', 'Pesce', 'Pasta', 'Formaggi']
 /** The word shown as chosen. */
 const CHOSEN = 'Pesce'
+/** The chapters of a wine's story, as the guest reads them. */
+const CHAPTERS = ['Il luogo', 'Chi lo fa', "L'uva", 'Nel bicchiere', 'A tavola']
 /** Two bottles as they look once circled on a list. The names are examples, not wines of a venue. */
 const CIRCLED = [
   { name: 'Un rosso della casa', price: 28, slot: 'la certezza' },
@@ -51,7 +54,7 @@ const SCENES: { count: string | null; body: ReactNode }[] = [
             </Line>
           ))}
         </ul>
-        <Line className="text-lg leading-snug">Toccate una parola, o scrivete il piatto come lo direste al cameriere.</Line>
+        <Line className="text-lg leading-snug">Le parole sono quelle della cucina del locale, con i suoi piatti per primi. Toccatene una, o scrivete il piatto come lo direste al cameriere.</Line>
       </>
     ),
   },
@@ -91,7 +94,25 @@ const SCENES: { count: string | null; body: ReactNode }[] = [
           ))}
         </Line>
         <Line className="text-lg leading-snug">
-          Cerchiate sulla carta, con il prezzo. Toccatene una: Wyn vi racconta da dove viene, chi la fa e perché sta bene con il vostro piatto.
+          Cerchiate sulla carta, con il prezzo: una certezza, una del territorio, una da scoprire. E per ognuna il motivo, in una riga.
+        </Line>
+      </>
+    ),
+  },
+  {
+    count: 'Quattro',
+    body: (
+      <>
+        <Title>Ogni bottiglia si racconta</Title>
+        <ul className="flex flex-col items-start gap-1">
+          {CHAPTERS.map((chapter) => (
+            <Line key={chapter}>
+              <li className="list-none font-display text-3xl italic leading-tight text-wine-light">{chapter}</li>
+            </Line>
+          ))}
+        </ul>
+        <Line className="text-lg leading-snug">
+          Toccate un vino: una mappa di dove nasce, le uve spiegate, cosa sentirete nel bicchiere e con quali piatti del locale sta bene. Due minuti, e ne sapete una in più.
         </Line>
       </>
     ),
@@ -102,9 +123,9 @@ const SCENES: { count: string | null; body: ReactNode }[] = [
       <>
         <Title>Dove siete stasera?</Title>
         <Line>
-          <Link href="/" className="inline-flex h-14 items-center rounded-full bg-foreground px-8 text-base font-semibold text-background">
+          <TurnLink href="/" className="inline-flex h-14 items-center rounded-full bg-foreground px-8 text-base font-semibold text-background">
             Cercate il locale
-          </Link>
+          </TurnLink>
         </Line>
         <Line className="mt-6 border-t border-wine-light pt-4">
           <p className="text-sm text-foreground/75">Avete un locale?</p>
@@ -117,7 +138,7 @@ const SCENES: { count: string | null; body: ReactNode }[] = [
   },
 ]
 
-/** What WYN does, told in four screens: the dish, the search, the bottles, where to start. */
+/** What WYN does, told in five screens: the dish, the search, the bottles, their story, where to start. */
 export default function HowItWorksPage() {
   const [step, setStep] = useState(0)
   const scene = SCENES[step]
@@ -130,9 +151,9 @@ export default function HowItWorksPage() {
       </div>
       <header className="flex items-center justify-between px-6 pt-4">
         <p className="font-display text-2xl italic">Come funziona</p>
-        <Link href="/" aria-label="Torna all'inizio" className="-mr-2 grid h-11 w-11 place-items-center rounded-full border border-foreground/40">
+        <TurnLink href="/" aria-label="Torna all'inizio" className="-mr-2 grid h-11 w-11 place-items-center rounded-full border border-foreground/40">
           <X className="h-5 w-5" />
-        </Link>
+        </TurnLink>
       </header>
 
       <AnimatePresence mode="wait" initial={false}>

@@ -4,6 +4,7 @@ import { useEffect, useState, type CSSProperties } from 'react'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
 import { wordListVariants, wordVariants } from '@/lib/motion'
+import { WineSurface } from '@/components/ui/WineSurface'
 import { cn } from '@/lib/utils'
 
 interface FoundVenue {
@@ -12,8 +13,6 @@ interface FoundVenue {
   city: string | null
 }
 
-/** The surface of the wine: one period of ripples, drawn twice side by side so it can slide for ever. */
-const WAVE = 'M0 6Q12.5 0 25 6T50 6T75 6T100 6T125 6T150 6T175 6T200 6'
 /** After this many letters the wine under the question stops rising. */
 const POUR_LETTERS = 5
 /** How long the guest must pause before the search runs, in ms. */
@@ -60,14 +59,7 @@ export function VenueSearch({ onTyping }: { onTyping?: (typing: boolean) => void
         className={cn('wyn-pour', typed && 'wyn-pour--typing')}
         style={{ '--level': Math.min(POUR_LETTERS, typed.length) } as CSSProperties}
       >
-        <div className="wyn-pour__wave">
-          {[0, 1].map((copy) => (
-            <svg key={copy} viewBox="0 0 200 12" preserveAspectRatio="none">
-              <path className="wyn-pour__wine" d={`${WAVE}V12H0Z`} />
-              <path className="wyn-pour__surface" d={WAVE} />
-            </svg>
-          ))}
-        </div>
+        <WineSurface />
         <div className="wyn-pour__level" />
       </div>
 
