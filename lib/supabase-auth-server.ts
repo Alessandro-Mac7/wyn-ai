@@ -1,6 +1,7 @@
 import { createClient } from '@supabase/supabase-js'
 import { createServerClient } from '@supabase/ssr'
 import { cookies } from 'next/headers'
+import { NextResponse } from 'next/server'
 
 // ============================================
 // SUPABASE SERVER CLIENTS
@@ -152,4 +153,13 @@ export async function createVenueWithAdmin(params: {
     console.error('Error creating venue with admin:', error)
     return { success: false, error: 'Unexpected error' }
   }
+}
+
+/** A 401 or 403 response unless the caller is a signed-in super admin. For the owner's internal routes. */
+export async function refuseUnlessSuperAdmin(): Promise<NextResponse | null> {
+  const supabase = await createSupabaseServerClient()
+  const { data: { user } } = await supabase.auth.getUser()
+  if (!user) return NextResponse.json({ error: 'Non autenticato' }, { status: 401 })
+  if (!(await isSuperAdmin(user.id))) return NextResponse.json({ error: 'Accesso negato' }, { status: 403 })
+  return null
 }

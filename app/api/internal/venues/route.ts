@@ -1,35 +1,32 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { createSupabaseServerClient, createVenueWithAdmin, isSuperAdmin, supabaseAdmin } from '@/lib/supabase-auth-server'
+import { createVenueWithAdmin, refuseUnlessSuperAdmin, supabaseAdmin } from '@/lib/supabase-auth-server'
 import { RATE_LIMITS, withRateLimit } from '@/lib/rate-limit'
 import { slugify } from '@/lib/registry/sheet'
 
-/** A 401 or 403 response unless the caller is a signed-in super admin. */
-async function refuseUnlessSuperAdmin(): Promise<NextResponse | null> {
-  const supabase = await createSupabaseServerClient()
-  const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return NextResponse.json({ error: 'Non autenticato' }, { status: 401 })
-  if (!(await isSuperAdmin(user.id))) return NextResponse.json({ error: 'Accesso negato' }, { status: 403 })
-  return null
-}
-
 const text = (value: unknown) => (typeof value === 'string' ? value.trim() : '')
 
-/** Every venue, with how many wines it lists and how many of them have a registry label. */
+/** Every venue, with how many wines it lists, how many of them have a registry label, and how many dishes of its own. */
 export async function GET() {
   try {
     const refused = await refuseUnlessSuperAdmin()
     if (refused) return refused
 
-    const [venues, wines] = await Promise.all([
+    const [venues, wines, dishes] = await Promise.all([
       supabaseAdmin.from('venues').select('id, slug, name, city').order('name'),
       supabaseAdmin.from('wines').select('venue_id, label_id'),
+      supabaseAdmin.from('venue_dishes').select('venue_id'),
     ])
-    if (venues.error || wines.error) throw venues.error ?? wines.error
+    if (venues.error || wines.error || dishes.error) throw venues.error ?? wines.error ?? dishes.error
 
     return NextResponse.json({
       venues: venues.data.map((venue) => {
         const listed = wines.data.filter((wine) => wine.venue_id === venue.id)
-        return { ...venue, wines: listed.length, linked: listed.filter((wine) => wine.label_id).length }
+        return {
+          ...venue,
+          wines: listed.length,
+          linked: listed.filter((wine) => wine.label_id).length,
+          dishes: dishes.data.filter((dish) => dish.venue_id === venue.id).length,
+        }
       }),
     })
   } catch (error) {

@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
-import { AdminShell, QrPanel } from '@/components/admin'
+import { AdminShell, DishProfilesPanel, QrPanel } from '@/components/admin'
 import { WynRing } from '@/components/brand'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -17,6 +17,8 @@ interface VenueRow {
   city: string | null
   wines: number
   linked: number
+  /** How many dishes of its own the venue has entered. */
+  dishes: number
 }
 
 const EMPTY_FORM = { name: '', city: '', email: '', password: '' }
@@ -27,7 +29,7 @@ const FIELDS: { key: keyof typeof EMPTY_FORM; label: string; type: string }[] = 
   { key: 'password', label: 'Password provvisoria', type: 'text' },
 ]
 
-/** The owner's page: every venue, and the panel that registers a new one. */
+/** The owner's page: every venue, the panel that registers a new one, and the one that corrects a venue's dish profiles. */
 export default function InternalVenuesPage() {
   const router = useRouter()
   const [supabase] = useState(() => createSupabaseBrowserClient())
@@ -38,6 +40,7 @@ export default function InternalVenuesPage() {
   const [saving, setSaving] = useState(false)
   const [formError, setFormError] = useState<string | null>(null)
   const [qrFor, setQrFor] = useState<VenueRow | null>(null)
+  const [dishesFor, setDishesFor] = useState<VenueRow | null>(null)
 
   const load = useCallback(async () => {
     const response = await fetch('/api/internal/venues').catch(() => null)
@@ -109,6 +112,11 @@ export default function InternalVenuesPage() {
             <p className="text-sm text-muted-foreground">
               {venue.wines === 0 ? 'carta vuota' : `${venue.wines} vini, ${venue.linked} con scheda`}
             </p>
+            {venue.dishes > 0 && (
+              <Button variant="outline" size="sm" className="rounded-full" onClick={() => setDishesFor(venue)}>
+                {venue.dishes} {venue.dishes === 1 ? 'piatto' : 'piatti'}
+              </Button>
+            )}
             <Button variant="outline" size="sm" className="rounded-full" onClick={() => setQrFor(venue)}>
               QR
             </Button>
@@ -153,6 +161,8 @@ export default function InternalVenuesPage() {
           )}
         </form>
       </SidePanel>
+
+      <DishProfilesPanel venue={dishesFor} onClose={() => setDishesFor(null)} />
 
       {qrFor && <QrPanel open onClose={() => setQrFor(null)} venue={qrFor} />}
     </AdminShell>

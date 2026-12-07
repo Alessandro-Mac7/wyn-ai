@@ -6,7 +6,7 @@
 
 import { supabase } from '@/lib/supabase'
 import type { Venue } from '@/types'
-import { readDishes } from './describe-dish'
+import { readProfile } from './describe-dish'
 import { kitchenGroups, type DishChoice, type DishGroup } from './questions'
 
 interface DishRow {
@@ -17,8 +17,8 @@ interface DishRow {
 
 /** A stored dish as a choice; null when its profile is not complete. */
 function toChoice(row: DishRow): DishChoice | null {
-  const [read] = readDishes({ dishes: [{ ...row.profile, label: row.name }] })
-  return read ? { id: `house-${row.id}`, label: read.label, name: read.label, profile: read.profile } : null
+  const profile = readProfile(row.profile)
+  return profile ? { id: `house-${row.id}`, label: row.name, name: row.name, profile } : null
 }
 
 /** The groups of dishes a venue's guests can choose from. */

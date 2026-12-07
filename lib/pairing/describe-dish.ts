@@ -68,6 +68,12 @@ export function readDishes(answer: unknown): DescribedDish[] {
   return dishes
 }
 
+/** One stored or edited profile, or null when a scale is missing or out of range. */
+export function readProfile(raw: unknown): DishProfile | null {
+  const [read] = readDishes({ dishes: [{ ...(raw as Record<string, unknown> | null), label: 'dish' }] })
+  return read?.profile ?? null
+}
+
 /**
  * The dishes named in a guest's sentence, each with its profile. An empty
  * list means the text was not understood; the caller falls back to the words.

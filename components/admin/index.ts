@@ -1,4 +1,5 @@
 export { AdminShell } from './AdminShell'
+export { DishProfilesPanel } from './DishProfilesPanel'
 export { ImportPanel } from './ImportPanel'
 export { KitchenPanel } from './KitchenPanel'
 export { LoginForm } from './LoginForm'
