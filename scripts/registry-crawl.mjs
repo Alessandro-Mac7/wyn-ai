@@ -53,11 +53,28 @@ const limit = Number(flag('limit')) || Infinity
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 
 async function get(url) {
-  const response = await fetch(url, { headers: { 'User-Agent': AGENT, 'Accept-Language': 'it,en;q=0.5' }, redirect: 'follow', signal: AbortSignal.timeout(TIMEOUT_MS) })
-  if (!response.ok) throw new Error(`status ${response.status}`)
-  const bytes = Buffer.from(await response.arrayBuffer())
-  if (bytes.length > MAX_BYTES) throw new Error('too large')
-  return { bytes, type: response.headers.get('content-type') ?? '', url: response.url }
+  try {
+    const response = await fetch(url, { headers: { 'User-Agent': AGENT, 'Accept-Language': 'it,en;q=0.5' }, redirect: 'follow', signal: AbortSignal.timeout(TIMEOUT_MS) })
+    if (!response.ok) throw new Error(`status ${response.status}`)
+    const bytes = Buffer.from(await response.arrayBuffer())
+    if (bytes.length > MAX_BYTES) throw new Error('too large')
+    return { bytes, type: response.headers.get('content-type') ?? '', url: response.url }
+  } catch (error) {
+    if (error.message !== 'fetch failed') throw error
+    return getWithCurl(url)
+  }
+}
+
+/** Some old servers refuse Node's connection and accept curl's: same request, second way. */
+async function getWithCurl(url) {
+  const { stdout } = await run(
+    'curl',
+    ['-sSL', '--http1.1', '--fail', '--max-time', String(TIMEOUT_MS / 1000), '--max-filesize', String(MAX_BYTES), '-A', AGENT, '-w', '\n%{content_type}\n%{url_effective}', '--', url],
+    { encoding: 'buffer', maxBuffer: MAX_BYTES + 4096 }
+  )
+  const tail = stdout.lastIndexOf('\n', stdout.lastIndexOf('\n') - 1)
+  const [type, finalUrl] = stdout.subarray(tail + 1).toString('utf8').split('\n')
+  return { bytes: stdout.subarray(0, tail), type, url: finalUrl }
 }
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', egrave: 'è', eacute: 'é', agrave: 'à', igrave: 'ì', ograve: 'ò', ugrave: 'ù', deg: '°', euro: '€', rsquo: '’', lsquo: '‘', ndash: '–', mdash: '—', hellip: '…' }
