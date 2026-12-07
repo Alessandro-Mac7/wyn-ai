@@ -8,7 +8,11 @@ import type { Venue, Wine, WineUpdateInput } from '@/types'
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!
 const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 
-export const supabase = createClient(supabaseUrl, supabaseAnonKey)
+// The framework keeps the answers of server-side reads unless told otherwise:
+// a list or a kitchen changed by the restaurateur must be seen at the next table.
+export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
+  global: { fetch: (input, init) => fetch(input, { ...init, cache: 'no-store' }) },
+})
 
 export async function getVenueBySlug(slug: string): Promise<Venue | null> {
   const { data, error } = await supabase
