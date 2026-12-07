@@ -15,3 +15,4 @@ paths:
 - When a table changes, update the matching interface in `types/` in the same change. Column names stay snake_case in types.
 - Server code that must bypass RLS uses `supabaseAdmin` from `lib/supabase-auth-server.ts`, and only in API routes or server-side libraries.
 - In the wine registry, every stored fact needs a row in `field_sources`. A missing value stays `NULL`; never fill a gap with a guess.
+- Registry tables `wine_labels`, `wine_profiles`, `wine_awards` and `sommelier_reviews` are readable column by column (migration 011 hides the staff user-id columns). From the browser select named columns, never `*`; grant SELECT on any column you add to them.
