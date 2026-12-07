@@ -25,19 +25,6 @@ const fadeInUp = {
   visible: { opacity: 1, y: 0 },
 }
 
-const staggerContainer = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: { staggerChildren: 0.1 },
-  },
-}
-
-const scaleIn = {
-  hidden: { opacity: 0, scale: 0.95 },
-  visible: { opacity: 1, scale: 1 },
-}
-
 // Value propositions
 const valueProps = [
   {
@@ -131,7 +118,7 @@ export default function AboutPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <main id="main-content" className="pl-0 sm:pl-20 min-h-screen">
+      <main id="main-content" className="min-h-screen">
         {/* Hero Section */}
         <section className="relative min-h-screen flex flex-col items-center justify-center px-6 overflow-hidden">
           {/* Animated gradient background */}
@@ -217,7 +204,7 @@ export default function AboutPage() {
               transition={{ duration: 0.8, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
               className="flex justify-center"
             >
-              <Link href="/chat">
+              <Link href="/">
                 <Button
                   size="lg"
                   className="bg-wine hover:bg-wine-dark text-white px-8 h-12 text-base font-medium shadow-lg shadow-wine/25 hover:shadow-xl hover:shadow-wine/30 transition-all"
@@ -424,7 +411,7 @@ export default function AboutPage() {
                     WYN ti accompagna nella scoperta.
                   </p>
 
-                  <Link href="/chat">
+                  <Link href="/">
                     <Button
                       size="lg"
                       className="bg-wine hover:bg-wine-dark text-white px-10 h-12 text-base font-medium shadow-lg shadow-wine/25 hover:shadow-xl hover:shadow-wine/30 transition-all"

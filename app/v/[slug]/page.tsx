@@ -13,7 +13,7 @@ export default async function VenuePage({ params }: VenuePageProps) {
   const venue = slug ? await getVenueBySlug(slug) : null
 
   if (!venue) {
-    redirect(`/chat?venue_error=${encodeURIComponent(slug ?? '')}`)
+    redirect('/')
   }
 
   return <VenueWelcome slug={venue.slug} venueName={venue.name} greeting={greetingAt(new Date())} />

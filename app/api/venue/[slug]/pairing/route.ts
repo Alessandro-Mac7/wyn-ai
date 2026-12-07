@@ -21,7 +21,7 @@ function earnedSlot(pick: PairingPick, dishRegion: string | null | undefined): T
 
 /** The three bottles for a dish, chosen by the pairing engine from the venue's available wines. */
 export async function POST(request: NextRequest, { params }: RouteParams) {
-  const limited = withRateLimit(request, RATE_LIMITS.chat, 'pairing')
+  const limited = withRateLimit(request, RATE_LIMITS.pairing, 'pairing')
   if (limited) return limited
 
   try {

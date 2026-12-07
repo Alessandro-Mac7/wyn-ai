@@ -2,7 +2,7 @@
 
 AI sommelier for Italian restaurants. A guest scans the venue's QR code and gets wine recommendations from that venue's real wine list; the restaurateur manages the list from an admin dashboard. The product only works inside a venue: there is no general wine chat.
 
-Stack: Next.js 14 (App Router) + TypeScript + Supabase (Postgres, pgvector, Auth) + Tailwind. Deployed on Vercel. UI language is Italian only.
+Stack: Next.js 14 (App Router) + TypeScript + Supabase (Postgres, Auth) + Tailwind. Deployed on Vercel. UI language is Italian only.
 
 ## Where things stand
 
@@ -10,7 +10,7 @@ The project is being refocused. Read `docs/ROADMAP.md` before starting feature w
 
 - Current direction: a shared wine registry (one record per bottle, with a sensory profile and a source for every field), then a pairing engine, then a new guided table flow. Plan: `plans/PLAN-012-wine-registry.md`.
 - The visual identity is being redesigned. Logo and ring are done (`components/brand/`); colours and type are app-wide. Screens are being rebuilt one at a time and the old ones deleted, in the order given in `docs/ROADMAP.md`; do not polish a screen that is about to be replaced.
-- Memory, venue discovery, and label scanning still exist in the code but are not being extended.
+- The guest's path is `/v/[slug]` then `/v/[slug]/table`: no sign-in, no chat. The old chat, memory, venue discovery and label scanning were removed in December 2026; their database tables are still there, unused.
 
 ## Commands
 
@@ -69,7 +69,8 @@ Scoped rules load automatically from `.claude/rules/` when you touch frontend, d
 | Topic | File |
 |---|---|
 | System architecture, data flows, tables | `docs/ARCHITECTURE.md` |
-| RAG and memory internals | `docs/ARCHITECTURE-RAG-MEMORY.md` |
+| How a wine and a pairing are described | `docs/WINE-METHOD.md` |
+| Registry research sheets and how to compile them | `data/registry/README.md` |
 | Roadmap | `docs/ROADMAP.md` |
 | Decision log | `docs/DECISIONS.md` |
 | Wine registry plan | `plans/PLAN-012-wine-registry.md` |

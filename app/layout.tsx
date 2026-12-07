@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from 'next'
 import { Instrument_Sans, Instrument_Serif } from 'next/font/google'
-import { MainLayout } from '@/components/layout'
 import { Providers } from '@/components/Providers'
 import { ServiceWorkerRegistration } from '@/components/pwa'
 import { ConsentBanner } from '@/components/gdpr/ConsentBanner'
@@ -54,7 +53,7 @@ export default function RootLayout({
         {/* Service Worker Registration for PWA */}
         <ServiceWorkerRegistration />
         <Providers>
-          <MainLayout>{children}</MainLayout>
+          {children}
           <ConsentBanner />
         </Providers>
       </body>

@@ -1,7 +1,5 @@
 import { createClient } from '@supabase/supabase-js'
-import type { Venue, Wine, WineWithRatings, WineUpdateInput } from '@/types'
-import { syncEmbedding } from './embedding-pipeline'
-import { isEmbeddingAvailable } from './embeddings'
+import type { Venue, Wine, WineUpdateInput } from '@/types'
 
 // ============================================
 // SUPABASE CLIENT
@@ -54,34 +52,6 @@ export async function getWinesByVenue(
   return data || []
 }
 
-export async function getWinesWithRatings(
-  venueId: string,
-  onlyAvailable = false
-): Promise<WineWithRatings[]> {
-  let query = supabase
-    .from('wines')
-    .select(`
-      *,
-      ratings:wine_ratings(*)
-    `)
-    .eq('venue_id', venueId)
-    .order('wine_type')
-    .order('name')
-
-  if (onlyAvailable) {
-    query = query.eq('available', true)
-  }
-
-  const { data, error } = await query
-
-  if (error) {
-    console.error('Error fetching wines with ratings:', error)
-    return []
-  }
-
-  return (data || []) as WineWithRatings[]
-}
-
 export async function updateWine(
   wineId: string,
   input: WineUpdateInput
@@ -111,13 +81,6 @@ export async function updateWine(
   if (error) {
     console.error('Error updating wine:', error)
     return null
-  }
-
-  // Trigger async re-embedding after update (fire-and-forget)
-  if (data && isEmbeddingAvailable()) {
-    syncEmbedding(data.id).catch((err) => {
-      console.error('[EMBEDDING] Failed to re-embed updated wine:', err)
-    })
   }
 
   return data

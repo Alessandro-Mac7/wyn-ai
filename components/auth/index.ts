@@ -1,5 +1,0 @@
-export { OtpLoginForm } from './OtpLoginForm'
-export { RegisterPrompt } from './RegisterPrompt'
-export { ProfileModal } from './ProfileModal'
-export { LoginPanel } from './LoginPanel'
-export { PrivacySettings } from './PrivacySettings'

@@ -4,9 +4,6 @@
 
 export type WineType = 'red' | 'white' | 'rose' | 'sparkling' | 'dessert'
 
-// Re-export user types
-export * from './user'
-
 // Re-export wine registry types
 export * from './registry'
 export * from './pairing'
@@ -27,10 +24,6 @@ export interface Venue {
   city: string | null
   created_at: string
   updated_at: string
-}
-
-export interface VenueWithDistance extends Venue {
-  distance: number // Distance in kilometers
 }
 
 export interface Wine {
@@ -71,59 +64,6 @@ export interface WineWithRatings extends Wine {
   ratings: WineRating[]
 }
 
-// ============================================
-// WINE KNOWLEDGE TYPES (Deep Sommelier Knowledge)
-// ============================================
-
-export interface WineKnowledge {
-  id: string
-  wine_id: string
-  producer_history: string | null
-  producer_philosophy: string | null
-  terroir_description: string | null
-  vineyard_details: string | null
-  soil_type: string | null
-  climate: string | null
-  vinification_process: string | null
-  aging_method: string | null
-  aging_duration: string | null
-  vintage_notes: string | null
-  vintage_quality: 'eccellente' | 'ottima' | 'buona' | 'media' | 'scarsa' | null
-  food_pairings: FoodPairingDetailed[] | null
-  serving_temperature: string | null
-  decanting_time: string | null
-  glass_type: string | null
-  anecdotes: string | null
-  curiosities: string[] | null
-  knowledge_version: number
-  reviewed_at: string | null
-  reviewed_by: string | null
-  created_at: string
-  updated_at: string
-}
-
-export interface FoodPairingDetailed {
-  category: string
-  dishes: string[]
-  match: 'eccellente' | 'ottimo' | 'buono'
-  notes?: string
-}
-
-// ============================================
-// API REQUEST/RESPONSE TYPES
-// ============================================
-
-export interface ChatMessage {
-  role: 'user' | 'assistant' | 'system'
-  content: string
-}
-
-export interface ChatRequest {
-  message: string
-  venue_slug: string
-  history?: ChatMessage[]
-}
-
 export interface WineCreateInput {
   name: string
   wine_type: WineType
@@ -140,39 +80,6 @@ export interface WineCreateInput {
 export interface WineUpdateInput extends Partial<WineCreateInput> {
   available?: boolean
   recommended?: boolean
-}
-
-// ============================================
-// LLM TYPES
-// ============================================
-
-export interface LLMConfig {
-  provider: 'groq' | 'openai' | 'anthropic'
-  model: string
-  maxTokens: number
-  temperature: number
-}
-
-export interface LLMResponse {
-  content: string
-  model: string
-  usage?: {
-    input_tokens: number
-    output_tokens: number
-    cache_creation_input_tokens?: number
-    cache_read_input_tokens?: number
-  }
-}
-
-// ============================================
-// CONFIG TYPES
-// ============================================
-
-export interface WineGuide {
-  id: string
-  name: string
-  ratingSystem: string
-  philosophy: string
 }
 
 // ============================================
@@ -243,65 +150,6 @@ export interface ScanResult {
   confidence: number
 }
 
-export interface WineMatch<T = Wine> {
-  wine: T
-  confidence: number
-  matchQuality: 'exact' | 'high' | 'partial'
-  yearMatches: boolean
-}
-
-export interface ScanLabelRequest {
-  image: string // Base64 encoded image data URL
-  venue_slug?: string // Optional venue for matching
-}
-
-export interface ScanLabelResponse {
-  success: boolean
-  message?: string
-  scanned?: ScanResult
-  match?: WineMatch<WineWithRatings> | null
-  alternatives?: WineMatch<WineWithRatings>[]
-}
-
-// ============================================
-// WINE ANALYSIS TYPES (Label Scan → Full Analysis)
-// ============================================
-
-export interface WineAnalysis {
-  basic: ScanResult
-  image_url?: string | null // URL immagine bottiglia trovata in rete
-  evaluation: {
-    quality_score: number
-    style: string | null
-    aging_potential: string | null
-    complexity: string | null
-    summary: string
-  }
-  aromatic_profile: {
-    intensity: string | null
-    primary_aromas: string[]
-    secondary_aromas: string[] | null
-    tertiary_aromas: string[] | null
-  }
-  characteristics: {
-    body: string | null
-    tannins: string | null
-    acidity: string | null
-    sweetness: string | null
-    alcohol: string | null
-    finish: string | null
-  }
-  food_pairings: FoodPairing[]
-  guide_ratings: GuideRating[]
-  user_ratings: UserRating[]
-  price_info: {
-    estimated_range: { min: number; max: number } | null
-    value_rating: string | null
-    market_position: string | null
-  }
-  confidence: number
-}
-
 export interface FoodPairing {
   category: string
   dishes: string[]
@@ -323,8 +171,3 @@ export interface UserRating {
   confidence: number
 }
 
-export interface AnalyzeWineResponse {
-  success: boolean
-  message?: string
-  analysis?: WineAnalysis
-}

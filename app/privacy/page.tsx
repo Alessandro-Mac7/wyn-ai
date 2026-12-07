@@ -17,11 +17,11 @@ export default function PrivacyPage() {
         {/* Back link */}
         <motion.div variants={itemVariants}>
           <Link
-            href="/chat"
+            href="/"
             className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors mb-8"
           >
             <ArrowLeft className="w-4 h-4" />
-            Torna alla chat
+            Torna all&apos;inizio
           </Link>
         </motion.div>
 

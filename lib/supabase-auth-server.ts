@@ -87,22 +87,6 @@ export async function isVenueAdmin(userId: string): Promise<boolean> {
   return !!data
 }
 
-// Check if user owns a specific venue
-export async function isVenueOwner(userId: string, venueId: string): Promise<boolean> {
-  const { data, error } = await supabaseAdmin
-    .from('venues')
-    .select('id')
-    .eq('id', venueId)
-    .eq('owner_id', userId)
-    .single()
-
-  if (error) {
-    return false
-  }
-
-  return !!data
-}
-
 // ============================================
 // USER MANAGEMENT (Admin functions)
 // ============================================
