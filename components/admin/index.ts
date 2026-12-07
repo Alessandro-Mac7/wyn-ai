@@ -1,5 +1,6 @@
 export { AdminShell } from './AdminShell'
 export { ImportPanel } from './ImportPanel'
+export { KitchenPanel } from './KitchenPanel'
 export { LoginForm } from './LoginForm'
 export { QrPanel } from './QrPanel'
 export { WineFilters, type WineFilterValue } from './WineFilters'

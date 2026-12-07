@@ -9,6 +9,7 @@ import { useInfiniteScroll } from '@/hooks/useInfiniteScroll'
 import {
   AdminShell,
   ImportPanel,
+  KitchenPanel,
   QrPanel,
   WineFilters,
   WineList,
@@ -27,6 +28,7 @@ type Panel =
   | { kind: 'edit'; wine: WineWithRatings }
   | { kind: 'upload' }
   | { kind: 'qr' }
+  | { kind: 'kitchen' }
 
 const CLOSED: Panel = { kind: 'none' }
 
@@ -103,6 +105,9 @@ export default function AdminDashboardPage() {
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-1">
+          <Button variant="ghost" onClick={() => setPanel({ kind: 'kitchen' })}>
+            La cucina
+          </Button>
           <Button variant="ghost" onClick={() => setPanel({ kind: 'qr' })}>
             QR da tavolo
           </Button>
@@ -192,6 +197,8 @@ export default function AdminDashboardPage() {
           if (count > 0) refresh()
         }}
       />
+
+      <KitchenPanel open={panel.kind === 'kitchen'} onClose={close} />
 
       <QrPanel open={panel.kind === 'qr'} onClose={close} venue={{ slug: venue.slug, name: venue.name }} />
     </AdminShell>
