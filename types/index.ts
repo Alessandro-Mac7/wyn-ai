@@ -135,39 +135,3 @@ export interface BulkImportResponse {
   }>
 }
 
-// ============================================
-// LABEL SCAN TYPES
-// ============================================
-
-export interface ScanResult {
-  name: string | null
-  producer: string | null
-  year: number | null
-  wine_type: 'red' | 'white' | 'rose' | 'sparkling' | 'dessert' | null
-  region: string | null
-  denomination: string | null
-  grape_varieties: string[] | null
-  confidence: number
-}
-
-export interface FoodPairing {
-  category: string
-  dishes: string[]
-  match_quality: 'excellent' | 'very_good' | 'good'
-  notes?: string
-}
-
-export interface GuideRating {
-  guide: string
-  rating: string
-  year?: number
-  confidence: number
-}
-
-export interface UserRating {
-  platform: string
-  rating: number
-  review_count?: number
-  confidence: number
-}
-
