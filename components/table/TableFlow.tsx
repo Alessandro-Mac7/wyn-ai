@@ -16,13 +16,16 @@ interface TableFlowProps {
   slug: string
   venueName: string
   wines: TableWine[]
+  /** Whether dishes can also be written in free text. */
+  freeText: boolean
 }
 
 type Phase = 'ask' | 'thinking' | 'result' | 'browse'
 
 /** How long the ring swirls at least, so the answer does not just flash in. */
 const THINK_MS = 1700
-const NO_ANSWERS: Answers = { group: null, dish: null, budget: BUDGETS[0] }
+const FAILED = 'Non sono riuscito a scegliere. Riprovate tra un momento.'
+const NO_ANSWERS: Answers = { dishes: [], text: '', budget: BUDGETS[0] }
 
 /** What to tell the guest when no bottle is proposed. */
 function emptyMessage(profiled: number, limited: boolean): string {
@@ -32,16 +35,19 @@ function emptyMessage(profiled: number, limited: boolean): string {
 }
 
 /** The guest's path at the table: the questions, the ring that chooses, the list with the three bottles circled. */
-export function TableFlow({ slug, venueName, wines }: TableFlowProps) {
+export function TableFlow({ slug, venueName, wines, freeText }: TableFlowProps) {
   const [phase, setPhase] = useState<Phase>('ask')
   const [answers, setAnswers] = useState<Answers>(NO_ANSWERS)
   const [picks, setPicks] = useState<TablePick[]>([])
   const [message, setMessage] = useState<string | null>(null)
+  /** The dishes as read from the guest's own words. */
+  const [understood, setUnderstood] = useState<string[]>([])
   const [openLabel, setOpenLabel] = useState<number | null>(null)
   const list = useRef<HTMLDivElement>(null)
 
-  const answered = Number(Boolean(answers.group)) + Number(Boolean(answers.dish))
-  const level = phase === 'thinking' ? 1 : answered / 3 + (answers.dish && answers.budget.id !== 'any' ? 0.2 : 0)
+  const text = answers.text.trim()
+  const answered = Math.min(2, answers.dishes.length + Number(text.length > 2))
+  const level = phase === 'thinking' ? 1 : answered / 3 + (answered && answers.budget.id !== 'any' ? 0.2 : 0)
 
   // Once the circles are drawn, bring the first chosen bottle into view.
   useEffect(() => {
@@ -53,7 +59,7 @@ export function TableFlow({ slug, venueName, wines }: TableFlowProps) {
   }, [phase, picks])
 
   const submit = async () => {
-    if (!answers.dish) return
+    if (answers.dishes.length === 0 && !text) return
     setPhase('thinking')
     setMessage(null)
     const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -63,11 +69,15 @@ export function TableFlow({ slug, venueName, wines }: TableFlowProps) {
       const response = await fetch(`/api/venue/${encodeURIComponent(slug)}/pairing`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ dish: answers.dish.id, budget: answers.budget.id }),
+        body: JSON.stringify({ dishes: answers.dishes.map((dish) => dish.id), text, budget: answers.budget.id }),
       })
-      const data: { picks?: TablePick[]; profiled?: number; error?: string } = await response.json()
+      const data: { picks?: TablePick[]; profiled?: number; understood?: string[]; error?: string } = await response.json()
       await wait
-      if (!response.ok || !data.picks) throw new Error(data.error)
+      if (!response.ok || !data.picks) {
+        setMessage(data.error ?? FAILED)
+        return setPhase('ask')
+      }
+      setUnderstood(data.understood ?? [])
 
       const known = data.picks.filter((pick) => wines.some((wine) => wine.id === pick.wineId))
       setPicks(known)
@@ -75,7 +85,7 @@ export function TableFlow({ slug, venueName, wines }: TableFlowProps) {
       setPhase('result')
     } catch {
       await wait
-      setMessage('Non sono riuscito a scegliere. Riprovate tra un momento.')
+      setMessage(FAILED)
       setPhase('ask')
     }
   }
@@ -119,7 +129,7 @@ export function TableFlow({ slug, venueName, wines }: TableFlowProps) {
                   {message}
                 </p>
               )}
-              <AskScreen answers={answers} onChange={setAnswers} onSubmit={submit} onBrowse={() => setPhase('browse')} />
+              <AskScreen answers={answers} onChange={setAnswers} onSubmit={submit} onBrowse={() => setPhase('browse')} freeText={freeText} />
             </>
           ) : (
             <p role="status" className="relative z-10 mt-auto max-w-[14rem] font-display text-4xl leading-none">
@@ -145,12 +155,11 @@ export function TableFlow({ slug, venueName, wines }: TableFlowProps) {
         >
           {header}
           <div className="mb-8 mt-8">
-            {phase === 'result' && answers.group && answers.dish ? (
+            {phase === 'result' && (
               <p className="text-base text-muted-foreground">
-                {answers.group.label}, {answers.dish.label.toLowerCase()}
-                {answers.budget.id !== 'any' ? `, ${answers.budget.label}` : ''}
+                {[...answers.dishes.map((dish) => dish.label), ...understood, ...(answers.budget.id !== 'any' ? [answers.budget.label] : [])].join(' · ')}
               </p>
-            ) : null}
+            )}
             <h1 className="mt-1 font-display text-5xl leading-[0.95]">
               {picks.length > 0 ? (picks.length === 1 ? 'Una bottiglia per voi' : `${picks.length === 2 ? 'Due' : 'Tre'} bottiglie per voi`) : 'La carta'}
             </h1>

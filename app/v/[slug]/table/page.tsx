@@ -1,5 +1,6 @@
 import { redirect } from 'next/navigation'
 import { getVenueBySlug } from '@/lib/supabase'
+import { canDescribeDishes } from '@/lib/pairing/describe-dish'
 import { getVenueList } from '@/lib/registry/venue-wines'
 import { TableFlow } from '@/components/table/TableFlow'
 
@@ -16,5 +17,5 @@ export default async function TablePage({ params }: TablePageProps) {
   if (!venue) redirect('/')
 
   const list = await getVenueList(venue.id)
-  return <TableFlow slug={venue.slug} venueName={venue.name} wines={list.map((entry) => entry.wine)} />
+  return <TableFlow slug={venue.slug} venueName={venue.name} wines={list.map((entry) => entry.wine)} freeText={canDescribeDishes()} />
 }

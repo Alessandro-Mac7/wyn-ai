@@ -9,6 +9,7 @@ const SECTIONS: { title: string; text: string[] }[] = [
     title: 'Al tavolo',
     text: [
       'Per farvi consigliare un vino non serve un account e non vi chiediamo nome, email o telefono. Indicate il piatto e quanto volete spendere: queste risposte servono a calcolare la proposta e non vengono salvate.',
+      'Se scrivete il piatto a parole vostre, quel testo viene inviato a un servizio di intelligenza artificiale (OpenAI) solo per riconoscere il piatto. Non scriveteci dati personali.',
       'Come ogni sito, i server che ospitano WYN registrano per un tempo limitato dati tecnici della connessione, tra cui l’indirizzo IP, per sicurezza e per limitare gli abusi.',
     ],
   },
@@ -28,7 +29,7 @@ const SECTIONS: { title: string; text: string[] }[] = [
   {
     title: 'Chi tratta i dati',
     text: [
-      'I dati sono ospitati da Vercel (sito) e Supabase (database e accessi), che li trattano per nostro conto.',
+      'I dati sono ospitati da Vercel (sito) e Supabase (database e accessi), che li trattano per nostro conto; OpenAI riceve soltanto il testo dei piatti scritti a mano.',
       'Per ogni richiesta sui vostri dati: privacy@wyn.app. Potete anche rivolgervi al Garante per la protezione dei dati personali.',
     ],
   },

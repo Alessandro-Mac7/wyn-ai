@@ -73,7 +73,8 @@ const sameRegion = (wine: PairingWine, dish: DishProfile) =>
 
 /** Every wine that may be proposed for the request, best first. */
 export function rankWines(wines: PairingWine[], request: PairingRequest): Scored[] {
-  const { dish, maxPrice, minPrice, excludeTypes = [] } = request
+  const { dish, alsoWith = [], maxPrice, minPrice, excludeTypes = [] } = request
+  const dishes = [dish, ...alsoWith]
   return wines
     .filter(
       (wine) =>
@@ -81,10 +82,11 @@ export function rankWines(wines: PairingWine[], request: PairingRequest): Scored
         (maxPrice === undefined || wine.price <= maxPrice) &&
         (minPrice === undefined || wine.price >= minPrice) &&
         !excludeTypes.includes(wine.wine_type) &&
-        !isExcluded(dish, wine)
+        !dishes.some((each) => isExcluded(each, wine))
     )
     .map((wine) => {
-      const scored = scoreWine(dish, wine)
+      // One bottle for several dishes is worth what it is worth with the dish it suits least.
+      const scored = dishes.map((each) => scoreWine(each, wine)).reduce((worst, next) => (next.score < worst.score ? next : worst))
       return offPeak(wine) ? { ...scored, score: Math.max(0, scored.score - OFF_PEAK_PENALTY) } : scored
     })
     .filter((scored) => scored.score >= MIN_SCORE)

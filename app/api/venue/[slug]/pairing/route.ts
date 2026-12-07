@@ -1,10 +1,12 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { getVenueBySlug } from '@/lib/supabase'
 import { explain, recommend } from '@/lib/pairing'
+import { canDescribeDishes, describeDishes } from '@/lib/pairing/describe-dish'
+import { MAX_DISHES, MAX_TEXT } from '@/lib/pairing/limits'
 import { BUDGETS, findDish } from '@/lib/pairing/questions'
 import { getVenueList } from '@/lib/registry/venue-wines'
 import { RATE_LIMITS, withRateLimit } from '@/lib/rate-limit'
-import type { PairingPick, PairingWine, TablePick } from '@/types'
+import type { DishProfile, PairingPick, PairingWine, TablePick } from '@/types'
 
 interface RouteParams {
   params: Promise<{ slug: string }>
@@ -19,39 +21,63 @@ function earnedSlot(pick: PairingPick, dishRegion: string | null | undefined): T
   return pick.wine.is_discovery ? 'discovery' : null
 }
 
-/** The three bottles for a dish, chosen by the pairing engine from the venue's available wines. */
+/**
+ * The three bottles for what the table is eating, chosen by the pairing engine
+ * from the venue's available wines. Dishes arrive as tapped words (`dishes`),
+ * as a sentence the guest wrote (`text`), or both.
+ */
 export async function POST(request: NextRequest, { params }: RouteParams) {
   const limited = withRateLimit(request, RATE_LIMITS.pairing, 'pairing')
   if (limited) return limited
 
   try {
     const { slug } = await params
-    const body: unknown = await request.json().catch(() => null)
-    const { dish: dishId, budget: budgetId } = (body ?? {}) as { dish?: unknown; budget?: unknown }
+    const body = ((await request.json().catch(() => null)) ?? {}) as { dishes?: unknown; text?: unknown; budget?: unknown }
+    const ids = Array.isArray(body.dishes) ? body.dishes.slice(0, MAX_DISHES) : []
+    const text = typeof body.text === 'string' ? body.text.trim().slice(0, MAX_TEXT) : ''
+    const budget = BUDGETS.find((b) => b.id === body.budget) ?? BUDGETS[0]
 
-    const choice = typeof dishId === 'string' ? findDish(dishId) : undefined
-    const budget = BUDGETS.find((b) => b.id === budgetId) ?? BUDGETS[0]
-    if (!choice) return NextResponse.json({ error: 'Piatto non riconosciuto' }, { status: 400 })
+    const profiles: DishProfile[] = []
+    for (const id of ids) {
+      const choice = typeof id === 'string' ? findDish(id) : undefined
+      if (!choice) return NextResponse.json({ error: 'Piatto non riconosciuto' }, { status: 400 })
+      profiles.push(choice.profile)
+    }
+
+    let understood: string[] = []
+    if (text) {
+      if (!canDescribeDishes()) return NextResponse.json({ error: 'Scegliete il piatto dalle parole' }, { status: 400 })
+      const slow = withRateLimit(request, RATE_LIMITS.describe, 'describe')
+      if (slow) return slow
+      const described = await describeDishes(text).catch((error) => {
+        console.error('Dish description error:', error)
+        return []
+      })
+      understood = described.map((dish) => dish.label)
+      profiles.push(...described.map((dish) => dish.profile))
+    }
+
+    const [dish, ...alsoWith] = profiles.slice(0, MAX_DISHES)
+    if (!dish) {
+      return NextResponse.json({ error: 'Non ho capito il piatto. Provate con altre parole, o scegliete tra quelle qui sopra.' }, { status: 422 })
+    }
 
     const venue = await getVenueBySlug(slug)
     if (!venue) return NextResponse.json({ error: 'Locale non trovato' }, { status: 404 })
 
     const list = await getVenueList(venue.id)
-    const notes = new Map(list.map((entry) => [entry.wine.id, entry.notes]))
+    const entries = new Map(list.map((entry) => [entry.wine.id, entry]))
     const wines = list.map((entry) => entry.pairing).filter((wine): wine is PairingWine => wine !== null)
 
-    const picks: TablePick[] = recommend(wines, {
-      dish: choice.profile,
-      minPrice: budget.minPrice,
-      maxPrice: budget.maxPrice,
-    }).map((pick) => ({
+    const picks: TablePick[] = recommend(wines, { dish, alsoWith, minPrice: budget.minPrice, maxPrice: budget.maxPrice }).map((pick) => ({
       wineId: pick.wine.id,
-      slot: earnedSlot(pick, choice.profile.region),
+      slot: earnedSlot(pick, dish.region),
       reasons: pick.reasons.map(explain).filter(Boolean).map(sentence),
-      notes: notes.get(pick.wine.id) ?? null,
+      notes: entries.get(pick.wine.id)?.notes ?? null,
+      story: entries.get(pick.wine.id)?.story ?? null,
     }))
 
-    return NextResponse.json({ picks, profiled: wines.length })
+    return NextResponse.json({ picks, profiled: wines.length, understood })
   } catch (error) {
     console.error('Pairing error:', error)
     return NextResponse.json({ error: 'Errore interno' }, { status: 500 })

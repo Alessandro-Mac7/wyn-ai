@@ -43,3 +43,5 @@ One line per durable decision. Newest at the bottom. When a decision is reversed
 | 37 | 2026-12 | A list entry is linked to a registry label only on a strict match of producer and name (`lib/registry/match.ts`); a doubtful match stays unlinked. A wine without a complete profile is listed but never proposed. |
 | 38 | 2026-12 | Sweetness is scored by concordance as the method states: the wine's sugar equal to the dish's or above. |
 | 39 | 2026-12 | Registry research is written first as one JSON sheet per producer in `data/registry/`, checked and loaded by script, so it can be reviewed and corrected before and after loading. First load: 29 Calabrian producers, 235 labels. |
+| 40 | 2026-12 | No chat. The guest may write the dish in free text; a model turns it into a dish profile and nothing more, and the engine still chooses the wines. Owner agreed to try this instead of a conversation. |
+| 41 | 2026-12 | One bottle for several dishes is scored by its weakest pairing among them, and excluded if any dish excludes it. |

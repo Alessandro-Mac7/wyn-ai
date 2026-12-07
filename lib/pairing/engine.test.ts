@@ -136,6 +136,13 @@ describe('rankWines', () => {
     expect(ids(dish({ structure: 2 }), [wine('huge', { body: 5 })])).toEqual([])
   })
 
+  it('chooses for several dishes the wine that suits the weakest pairing best', () => {
+    const forBoth = rankWines([tannicRed, lightWhite, bubbles], { dish: steak, alsoWith: [fried] })
+    expect(forBoth.map((s) => s.wine.id)).not.toContain('tannic-red')
+    const alone = rankWines([tannicRed], { dish: steak })[0].score
+    expect(forBoth.every((s) => s.score <= alone)).toBe(true)
+  })
+
   it('breaks a tie in favour of the wine the venue recommends', () => {
     const list = [wine('plain'), wine('house', { recommended: true })]
     expect(ids(dish(), list)[0]).toBe('house')

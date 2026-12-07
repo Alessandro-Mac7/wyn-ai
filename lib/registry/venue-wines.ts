@@ -7,7 +7,7 @@
 import { supabase } from '@/lib/supabase'
 import { supabaseAdmin } from '@/lib/supabase-auth-server'
 import { evolutionState } from '@/lib/pairing'
-import { PALATE_SCALES, type Effervescence, type PairingWine, type PalateScale, type Scale5, type TableWine, type WineType } from '@/types'
+import { PALATE_SCALES, type Effervescence, type GrapeShare, type PairingWine, type PalateScale, type Scale5, type TableWine, type WineStory, type WineType } from '@/types'
 import { matchLabel, type LabelCandidate } from './match'
 
 type One<T> = T | T[] | null
@@ -16,6 +16,8 @@ interface ProfileRow extends Record<PalateScale, Scale5 | null> {
   aroma_intensity: Scale5 | null
   effervescence: Effervescence | null
   tasting_notes: string | null
+  serving_temp_min: number | null
+  serving_temp_max: number | null
 }
 
 interface ListRow {
@@ -30,7 +32,10 @@ interface ListRow {
   label: One<{
     region: string | null
     is_discovery: boolean
-    producer: One<{ region: string | null }>
+    grape_varieties: GrapeShare[] | null
+    denomination: One<{ name: string }>
+    aromas: { descriptor: string | null }[] | null
+    producer: One<{ region: string | null; history: string | null }>
     profile: One<ProfileRow>
     vintages: { year: number | null; drink_from: number | null; drink_until: number | null }[] | null
     awards: { id: string }[] | null
@@ -40,9 +45,11 @@ interface ListRow {
 const LIST_COLUMNS = `
   id, name, producer, year, wine_type, price, price_glass, recommended,
   label:wine_labels (
-    region, is_discovery,
-    producer:producers ( region ),
-    profile:wine_profiles ( ${PALATE_SCALES.join(', ')}, aroma_intensity, effervescence, tasting_notes ),
+    region, is_discovery, grape_varieties,
+    denomination:denominations ( name ),
+    aromas:wine_aromas ( descriptor ),
+    producer:producers ( region, history ),
+    profile:wine_profiles ( ${PALATE_SCALES.join(', ')}, aroma_intensity, effervescence, tasting_notes, serving_temp_min, serving_temp_max ),
     vintages:wine_vintages ( year, drink_from, drink_until ),
     awards:wine_awards ( id )
   )`
@@ -54,6 +61,22 @@ export interface ListedWine {
   /** Null until the wine is linked to a label with a complete profile. */
   pairing: PairingWine | null
   notes: string | null
+  story: WineStory | null
+}
+
+/** What the registry can tell about the bottle; null for a wine it does not know. */
+function toStory(row: ListRow): WineStory | null {
+  const label = one(row.label)
+  if (!label) return null
+  const profile = one(label.profile)
+  const { serving_temp_min: low, serving_temp_max: high } = profile ?? { serving_temp_min: null, serving_temp_max: null }
+  return {
+    grapes: (label.grape_varieties ?? []).map((grape) => (grape.percent ? `${grape.name} ${grape.percent}%` : grape.name)),
+    aromas: (label.aromas ?? []).flatMap((aroma) => (aroma.descriptor ? [aroma.descriptor] : [])),
+    denomination: one(label.denomination)?.name ?? null,
+    servingTemp: low && high ? `${low}–${high} °C` : null,
+    producerHistory: one(label.producer)?.history ?? null,
+  }
 }
 
 /** What the engine needs, or null when a scale it reads is missing. */
@@ -117,6 +140,7 @@ export async function getVenueList(venueId: string): Promise<ListedWine[]> {
       },
       pairing,
       notes: one(one(row.label)?.profile ?? null)?.tasting_notes ?? null,
+      story: toStory(row),
     }
   })
 }

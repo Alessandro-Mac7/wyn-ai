@@ -8,7 +8,7 @@ import { useKeyboardTrap } from '@/hooks/useKeyboardTrap'
 import { slotName } from '@/lib/pairing/questions'
 import { labelStackVariants, screenVariants } from '@/lib/motion'
 import { cn, formatPrice } from '@/lib/utils'
-import type { TablePick, TableWine } from '@/types'
+import type { TablePick, TableWine, WineStory } from '@/types'
 
 interface WineLabelsProps {
   picks: { pick: TablePick; wine: TableWine }[]
@@ -19,6 +19,40 @@ interface WineLabelsProps {
 
 /** Paper and ink of the three labels, in the order the bottles are proposed. */
 const LABEL_COLOURS = ['bg-wine text-background', 'bg-wine-light text-foreground', 'bg-accent text-foreground']
+
+const FACTS: { key: 'grapes' | 'aromas'; name: string }[] = [
+  { key: 'grapes', name: 'Uve' },
+  { key: 'aromas', name: 'Profumi' },
+]
+
+/** What the registry knows about the bottle: only the lines it can fill. */
+function Story({ story }: { story: WineStory }) {
+  const facts = [
+    ...(story.denomination ? [{ name: 'Denominazione', value: story.denomination }] : []),
+    ...FACTS.flatMap(({ key, name }) => (story[key].length ? [{ name, value: story[key].join(', ') }] : [])),
+    ...(story.servingTemp ? [{ name: 'Servire a', value: story.servingTemp }] : []),
+  ]
+  return (
+    <div className="mb-5 mt-5 text-sm leading-snug">
+      {facts.length > 0 && (
+        <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
+          {facts.map((fact) => (
+            <div key={fact.name} className="contents">
+              <dt className="opacity-70">{fact.name}</dt>
+              <dd>{fact.value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+      {story.producerHistory && (
+        <>
+          <p className="mt-4 font-display text-xl italic">La cantina</p>
+          <p className="mt-1 opacity-90">{story.producerHistory}</p>
+        </>
+      )}
+    </div>
+  )
+}
 
 /** The proposed bottles as full-colour labels to swipe through, opened from the list. */
 export function WineLabels({ picks, start, onClose }: WineLabelsProps) {
@@ -58,7 +92,7 @@ export function WineLabels({ picks, start, onClose }: WineLabelsProps) {
             key={wine.id}
             onClick={(event) => event.stopPropagation()}
             className={cn(
-              'flex w-[82vw] max-w-sm shrink-0 snap-center flex-col rounded-b-3xl rounded-t-md p-6',
+              'flex w-[82vw] max-w-sm shrink-0 snap-center flex-col overflow-y-auto rounded-b-3xl rounded-t-md p-6 [scrollbar-width:none]',
               LABEL_COLOURS[index % LABEL_COLOURS.length]
             )}
           >
@@ -72,7 +106,8 @@ export function WineLabels({ picks, start, onClose }: WineLabelsProps) {
               </p>
             ))}
             {pick.notes && <p className="mt-3 text-sm leading-snug opacity-80">{pick.notes}</p>}
-            <div className="mt-auto flex items-baseline justify-between border-t border-current pt-3">
+            {pick.story && <Story story={pick.story} />}
+            <div className="sticky bottom-0 -mx-6 -mb-6 mt-auto flex shrink-0 items-baseline justify-between border-t border-current bg-inherit px-6 pb-6 pt-3">
               <span className="font-display text-6xl tabular-nums leading-none">{formatPrice(wine.price)}</span>
               <span className="text-sm">{wine.price_glass ? `${formatPrice(wine.price_glass)} al calice` : 'solo bottiglia'}</span>
             </div>

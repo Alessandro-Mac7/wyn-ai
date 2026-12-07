@@ -4,7 +4,7 @@ Describes the system as it is today. For where it is going, see `ROADMAP.md`.
 
 ## Overview
 
-One Next.js 14 app (App Router) serves pages and API routes. Supabase provides Postgres, Auth and row-level security. No language model is called at run time: the pairing is computed by rules, and the registry profiles are prepared offline.
+One Next.js 14 app (App Router) serves pages and API routes. Supabase provides Postgres, Auth and row-level security. The pairing is computed by rules and the registry profiles are prepared offline. One model call exists at run time: reading a dish the guest wrote in free text into a dish profile (`lib/pairing/describe-dish.ts`, OpenAI, only when `OPENAI_API_KEY` is set).
 
 | Component | Platform |
 |---|---|
@@ -37,7 +37,11 @@ The guest's path from the QR code: `app/v/[slug]` (the greeting) then `app/v/[sl
 - The route returns up to three picks with the rule sentences as reasons. A pick keeps the name of its slot (territory, discovery) only when the bottle really is of that kind.
 - Screens: the questions with the ring filling as a vessel, the venue's list with the picks circled in pen, and the picks as full-colour labels on tap.
 
-Still missing: free-text dishes, the venue's region for the territory slot, and the model's explanation on top of the rule sentences.
+- Several dishes at one table: the engine scores a wine with each dish and keeps the lowest score, so the bottle is the one that suits the weakest pairing best (`PairingRequest.alsoWith`). At most three dishes.
+- Free text: `describeDishes` asks a model for the dishes named in the guest's sentence, each on the thirteen scales, with a strict schema; `readDishes` drops anything out of range. The model describes food only and never sees the wines. Without the key the field is not shown.
+- The label of a pick also shows what the registry knows: denomination, grapes, aromas, serving temperature, the producer's history.
+
+Still missing: the venue's region for the territory slot, discovery flags, refinements after the result, questions about a chosen bottle.
 
 ## Registry ingestion
 

@@ -17,6 +17,9 @@ export const RATE_LIMITS = {
   /** Pairing at the table */
   pairing: { limit: 30, windowSeconds: 60 },
 
+  /** Dishes written in free text: each one calls the model */
+  describe: { limit: 10, windowSeconds: 60 },
+
   /** Venue search while the guest types */
   search: { limit: 60, windowSeconds: 60 },
 

@@ -65,6 +65,8 @@ export interface PairingWine extends Record<PalateScale, Scale5> {
 
 export interface PairingRequest {
   dish: DishProfile
+  /** The other dishes on the same table: the bottle has to suit them too. */
+  alsoWith?: DishProfile[]
   /** Never exceeded. */
   maxPrice?: number
   minPrice?: number
@@ -111,4 +113,15 @@ export interface TablePick {
   reasons: string[]
   /** How the wine tastes, from its registry profile. */
   notes: string | null
+  /** What the registry knows about the bottle, to read on its label. */
+  story: WineStory | null
+}
+
+/** Facts about a wine and its maker, each shown only when the registry has it. */
+export interface WineStory {
+  grapes: string[]
+  aromas: string[]
+  denomination: string | null
+  servingTemp: string | null
+  producerHistory: string | null
 }
