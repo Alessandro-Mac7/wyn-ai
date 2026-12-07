@@ -1,9 +1,10 @@
 'use client'
 
-import { useEffect, useRef, useState, type CSSProperties } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { AnimatePresence, motion } from 'framer-motion'
-import { WynLogo } from '@/components/brand'
+import { ArrowLeft } from 'lucide-react'
+import { WynLogo, WynRing } from '@/components/brand'
 import { Button } from '@/components/ui/button'
 import { BUDGETS } from '@/lib/pairing/questions'
 import { screenVariants } from '@/lib/motion'
@@ -96,12 +97,23 @@ export function TableFlow({ slug, venueName, wines, freeText }: TableFlowProps) 
     setPhase('ask')
   }
 
+  const asking = phase === 'ask' || phase === 'thinking'
   const header = (
-    <header className="relative z-10 flex items-center justify-between gap-4 text-sm text-muted-foreground">
-      <Link href={`/v/${slug}`} aria-label="Torna all'inizio">
-        <WynLogo state="still" className="h-7" />
+    <header className="relative z-10 flex items-center gap-3 text-sm text-muted-foreground">
+      {asking ? (
+        <Link href={`/v/${slug}`} aria-label="Torna al benvenuto" className="-ml-3 grid h-11 w-11 place-items-center text-foreground">
+          <ArrowLeft className="h-5 w-5" />
+        </Link>
+      ) : (
+        <button type="button" onClick={restart} aria-label="Torna alle domande" className="-ml-3 grid h-11 w-11 place-items-center text-foreground">
+          <ArrowLeft className="h-5 w-5" />
+        </button>
+      )}
+      <WynLogo state="still" className="h-7" />
+      <span className="ml-auto truncate">{venueName}</span>
+      <Link href="/" className="flex min-h-11 items-center underline underline-offset-4">
+        Esci
       </Link>
-      <span className="truncate">{venueName}</span>
     </header>
   )
 
@@ -112,7 +124,7 @@ export function TableFlow({ slug, venueName, wines, freeText }: TableFlowProps) 
 
   return (
     <AnimatePresence mode="wait">
-      {phase === 'ask' || phase === 'thinking' ? (
+      {asking ? (
         <motion.main
           key="ask"
           variants={screenVariants}
@@ -136,12 +148,9 @@ export function TableFlow({ slug, venueName, wines, freeText }: TableFlowProps) 
               Guardo la carta di {venueName}.
             </p>
           )}
-          <div
-            aria-hidden
-            className={phase === 'thinking' ? 'wyn-vessel wyn-vessel--thinking' : 'wyn-vessel'}
-            style={{ '--level': level } as CSSProperties}
-          >
-            <i />
+          {/* The alter ego holds the wine: it fills with the answers, then comes forward and swirls. */}
+          <div className={phase === 'thinking' ? 'wyn-vessel wyn-vessel--thinking' : 'wyn-vessel'}>
+            <WynRing state={phase === 'thinking' ? 'thinking' : 'idle'} tone="rose" fill={level} className="h-full w-full" />
           </div>
         </motion.main>
       ) : (

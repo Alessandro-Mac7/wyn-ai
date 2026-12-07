@@ -167,33 +167,29 @@
 /* ---------- Table flow: the ring as a vessel that fills with each answer ---------- */
 .wyn-vessel {
   position: absolute;
-  right: -3rem;
-  bottom: -2.5rem;
-  width: 13rem;
+  right: -3.5rem;
+  bottom: -3rem;
+  width: 14rem;
   aspect-ratio: 1;
-  border: 1.05rem solid hsl(var(--wyn-cerasuolo));
-  border-radius: 50%;
-  overflow: hidden;
   pointer-events: none;
   transform: rotate(-8deg);
   transition: transform .9s cubic-bezier(.5, 0, .2, 1);
 }
-.wyn-vessel i {
-  position: absolute;
-  left: -30%;
-  top: calc(100% - var(--level, 0) * 92%);
-  width: 160%;
-  height: 160%;
-  border-radius: 42%;
-  background: hsl(var(--wyn-rosso));
-  animation: wyn-slosh 7s linear infinite;
-  transition: top .9s cubic-bezier(.3, 1.4, .5, 1);
-}
 /* While the bottles are chosen it comes to the middle of the screen and swirls. */
 .wyn-vessel--thinking {
-  transform: translate(calc(50% - 50vw - 3rem), -34vh) scale(1.35) rotate(0deg);
+  transform: translate(calc(50% - 50vw - 3.5rem), -34vh) scale(1.35) rotate(0deg);
 }
-.wyn-vessel--thinking i { animation-duration: 1.6s; }
+/* The wine inside a ring drawn with `fill`: the level rises, the surface never stays flat. */
+.wyn-ring__level {
+  transform: translateY(calc(82px - var(--level, 0) * 72px));
+  transition: transform .9s cubic-bezier(.3, 1.4, .5, 1);
+}
+.wyn-ring__wine {
+  fill: hsl(var(--wyn-rosso));
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wyn-slosh 7s linear infinite;
+}
 @keyframes wyn-slosh {
   to { transform: rotate(360deg); }
 }
@@ -239,10 +235,11 @@
   .wyn-logo--intro .wyn-logo__n,
   .wyn-giant,
   .wyn-giant--leave,
-  .wyn-vessel i {
+  .wyn-ring__wine {
     animation: none;
   }
-  .wyn-vessel { transition: none; }
+  .wyn-vessel,
+  .wyn-ring__level { transition: none; }
   .wyn-pen path { animation: none; stroke-dashoffset: 0; }
   .wyn-logo__look { transform: none; transition: none; }
   @keyframes wyn-pulse {

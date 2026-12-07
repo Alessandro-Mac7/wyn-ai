@@ -96,6 +96,8 @@ export const GLYPH_VIEWBOX = { x: 116, y: 6, width: 98, height: 112 } as const
 export const RING = ringPath(35.5, 3.6)
 /** A heavier ring for small sizes and for the logo. */
 export const RING_BOLD = ringPath(30, 5)
+/** The hole of the bold ring on its own: what the ring holds when it is used as a vessel. */
+export const RING_BOLD_HOLE = RING_BOLD.slice(RING_BOLD.indexOf('Z') + 1)
 
 /** Each stroke is its own path so overlaps stay solid. */
 export const LETTER_W = [

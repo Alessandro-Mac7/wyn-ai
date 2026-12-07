@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { motion } from 'framer-motion'
 import { WynLogo, WynRing, type RingState } from '@/components/brand'
@@ -47,9 +48,12 @@ export function VenueWelcome({ slug, venueName, greeting }: VenueWelcomeProps) {
 
   return (
     <main className="relative flex min-h-screen flex-col overflow-hidden px-6 pb-8 pt-5">
-      <header className="relative z-10 flex items-center justify-between gap-4 text-sm text-muted-foreground">
+      <header className="relative z-10 flex items-center gap-3 text-sm text-muted-foreground">
         <WynLogo state="still" className="h-7" />
-        <span className="truncate">{venueName}</span>
+        <span className="ml-auto truncate">{venueName}</span>
+        <Link href="/" className="flex min-h-11 items-center underline underline-offset-4">
+          Esci
+        </Link>
       </header>
 
       {/* The alter ego: far larger than the screen, half out of it. Tap it and it says hello. */}
