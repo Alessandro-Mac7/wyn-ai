@@ -99,10 +99,6 @@
             "title": "Il rosato di Cirò",
             "text": "La DOC Cirò vale per tre colori: rosso, rosato e bianco. Joseph47 è il rosato, da uve dei comuni di Cirò e Cirò Marina e di parte di Melissa e Crucoli, nel Crotonese."
           },
-          "land": {
-            "title": "Un tralcio fisso, speroni corti",
-            "text": "Il cordone speronato lascia un tralcio permanente lungo il filo, da cui nascono corti speroni potati ogni anno: un'impalcatura ordinata che concentra la vite sui pochi grappoli che porta."
-          },
           "grape": {
             "title": "Gaglioppo, la regola è chiara",
             "text": "Anche per il rosato Cirò la regola chiede almeno l'80% di Gaglioppo. Joseph47 va oltre e usa solo quello: un'uva nera che di solito dà rossi, qui scelta per un vino chiaro."
@@ -110,6 +106,10 @@
           "cellar": {
             "title": "Via le bucce subito",
             "text": "Il mosto lascia subito le bucce: è la differenza tra un rosso e un rosato dello stesso Gaglioppo. L'acciaio, senza legno, lo conserva leggero e morbido."
+          },
+          "glass": {
+            "title": "Fragolina, rosa e scorza di pompelmo",
+            "text": "Piccoli frutti rossi, fragolina e lampone, petali di rosa e una scorza di pompelmo rosa. Il colore è tenue, il sorso fresco e leggero ma morbido: un rosato da bere giovane e ben freddo."
           }
         }
       },
@@ -229,9 +229,9 @@
             "title": "Un taglio di Pecorello e Mantonico",
             "text": "L'IGT non fissa le proporzioni di un taglio senza nome d'uva (con il nome ne servirebbe l'85%). Pecorello e Mantonico bianco si dividono la scena con profumi floreali e polpa bianca."
           },
-          "cellar": {
-            "title": "Fresco, netto, asciutto",
-            "text": "Fermentare e affinare in acciaio, senza macerare sulle bucce, tiene il vino netto: i profumi non sono coperti e il sorso resta asciutto, di media struttura."
+          "glass": {
+            "title": "Fiori, pera e cedro",
+            "text": "Fiori bianchi e frutta a polpa bianca, pera e pesca, con una punta di cedro. Fermentato e affinato in acciaio senza macerare, resta netto: asciutto, fresco, di media struttura e alcol contenuto."
           }
         }
       },
@@ -360,9 +360,9 @@
             "title": "Superiore non è invecchiamento",
             "text": "Gaglioppo al 100%, ben oltre l'80% di Cirò. E superiore, in questa DOC, parla di alcol e non di anni: il rosso deve arrivare a 13% naturale, 13,5% in totale."
           },
-          "cellar": {
-            "title": "Maturare in acciaio, non in botte",
-            "text": "L'acciaio tiene il Gaglioppo schietto: frutto rosso maturo, tannino evidente e acidità viva restano intatti, senza il sapore del legno sopra. Quello che sentite è l'uva."
+          "glass": {
+            "title": "Ciliegia, macchia e tannino netto",
+            "text": "Ciliegia matura e fragola, viola, poi macchia mediterranea e pepe. In bocca il tannino è evidente e l'acidità viva: un rosso diretto, che l'acciaio lascia schietto, senza il sapore del legno sopra."
           }
         }
       },

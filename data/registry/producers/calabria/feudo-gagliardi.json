@@ -125,11 +125,11 @@
           },
           "grape": {
             "title": "Un rosso a più voci",
-            "text": "Nessuna uva dà il nome: tre varietà calabresi, con il Calabrese in testa, si dividono il compito. Il Greco nero e il Magliocco stanno accanto e danno al vino spessore e spezia."
+            "text": "Calabrese in testa, poi Greco nero e Magliocco: tre uve nere di Calabria. Nel Cirò Classico le ultime due possono stare solo fino al 10% accanto al Gaglioppo; qui sono protagoniste, e nessuna dà il nome al vino."
           },
-          "cellar": {
-            "title": "Senza botte, per restare schietto",
-            "text": "Fermenta in acciaio e non passa dal legno: il rosso non ha altro da dire che le sue uve. Per un vino di tannino presente è una scelta di schiettezza."
+          "glass": {
+            "title": "Frutto scuro, viola e pepe",
+            "text": "Un frutto rosso scuro apre il naso, con viola e un pizzico di pepe nero. In bocca è caldo e di corpo, con un tannino presente ma non aspro: schietto, perché senza botte non c'è altro tra voi e l'uva."
           }
         }
       },
@@ -289,7 +289,11 @@
           },
           "cellar": {
             "title": "Il freddo per i profumi",
-            "text": "Fermentare a freddo in acciaio trattiene i profumi e lascia fuori il legno. I mesi di acciaio e di bottiglia servono ad assestarlo: ne esce un bianco fresco con una punta di sale."
+            "text": "Fermentare a freddo in acciaio trattiene i profumi e lascia fuori il legno: ne esce un bianco fresco con una punta di sale."
+          },
+          "glass": {
+            "title": "Fiori, mela e un velo di sale",
+            "text": "Fiori bianchi e mela, un cedro che sa di agrume, poi una nota salmastra. In bocca è fresco e sapido, di corpo medio e gradazione contenuta: un bianco leggero che invita al secondo bicchiere."
           }
         }
       },
@@ -436,6 +440,10 @@
           "cellar": {
             "title": "Poco contatto, molta attesa",
             "text": "Le bucce restano poco a contatto con il mosto, abbastanza per un colore deciso e un finale appena speziato. Poi acciaio e un lungo riposo prima di arrivare in tavola."
+          },
+          "glass": {
+            "title": "Ciliegia, erbe e liquirizia",
+            "text": "Ciliegia e fiori, poi erbe aromatiche e un filo di liquirizia. Il sorso è sapido, con un tannino appena percepibile che viene dal contatto con le bucce, e un finale leggermente speziato."
           }
         }
       },

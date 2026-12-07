@@ -99,11 +99,15 @@
           },
           "grape": {
             "title": "Mantonico, senza compagni",
-            "text": "Con un solo vitigno in bottiglia, ciò che sentite è tutto Mantonico bianco, vendemmiato a mano: la frutta bianca matura e quella sapidità che sa di pietra."
+            "text": "Il Mantonico bianco è un'uva bianca calabrese, e qui è l'unica. Non c'è nessun altro vitigno a smussarlo: il vino ha la sua frutta matura, la sua sapidità e una nota di pietra."
           },
           "cellar": {
             "title": "Fecce fini e lieviti del posto",
-            "text": "I lieviti sono indigeni e il vino riposa in acciaio sulle fecce fini: l'acciaio non aggiunge legno, le fecce arrotondano. Il lieve tostato al naso è l'eco di questo riposo, non di una botte."
+            "text": "I lieviti sono indigeni e il vino riposa a lungo in acciaio sulle fecce fini: l'acciaio non aggiunge legno, le fecce arrotondano il sorso."
+          },
+          "glass": {
+            "title": "Frutta matura, poi la pietra",
+            "text": "Al naso frutta bianca matura, un lieve tostato e la nota delle fecce fini, senza che ci sia legno. In bocca arrivano la sapidità e la mineralità, che restano a lungo."
           }
         }
       },
@@ -223,12 +227,16 @@
             "text": "Il paese è Bianco, in provincia di Reggio Calabria, ma questo vino non ne ha l'aria: il colore ambra non viene dal luogo, viene dalle bucce lasciate nel mosto."
           },
           "grape": {
-            "title": "Greco e Mantonico, a mano",
-            "text": "Due uve bianche calabresi, Greco bianco e Mantonico bianco, vendemmiate a mano. Sulle bucce danno più corpo e più sapidità di quanta ne darebbe la sola polpa."
+            "title": "Greco e Mantonico",
+            "text": "Greco bianco e Mantonico bianco sono due uve bianche calabresi. Con le bucce nel mosto danno più corpo e più sapidità di quanta ne darebbe la sola polpa."
           },
           "cellar": {
             "title": "Come un rosso, ma bianco",
-            "text": "Le bucce restano nel mosto, come per un rosso, e cedono un tannino lieve: lo sentirete come una piccola ruvidezza. Lieviti indigeni, acciaio, e nessuna filtrazione prima della bottiglia."
+            "text": "Le bucce restano nel mosto, come per un rosso, e cedono un tannino lieve: lo sentirete come una piccola ruvidezza. Lieviti indigeni, acciaio."
+          },
+          "glass": {
+            "title": "Frutta, fiori e un po' di grip",
+            "text": "Frutta bianca e fiori, con una nota minerale. In bocca è sapido e avvolgente, e il tannino lieve delle bucce asciuga appena il finale e lo allunga."
           }
         }
       },
@@ -326,15 +334,19 @@
           },
           "land": {
             "title": "Radici proprie da un secolo",
-            "text": "La vigna ha cento anni ed è a piede franco: le viti non sono innestate su un altro portainnesto, vivono con le loro radici originali. Si vendemmia a mano."
+            "text": "La vigna ha cento anni ed è a piede franco: le viti non sono innestate su un altro portainnesto, vivono con le loro radici originali."
           },
           "grape": {
             "title": "Solo Nerello calabrese",
-            "text": "Nessun altro vitigno a mediare: la prugna, la ciliegia e un pepe che è dell'uva e non del legno sono il carattere del Nerello calabrese da solo."
+            "text": "Il Nerello calabrese è un'uva nera calabrese, e qui è l'unica: nessun altro vitigno a mediare. Il vino ha colore granato, frutto scuro e rosso, struttura calda."
           },
           "cellar": {
             "title": "Il tonneau, non la barrique",
             "text": "Il tonneau è una botte più grande della barrique e cede meno al vino: porta spezie e calore senza coprire il frutto. Il tannino, quello sì, resta fitto: è dell'uva."
+          },
+          "glass": {
+            "title": "Prugna, ciliegia, poi il pepe",
+            "text": "Prima la prugna e la ciliegia, poi le spezie e un pepe che si fa strada. In bocca è caldo e pieno, con un tannino fitto che regge la struttura e un finale speziato lungo."
           }
         }
       },
@@ -448,16 +460,20 @@
             "text": "Dromos è il nome che la cantina dà a tre vini di Bianco, in provincia di Reggio Calabria: l'orange, il bianco e questo rosso."
           },
           "land": {
-            "title": "Viti vecchie, ad alberello",
-            "text": "Le viti hanno circa cinquant'anni e sono ad alberello, basse e senza spalliera. Viti vecchie fanno pochi grappoli e concentrati: ne viene la struttura. Si vendemmia a mano."
+            "title": "Viti vecchie",
+            "text": "Le viti hanno circa cinquant'anni. Viti vecchie fanno pochi grappoli e concentrati: ne viene la struttura."
           },
           "grape": {
             "title": "Gaglioppo con il Nerello",
-            "text": "Due rossi calabresi in coppia. La scheda non ne fissa le proporzioni, ma il risultato è mora e frutta rossa matura, con una nota balsamica in fondo."
+            "text": "Due uve nere calabresi in coppia, senza una proporzione dichiarata: insieme danno colore rubino, tannino e un frutto maturo."
           },
           "cellar": {
             "title": "Un breve passaggio in barrique",
             "text": "Il vino fermenta in acciaio e poi fa solo un breve passaggio in barrique: il legno piccolo dà spezie, ma il tempo è troppo corto per coprire la mora. Il tannino resta fitto."
+          },
+          "glass": {
+            "title": "Mora, spezie, balsamico",
+            "text": "Mora e frutta rossa matura, poi le spezie del legno e in fondo una nota balsamica. In bocca è tannico e strutturato, un po' severo: ha bisogno di un piatto che lo accompagni."
           }
         }
       },
@@ -569,11 +585,11 @@
         "narrative": {
           "grape": {
             "title": "Due rossi per un rosato",
-            "text": "Nerello e Gaglioppo, uve rosse vendemmiate a mano: il colore intenso viene dalle bucce, e con esso i frutti rossi e i fiori."
+            "text": "Nerello e Gaglioppo sono uve nere: il colore intenso del rosato viene dalle bucce, e con esso i frutti rossi e i fiori."
           },
-          "cellar": {
-            "title": "Acciaio, con un po' di fecce",
-            "text": "Tutto avviene in acciaio, senza legno. Le fecce fini danno pienezza senza appesantire: resta un rosato vivo, con l'acidità in primo piano."
+          "glass": {
+            "title": "Frutti rossi, fiori, acidità",
+            "text": "Frutti rossi e fiori al naso. In bocca è pieno ma elegante: le fecce fini danno pienezza senza appesantire e l'acidità resta in primo piano, un rosato vivo."
           }
         }
       },
@@ -654,11 +670,15 @@
           },
           "grape": {
             "title": "Appassito, non solo maturo",
-            "text": "Mantonico al cento per cento, vendemmiato a mano e fatto passito: l'uva perde acqua e gli zuccheri si concentrano. Da qui la dolcezza e il calore."
+            "text": "Mantonico al cento per cento, uva bianca calabrese, fatta passito: l'uva perde acqua e gli zuccheri si concentrano. Da qui la dolcezza e il calore."
           },
           "cellar": {
             "title": "Castagno, non rovere",
             "text": "Il castagno è un legno diverso dal rovere, meno vanigliato: per questo, dopo la lunga evoluzione, parlano più la liquirizia e la frutta secca che la vaniglia."
+          },
+          "glass": {
+            "title": "Frutta matura, liquirizia, miele",
+            "text": "Frutta secca e frutta matura, miele e poi la liquirizia. In bocca è dolce, morbido e caldo, con un finale lungo che mostra quanto il vino si è evoluto."
           }
         }
       },
@@ -761,6 +781,10 @@
           "cellar": {
             "title": "Il tonneau dopo il sole",
             "text": "Le uve appassiscono al sole, poi il vino matura in tonneau. Il legno aggiunge note eteree e un finale speziato a ciò che il sole ha già dato: agrumi, bergamotto, fico secco."
+          },
+          "glass": {
+            "title": "Bergamotto, fico, miele",
+            "text": "Il naso parte fresco, di agrumi e bergamotto, poi scende verso il fico secco e il miele, con una nota eterea. In bocca la dolcezza è piena e calda, il finale speziato e molto lungo."
           }
         }
       },
@@ -856,11 +880,11 @@
           },
           "grape": {
             "title": "Un vitigno dolce, qui asciutto",
-            "text": "Greco bianco vendemmiato a mano e vinificato secco: senza appassimento restano frutta bianca, pesca e agrumi, con una lieve rotondità che viene dal frutto e non dallo zucchero."
+            "text": "Greco bianco vinificato secco: senza appassimento non c'è zucchero a coprire il frutto, e l'uva si mostra per quello che è."
           },
-          "cellar": {
-            "title": "Acciaio per tenere il frutto",
-            "text": "Fermenta in acciaio, che non cede nulla al vino: ciò che sentite di pesca e agrumi è quello che c'era nell'uva."
+          "glass": {
+            "title": "Pesca e agrumi, senza trucchi",
+            "text": "Frutta bianca, pesca e agrumi: il vino fermenta in acciaio, che non aggiunge nulla, e ciò che sentite viene dall'uva. In bocca è sapido, con una lieve rotondità fruttata."
           }
         }
       },
@@ -957,12 +981,12 @@
             "text": "Un vino bianco di Bianco, in provincia di Reggio Calabria. È il più leggero della serie Dromos: gradazione contenuta e acidità in primo piano."
           },
           "grape": {
-            "title": "Mantonico, prima i fiori",
-            "text": "Mantonico bianco da solo, vendemmiato a mano: apre con i fiori e passa alla frutta gialla matura, una sequenza che nei vini di un solo vitigno si legge bene."
+            "title": "Mantonico, da solo",
+            "text": "Mantonico bianco, un'uva bianca calabrese: da sola, senza legno, dà un vino di freschezza, sapidità e mineralità, sottile più che largo."
           },
-          "cellar": {
-            "title": "Niente legno, solo acciaio",
-            "text": "Fermenta e matura in acciaio: niente vaniglia né tostato, solo freschezza e mineralità. Il vino è sottile e persistente più che largo."
+          "glass": {
+            "title": "Fiori, poi frutta gialla",
+            "text": "Si apre sui fiori e passa alla frutta gialla matura, con una nota minerale. In bocca la freschezza è in primo piano: niente vaniglia né tostato, un sorso persistente e sapido."
           }
         }
       },

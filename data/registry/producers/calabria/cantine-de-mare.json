@@ -105,15 +105,15 @@
           },
           "land": {
             "title": "Duecento metri bastano",
-            "text": "Le vigne partono dai 200 metri: più in alto della spiaggia, le notti sono più fresche e il Gaglioppo conserva viola e ciliegia. La resa contenuta, 60 quintali per ettaro, lascia più sapore a ogni acino."
+            "text": "Le vigne partono dai 200 metri: più in alto della spiaggia, le notti sono più fresche e il Gaglioppo conserva viola e ciliegia senza perdere freschezza."
           },
           "grape": {
             "title": "Un Gaglioppo senza compagni",
-            "text": "Il Cirò ammette un po' di altre uve, ma Altura non ne vuole: tutto il carattere è del Gaglioppo, con il suo tannino pieno. Qui è levigato, e il vino ha corpo senza spigoli."
+            "text": "Il Gaglioppo è l'uva rossa di Cirò, dal tannino pieno. Il Cirò ne chiede almeno l'80%; Altura non ne vuole altre, e tutto il carattere è suo."
           },
-          "cellar": {
-            "title": "L'acciaio come tempo",
-            "text": "Nessuna botte: l'intero affinamento è in acciaio, poi un po' di vetro. Il tannino si arrotonda senza prendere spezie di legno, e restano in primo piano ciliegia e viola."
+          "glass": {
+            "title": "Dal frutto alla spezia",
+            "text": "Il naso passa dalla ciliegia e dalla viola alla spezia, con una nota eterea in fondo. In bocca è vellutato: senza legno il tannino pieno si leviga da sé, e il finale è lungo."
           }
         }
       },
@@ -222,12 +222,16 @@
             "text": "Cirò Classico è una DOCG riservata al solo rosso e ai comuni di Cirò e Cirò Marina. Amarillo nasce proprio lì, dove ha sede la cantina, nel livello più alto che la zona conosca."
           },
           "grape": {
-            "title": "Il Gaglioppo, senza aiuti",
-            "text": "Il disciplinare lascerebbe una piccola parte a Magliocco o Greco nero. La scheda di Amarillo indica solo Gaglioppo: il frutto rosso e la nota di menta sono suoi."
+            "title": "L'uva di Cirò, da sola",
+            "text": "Il Gaglioppo è l'uva rossa di Cirò, ricca di tannino. Il Cirò Classico ne chiede almeno il 90%: nella scheda di Amarillo c'è solo lui."
           },
           "cellar": {
             "title": "Poche bucce, tannino gentile",
             "text": "Con una macerazione breve le bucce cedono meno tannino e meno colore. Per questo Amarillo è più leggero di quanto il Gaglioppo lasci pensare, e si beve giovane, con il frutto in vista."
+          },
+          "glass": {
+            "title": "Frutto rosso e un soffio di menta",
+            "text": "Frutta rossa e menta si sentono per prime, poi il sottobosco. Il tannino è vivace ma vellutato, il corpo medio, e il finale caldo e persistente."
           }
         }
       },
@@ -335,6 +339,10 @@
           "cellar": {
             "title": "Dove si fa la bolla",
             "text": "La presa di spuma in vasca chiusa è più rapida di quella in bottiglia e non lascia note di lievito sull'uva. Ne esce uno spumante fresco, con acidità viva e finale fragrante."
+          },
+          "glass": {
+            "title": "Fiori, mela e vivacità",
+            "text": "Si sentono ciclamino e mela, poi frutta gialla. L'acidità è alta e il corpo leggero, con un velo di dolcezza che ammorbidisce: la bolla tiene il vino vivace fino al finale fragrante."
           }
         }
       },
@@ -430,6 +438,10 @@
           "cellar": {
             "title": "La vasca tiene i profumi",
             "text": "L'autoclave è chiusa: i profumi di frutta tropicale e di fiori non si disperdono mentre il vino diventa spumante. Un velo di dolcezza e tanta freschezza fanno il resto."
+          },
+          "glass": {
+            "title": "Un rosa leggero e morbido",
+            "text": "Fiori e fragolina aprono il naso, poi arriva la frutta tropicale. Senza tannino, il vino è morbido: l'acidità alta lo tiene fresco e il velo di dolcezza non stanca."
           }
         }
       },
@@ -540,11 +552,15 @@
           },
           "grape": {
             "title": "Un Mantonico che si espande",
-            "text": "Ananas, pompelmo e frutta matura sono dell'uva. Il Mantonico da solo basta a un bianco di corpo pieno e di lunga persistenza, adatto anche a qualche anno in bottiglia."
+            "text": "Il Mantonico è l'unica uva di questo vino: da sola basta a un bianco di corpo pieno e di lunga persistenza, adatto anche a qualche anno in bottiglia."
           },
           "cellar": {
             "title": "Il legno dall'inizio",
             "text": "Fermenta in barrique, non ci entra solo dopo. Vino e legno si conoscono dal primo giorno: la vaniglia si fonde nel corpo invece di restare sopra, e il vino è rotondo e molto lungo."
+          },
+          "glass": {
+            "title": "Dorato, pieno, lunghissimo",
+            "text": "Ananas e pompelmo aprono, poi frutta matura; vaniglia e mandorla vengono dal legno e dal tempo. È morbido e rotondo, con un finale lunghissimo: l'intensità nasce dalla resa bassa."
           }
         }
       },
@@ -645,12 +661,12 @@
             "text": "Il Pecorello Matto nasce sulla costa ionica del Crotonese. Cirò Marina ha un suo disciplinare per il bianco, ma questo vino non ci rientra: è la cantina a decidere."
           },
           "grape": {
-            "title": "Macchia e agrumi",
-            "text": "Pecorello in purezza: macchia mediterranea, agrumi e pera sono le note dell'uva. Acidità vivace e corpo medio fanno di questo bianco un vino da bere nell'anno."
+            "title": "Un bianco da bere nell'anno",
+            "text": "Il Pecorello è l'uva di questo vino, in purezza: dà un bianco verdolino, di corpo medio e acidità vivace, che dà il meglio da giovane."
           },
-          "cellar": {
-            "title": "Niente tra l'uva e il bicchiere",
-            "text": "Con l'acciaio e senza legno le erbe e gli agrumi arrivano puliti. Non c'è altro da aspettare: il vino è pronto, e dà il meglio da giovane."
+          "glass": {
+            "title": "Macchia, agrumi e pera",
+            "text": "Macchia mediterranea e agrumi, poi la pera. Senza legno arrivano puliti, e l'acidità vivace li tiene tesi; la bocca è rotonda, di corpo medio, con buona persistenza."
           }
         }
       },
@@ -759,17 +775,13 @@
             "title": "Un rosato fuori dalla DOC",
             "text": "La DOC Cirò prevede anche il rosato, ma Prima Luce ne resta fuori: viene da Cirò Marina, ha il Gaglioppo come uva e nessun vincolo di disciplinare."
           },
-          "land": {
-            "title": "I grappoli in fila",
-            "text": "Con il cordone speronato un ramo fisso corre lungo il filo e i grappoli nascono in linea, alla stessa altezza. Lo stesso sole e la stessa aria su tutti: è utile per un rosato che vuole freschezza."
-          },
           "grape": {
             "title": "Pesca dal Gaglioppo",
             "text": "In versione rosata il Gaglioppo mostra un altro lato: niente tannino, ma pesca e frutta rossa, con riflessi arancio nel colore tenue."
           },
-          "cellar": {
-            "title": "Acciaio e bottiglia, mai legno",
-            "text": "Un rosato così non cerca invecchiamento: l'acciaio e poi il vetro tengono il profumo intenso e danno una bocca rotonda e persistente."
+          "glass": {
+            "title": "Pesca, frutta rossa e niente tannino",
+            "text": "Il colore è tenue ma il naso è deciso: pesca e frutta rossa, con un fondo di fiori. Senza tannino né legno è tutto frutto, in una bocca rotonda e persistente."
           }
         }
       },
@@ -872,15 +884,15 @@
         "narrative": {
           "place": {
             "title": "Una vigna sul mare",
-            "text": "Sant'Angelo viene da una vigna affacciata sul mare, a Cirò Marina. Nel bicchiere c'è una nota salmastra, accanto alla pesca matura e ai fiori."
+            "text": "Sant'Angelo viene da una vigna affacciata sul mare, a Cirò Marina, sulla costa ionica."
           },
           "grape": {
             "title": "Il Greco del Cirò, libero",
             "text": "Il Cirò bianco è fatto di Greco bianco, e Sant'Angelo ha la stessa uva ma non la denominazione. Acidità e sapidità alte gli permettono di tenere qualche anno."
           },
-          "cellar": {
-            "title": "Il Greco resta se stesso",
-            "text": "L'acciaio non toglie e non aggiunge: pesca matura, fiori e un corpo rotondo che vengono dall'uva, non dal legno."
+          "glass": {
+            "title": "Pesca matura e mare",
+            "text": "Pesca matura e fiori, poi gli agrumi e una nota salmastra che ricorda il mare vicino. Acidità e sapidità alte, corpo rotondo, una venatura minerale e un finale lungo."
           }
         }
       },
@@ -991,17 +1003,17 @@
             "title": "Il cugino libero del Cirò",
             "text": "Il Gaglioppo di Cirò Marina qui esce dalla denominazione: senza i vincoli che il Cirò mette a durata e legno, la cantina fa un rosso a modo suo."
           },
-          "land": {
-            "title": "Un cespuglio per volta",
-            "text": "Con l'alberello ogni pianta è un cespuglio basso che si regge da sé, senza la spalliera dei filari. È un modo antico di coltivare, e qui sostiene un vino di struttura piena."
-          },
           "grape": {
             "title": "Un Gaglioppo che chiede tempo",
-            "text": "Il Gaglioppo ha tannino marcato: qui diventa melograno e frutta rossa, poi tabacco e caffè. È un rosso da aprire in anticipo e da lasciar respirare."
+            "text": "Il Gaglioppo è l'uva rossa di Cirò, dal tannino marcato: per questo il vino va aperto in anticipo e lasciato respirare."
           },
           "cellar": {
             "title": "Barrique e acciaio a metà",
-            "text": "Caffè e vaniglia arrivano dalla barrique; l'acciaio tiene il frutto. Il vino sta tra i due e il tannino diventa vellutato, con un finale molto lungo."
+            "text": "Caffè e vaniglia arrivano dalla barrique; l'acciaio tiene il frutto. Il vino sta tra i due."
+          },
+          "glass": {
+            "title": "Pieno, caldo, da aspettare",
+            "text": "Si parte dal melograno e dalla frutta rossa, poi tabacco e una menta fresca. Il tannino è vellutato e il finale molto lungo: ha la struttura per invecchiare oltre dieci anni."
           }
         }
       },

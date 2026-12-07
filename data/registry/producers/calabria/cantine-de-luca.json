@@ -125,7 +125,7 @@
           },
           "land": {
             "title": "Argilla e calcare, sud-est",
-            "text": "A 150 metri, sul lato sud-est, la terra è un medio impasto di argilla e calcare: l'argilla trattiene l'acqua, il calcare dà finezza. Vendemmia a mano."
+            "text": "A 150 metri, sul lato sud-est, la terra è un medio impasto di argilla e calcare: l'argilla trattiene l'acqua, il calcare dà finezza."
           },
           "grape": {
             "title": "Nerello e Cabernet",
@@ -134,6 +134,10 @@
           "cellar": {
             "title": "Barrique già usata",
             "text": "La barrique è usata: ha già ceduto la parte più decisa del legno. Dà spezie e un tocco di pepe, non vaniglia a piene mani, e il frutto maturo resta davanti."
+          },
+          "glass": {
+            "title": "Mora, vaniglia, chiusura asciutta",
+            "text": "Mora matura e ciliegia, poi vaniglia e, con il tempo, il tabacco. In bocca è pieno e morbido, con un tannino fitto ancora un po' duro che chiude lungo e asciutto."
           }
         }
       },
@@ -250,11 +254,15 @@
           },
           "land": {
             "title": "Un terreno senza eccessi",
-            "text": "Medio impasto a cento metri: né troppa argilla né troppa sabbia, e un'uva senza strappi. Si pota corto, a cordone speronato o Guyot, e si vendemmia a mano."
+            "text": "Medio impasto a cento metri: né troppa argilla né troppa sabbia, e un'uva senza strappi."
           },
           "grape": {
             "title": "Gaglioppo con due compagni",
-            "text": "Il Gaglioppo è il rosso storico di queste coste; con Merlot e Syrah il vino si fa più morbido e speziato. Frutto rosso, una vena balsamica, fiori di viola."
+            "text": "Il Gaglioppo è il rosso storico di queste coste; con Merlot e Syrah il vino si fa più morbido."
+          },
+          "glass": {
+            "title": "Ciliegia, viola, una vena balsamica",
+            "text": "Ciliegia e viola, poi una vena balsamica che rinfresca. In bocca è lineare, con acidità vivace e un tannino ben integrato."
           }
         }
       },
@@ -388,11 +396,15 @@
           },
           "grape": {
             "title": "Due rossi calabresi, un corpo",
-            "text": "Nerello calabrese e Gaglioppo: il secondo porta il tannino, il primo il frutto. Il risultato è un rosso concentrato, dal frutto che sa di confettura."
+            "text": "Nerello calabrese e Gaglioppo: il secondo porta il tannino, il primo il frutto. Insieme danno un rosso di colore profondo e molto corpo."
           },
           "cellar": {
             "title": "Un legno misto, tostato a metà",
-            "text": "Tostare il legno vuol dire bruciarne la superficie: la tostatura media dà spezie tostate e vaniglia senza amaro. Dopo il lungo affinamento il vino resta ancora un poco in bottiglia."
+            "text": "Tostare il legno vuol dire bruciarne la superficie: la tostatura media dà spezie tostate e vaniglia senza amaro. Il vino passa a lungo in barrique e legno misto."
+          },
+          "glass": {
+            "title": "Confettura di frutti rossi",
+            "text": "Si apre su ciliegia e frutta rossa quasi in confettura, e poi vengono le note di legno. In bocca è denso e pieno, con tannino fitto e un finale lungo."
           }
         }
       },
@@ -526,8 +538,8 @@
             "text": "Le vigne guardano a sud-est: il sole arriva presto la mattina e il caldo del pomeriggio pesa meno. Siamo a Melissa, in provincia di Crotone, in IGT Calabria."
           },
           "land": {
-            "title": "Alberello a 160 metri",
-            "text": "L'alberello è una vite bassa, a vaso, senza fili di sostegno. Qui è a 160 metri, su medio impasto argilloso e calcareo, e si vendemmia a mano."
+            "title": "Argilla e calcare a 160 metri",
+            "text": "Vigne a 160 metri, su un medio impasto di argilla e calcare: l'argilla trattiene l'acqua e dà al vino più corpo."
           },
           "grape": {
             "title": "L'uva del posto e un ospite",
@@ -535,7 +547,11 @@
           },
           "cellar": {
             "title": "La malolattica fa la morbidezza",
-            "text": "La malolattica trasforma l'acido malico, aspro, in acido lattico, più morbido: qui è completa. Senza legno a coprire, il rosso resta morbido, con ciliegia e prugna."
+            "text": "La malolattica trasforma l'acido malico, aspro, in acido lattico, più morbido: qui è completa. Senza legno a coprire, il rosso resta morbido."
+          },
+          "glass": {
+            "title": "Ciliegia, prugna, un filo di latte",
+            "text": "Ciliegia e prugna, qualche spezia e una nota lattica che viene dalla malolattica. In bocca è morbido e pieno, con un tannino misurato che non asciuga la bocca."
           }
         }
       },
@@ -678,7 +694,7 @@
           },
           "land": {
             "title": "Biologico certificato",
-            "text": "A 200 metri, a sud-est, su medio impasto argilloso e calcareo, la coltura è biologica certificata: un controllo esterno, non solo una dichiarazione. Vendemmia a mano."
+            "text": "A 200 metri, a sud-est, su medio impasto argilloso e calcareo, la coltura è biologica certificata: un controllo esterno, non solo una dichiarazione."
           },
           "grape": {
             "title": "Cosa chiede la parola Superiore",
@@ -687,6 +703,10 @@
           "cellar": {
             "title": "La barrique usata, con calma",
             "text": "Una barrique già usata cede poco legno e lascia al Gaglioppo il tempo di farsi etereo e morbido: il frutto maturo resta davanti e il tannino si addolcisce."
+          },
+          "glass": {
+            "title": "Ciliegia matura, liquirizia, tabacco",
+            "text": "L'ingresso è di ciliegia matura e liquirizia, poi vengono spezie dolci e tabacco. In bocca il tannino è levigato, il corpo pieno e il finale molto lungo."
           }
         }
       },
@@ -771,6 +791,10 @@
           "grape": {
             "title": "Il rosso che esce a giugno",
             "text": "Il disciplinare non lo vuole in vendita prima del 1 giugno dell'anno dopo la vendemmia. È tutto Gaglioppo: caldo, asciutto, con un tannino ancora un poco ruvido."
+          },
+          "glass": {
+            "title": "Frutto maturo, tannino ruvido",
+            "text": "Ciliegia matura, viola e liquirizia. In bocca è asciutto e caldo, con un tannino ancora un po' ruvido che è il tratto del Gaglioppo."
           }
         }
       },
@@ -899,16 +923,16 @@
             "text": "La sede legale è a Melissa, lo stesso paese che dà il nome alla denominazione: il vino e chi lo fa stanno nello stesso posto."
           },
           "land": {
-            "title": "Un unico braccio di legno",
-            "text": "Il cordone orizzontale speronato è una potatura con un solo braccio fisso e basso, con speroni corti: regola il numero di grappoli. Siamo a 180 metri, a sud-est, su argilla e calcare."
+            "title": "Sud-est, tra argilla e calcare",
+            "text": "Vigne a 180 metri, esposte a sud-est, su un medio impasto di argilla e calcare: un'uva che matura senza eccessi e dà un rosso leggero."
           },
           "grape": {
             "title": "Il Greco bianco in un rosso",
             "text": "La regola chiede dal 75 al 95 per cento di Gaglioppo: il resto può essere Greco bianco, uva bianca che schiarisce il colore e alleggerisce il vino."
           },
-          "cellar": {
-            "title": "Solo acciaio, per il frutto",
-            "text": "Acciaio e basta, senza legno: fragola e fiori rossi restano nitidi, con poco tannino. Poco tempo in cantina e un breve riposo in bottiglia lo tengono giovane."
+          "glass": {
+            "title": "Fragola e fiori rossi, senza legno",
+            "text": "Fragola, ciliegia e fiori rossi, nitidi perché in acciaio non c'è legno a coprirli. In bocca ha poco tannino e acidità viva."
           }
         }
       },
@@ -1040,16 +1064,16 @@
             "text": "Né «superiore» né «riserva»: Nettare di Abramo è il Cirò rosso nella sua forma base, quella che dà il nome a tutta la denominazione."
           },
           "land": {
-            "title": "Due modi di allevare, tutto bio",
-            "text": "Cordone speronato e alberello, due sistemi di allevamento, a 200 metri e a sud-est. La coltura è biologica certificata, la vendemmia a mano."
+            "title": "Bio, a 200 metri",
+            "text": "La vigna sta a 200 metri, esposta a sud-est, su medio impasto argilloso e calcareo, ed è condotta in biologico certificato."
           },
           "grape": {
             "title": "Tutto Gaglioppo",
-            "text": "Il Cirò rosso richiede almeno l'80 per cento di Gaglioppo: qui si arriva al cento. Frutta rossa matura, viola e spezie delicate; il tannino c'è, ma tiene il passo del corpo."
+            "text": "Il Cirò rosso richiede almeno l'80 per cento di Gaglioppo: qui si arriva al cento, quindi nessun altro vitigno ne smussa il carattere."
           },
-          "cellar": {
-            "title": "L'acciaio non cede nulla",
-            "text": "Il vino matura in acciaio, che non cede nulla: ciò che sentite viene dall'uva e dal tempo, non dal legno. Poi un periodo in bottiglia prima di uscire."
+          "glass": {
+            "title": "Frutta matura, viola, spezie fini",
+            "text": "Frutta rossa matura, viola e spezie delicate: viene tutto dall'uva, perché il vino matura in acciaio, che non aggiunge nulla. In bocca il tannino c'è, ma tiene il passo del corpo."
           }
         }
       },
@@ -1163,16 +1187,16 @@
             "text": "Vintage Rosso viene da Melissa, in provincia di Crotone, e non porta nessuna denominazione: contano le uve, Sangiovese e Syrah, più del luogo."
           },
           "land": {
-            "title": "Guyot a cento metri",
-            "text": "Il Guyot è una potatura lunga: un tralcio a frutto legato al filo, rinnovato ogni anno. Siamo a cento metri, su medio impasto, con vendemmia a mano."
+            "title": "Cento metri, medio impasto",
+            "text": "Vigne a cento metri su medio impasto: un terreno di giusta misura, che dà un rosso senza eccessi."
           },
           "grape": {
             "title": "Sangiovese con un tocco di Syrah",
-            "text": "Il Sangiovese porta la ciliegia, il Syrah un accenno di spezie: due uve che danno frutto e poca ruvidezza. Un rosso diretto."
+            "text": "Il Sangiovese porta la ciliegia, il Syrah un accenno di spezie: due uve che danno frutto e poca ruvidezza."
           },
-          "cellar": {
-            "title": "Esce presto, per il frutto",
-            "text": "Il passaggio è solo in acciaio e dura pochi mesi: ciliegia e fragola restano vivaci, senza legno a scurirli."
+          "glass": {
+            "title": "Ciliegia e fragola, vivaci",
+            "text": "Ciliegia e fragola, con spezie delicate. Pochi mesi in acciaio e niente legno: il frutto resta vivace. In bocca è fresco e leggero, con un tannino levigato."
           }
         }
       },
@@ -1302,11 +1326,15 @@
           },
           "grape": {
             "title": "Il Greco regge un po' di legno",
-            "text": "Greco bianco in purezza, uva di buona sapidità che sopporta un po' di legno senza perdere freschezza: fiori bianchi e pesca davanti, spezie dietro."
+            "text": "Greco bianco in purezza, uva di buona sapidità che sopporta un po' di legno senza perdere freschezza."
           },
           "cellar": {
             "title": "Acciaio, poi un po' di barrique",
-            "text": "Fermenta in acciaio e finisce in parte in barrique usata: dà un tocco di spezie, ma non la dolcezza di vaniglia di una botte nuova. Il finale è lungo."
+            "text": "Fermenta in acciaio e finisce in parte in barrique usata: dà un tocco di spezie, ma non la dolcezza di vaniglia di una botte nuova."
+          },
+          "glass": {
+            "title": "Fiori bianchi, pesca, spezie",
+            "text": "Fiori bianchi e pesca davanti, spezie e un tocco di legno dietro. In bocca freschezza e sapidità, e un finale lungo che il legno usato non copre."
           }
         }
       },
@@ -1427,15 +1455,15 @@
         "narrative": {
           "land": {
             "title": "Ottanta metri, più caldo",
-            "text": "A ottanta metri, su medio impasto, il clima è più caldo che a duecento: l'uva matura con facilità e il vino resta leggero. Si vendemmia a mano."
+            "text": "A ottanta metri, su medio impasto, il clima è più caldo che a duecento: l'uva matura con facilità e il vino resta leggero."
           },
           "grape": {
             "title": "Tre uve bianche calabresi",
-            "text": "Greco bianco, Pecorello e Mantonico: tre uve calabresi che si completano. La scheda non ne fissa le proporzioni; ne vengono polpa gialla, fiori e un tocco di agrumi."
+            "text": "Greco bianco, Pecorello e Mantonico: tre uve bianche calabresi che si completano, senza proporzioni dichiarate. Nessuna comanda, e ne viene un bianco leggero e sapido."
           },
-          "cellar": {
-            "title": "Solo acciaio",
-            "text": "Fermenta e affina in acciaio, senza legno: un bianco che mostra la frutta e i fiori senza trucchi, leggero e sapido."
+          "glass": {
+            "title": "Pesca gialla, fiori, agrumi",
+            "text": "Pesca gialla e fiori bianchi, con un tocco di agrumi. Niente legno e niente trucchi: in bocca è leggero, fresco e sapido."
           }
         }
       },
@@ -1559,16 +1587,20 @@
             "text": "Le uve vengono da Melissa, ma l'etichetta usa la sigla regionale, IGT Calabria, la più larga: non è un Cirò né un Melissa."
           },
           "land": {
-            "title": "Centotrenta metri",
-            "text": "Vigne a 130 metri, su medio impasto argilloso e calcareo, vendemmiate a mano."
+            "title": "Centotrenta metri, a sud-est",
+            "text": "Vigne a 130 metri, esposte a sud-est, su medio impasto argilloso e calcareo: il Greco matura bene e tiene la sua freschezza."
           },
           "grape": {
             "title": "Un Greco maturo ma teso",
-            "text": "Solo Greco bianco: fiori bianchi e frutta matura a polpa gialla, con una freschezza che si bilancia con la morbidezza."
+            "text": "Solo Greco bianco, in purezza: un'uva che qui matura bene ma resta tesa, con una freschezza che si bilancia con la morbidezza."
           },
           "cellar": {
             "title": "Un mese basta",
-            "text": "Le fecce fini restano a contatto per un solo mese: abbastanza per dare rotondità, troppo poco per coprire il frutto. Acciaio, nessun legno."
+            "text": "Le fecce fini restano a contatto per un solo mese: abbastanza per dare rotondità, troppo poco per coprire il frutto. Nessun legno."
+          },
+          "glass": {
+            "title": "Frutta gialla, fiori, lievito",
+            "text": "Frutta matura a polpa gialla e fiori bianchi, con una nota di lievito. In bocca freschezza e morbidezza si pareggiano, con alcol contenuto e persistenza media."
           }
         }
       },
@@ -1692,12 +1724,16 @@
             "text": "La coltura biologica è certificata da un ente esterno: significa controlli, non solo una promessa. Le vigne sono a 170 metri, su argilla e calcare."
           },
           "grape": {
-            "title": "Cedro e pesca, dal Greco",
-            "text": "Greco bianco in purezza, uva dal frutto a polpa gialla e dall'acidità fine: cedro e pesca sono la sua firma, qui senza altre uve."
+            "title": "Il Greco, in purezza",
+            "text": "Greco bianco in purezza, uva dal frutto a polpa gialla e dall'acidità fine, senza altre uve a distrarla."
           },
           "cellar": {
             "title": "Barrique usata per il bouquet",
-            "text": "Fermentazione in acciaio, poi un passaggio in barrique già usata: poca vaniglia, un tocco di legno che amplia il bouquet. Il finale resta fresco e sapido."
+            "text": "Fermentazione in acciaio, poi un passaggio in barrique già usata: poca vaniglia, un tocco di legno che amplia il bouquet."
+          },
+          "glass": {
+            "title": "Fiori, pesca, cedro",
+            "text": "Fiori bianchi e pesca, poi il cedro e una nota di legno. Il bouquet è ricco, il sorso fresco e sapido, il finale lungo."
           }
         }
       },
@@ -1777,6 +1813,10 @@
           "grape": {
             "title": "Greco bianco, almeno l'80",
             "text": "La regola del Cirò bianco chiede almeno l'80 per cento di Greco bianco; questo è tutto Greco. Fiori bianchi e agrumi, con una nota di mela."
+          },
+          "glass": {
+            "title": "Fiori bianchi, agrumi, mela",
+            "text": "Fiori bianchi e agrumi, con una mela fresca sullo sfondo. In bocca è delicato, fresco e sapido, di corpo leggero ma rotondo nel sorso."
           }
         }
       },
@@ -1900,9 +1940,9 @@
             "title": "Il Greco bianco e il suo ospite",
             "text": "La regola chiede dall'80 al 95 per cento di Greco bianco e lascia posto ad altre uve: qui è la Malvasia, che aggiunge un profumo di fiori."
           },
-          "cellar": {
-            "title": "Acciaio, per la leggerezza",
-            "text": "Senza legno, l'unico ritocco in cantina è un mese sulle fecce fini: lascia fiori e freschezza com'erano, con un filo di tondezza in più."
+          "glass": {
+            "title": "Fiori e pesca, leggero",
+            "text": "Fiori bianchi, pesca bianca e agrumi, con un filo di tondezza che viene dal poco tempo sulle fecce fini. In bocca è leggero, fresco e di media persistenza."
           }
         }
       },
@@ -2023,11 +2063,15 @@
         "narrative": {
           "land": {
             "title": "Argilla che tende al calcare",
-            "text": "Il terreno tende all'argilla ed è mediamente calcareo: l'argilla dà corpo, il calcare tiene viva la sapidità. Vigne a 170 metri, coltura biologica certificata, vendemmia a mano."
+            "text": "Il terreno tende all'argilla ed è mediamente calcareo: l'argilla dà corpo, il calcare tiene viva la sapidità. Vigne a 170 metri, coltura biologica certificata."
           },
           "grape": {
             "title": "Un Greco con buona persistenza",
-            "text": "Il Greco bianco è uva di sapidità e di frutto; in purezza si sente per intero, e qui la persistenza è buona, con fiori e frutta."
+            "text": "Il Greco bianco è uva di sapidità e di frutto; in purezza si sente per intero, senza altre uve a coprirlo."
+          },
+          "glass": {
+            "title": "Fiori, pesca, agrumi",
+            "text": "Fiori bianchi, pesca e agrumi, con una nota di lievito. In bocca freschezza e sapidità vengono avanti, ma il corpo medio e un po' di fecce lo rendono morbido e persistente."
           }
         }
       },
@@ -2149,11 +2193,11 @@
         "narrative": {
           "grape": {
             "title": "Trebbiano e Zibibbo",
-            "text": "Il Trebbiano porta una freschezza neutra, lo Zibibbo un profumo di moscato che qui si sente appena: frutta bianca, fiori, agrumi."
+            "text": "Il Trebbiano porta una freschezza neutra, lo Zibibbo un profumo di moscato che qui si sente appena."
           },
-          "cellar": {
-            "title": "Pochi mesi, poi si beve",
-            "text": "Pochi mesi in acciaio, niente legno: l'uscita rapida è la scelta di un bianco pensato per la freschezza e il frutto."
+          "glass": {
+            "title": "Aromi semplici e puliti",
+            "text": "Frutta bianca e fiori, con un po' di agrumi: aromi semplici, perché in acciaio per pochi mesi non c'è altro. In bocca è fresco e leggero."
           }
         }
       },
@@ -2272,12 +2316,12 @@
             "text": "Primula Rosato nasce dalle stesse tre uve del Primula Rosso, Gaglioppo, Merlot e Syrah, ma ne ha il frutto e non la struttura."
           },
           "grape": {
-            "title": "Fragola e ciliegia, poco tannino",
-            "text": "Un rosato prende dalle uve rosse il colore ma poco tannino: restano fragola, ciliegia e fiori, con freschezza e sapidità."
+            "title": "Poco tannino, molto frutto",
+            "text": "Un rosato prende dalle uve nere il colore ma poco tannino: per questo qui conta il frutto, non la struttura."
           },
-          "cellar": {
-            "title": "Acciaio, per un rosato netto",
-            "text": "Tutto in acciaio, nessun legno: il rosato resta nitido di frutto e fiori e si beve giovane."
+          "glass": {
+            "title": "Fragola, ciliegia, fiori",
+            "text": "Fragola, ciliegia e fiori, tutto nitido perché tutto in acciaio, senza legno. In bocca freschezza e sapidità sono in primo piano, il corpo è leggero."
           }
         }
       },
@@ -2392,11 +2436,15 @@
           },
           "grape": {
             "title": "Due rossi calabresi per il colore",
-            "text": "Gaglioppo e Nerello calabrese danno al cerasuolo colore e corpo: ciliegia, fragola, un frutto rosso tenero."
+            "text": "Gaglioppo e Nerello calabrese, due uve nere, danno al cerasuolo colore e corpo."
           },
           "cellar": {
             "title": "Fecce che ammorbidiscono",
-            "text": "Le fecce fini restano a lungo con il vino in acciaio: lo ammorbidiscono senza spegnerlo. Nessun legno, quindi il frutto rosso tenero resta intatto."
+            "text": "Le fecce fini restano a lungo con il vino in acciaio: lo ammorbidiscono senza spegnerlo. Nessun legno."
+          },
+          "glass": {
+            "title": "Ciliegia e fragola, con polpa",
+            "text": "Ciliegia e fragola, poi la nota di lievito delle fecce. In bocca ha buon corpo e morbidezza, ma l'acidità resta vivace: un frutto rosso tenero."
           }
         }
       },
@@ -2470,7 +2518,11 @@
           },
           "grape": {
             "title": "Gaglioppo, versione rosa",
-            "text": "Lo stesso Gaglioppo del Cirò rosso, ma per un rosato: colore intenso, ciliegia, fragola e rosa. Il tannino che nel rosso si fa sentire qui resta indietro."
+            "text": "Lo stesso Gaglioppo del Cirò rosso, ma per un rosato: colore intenso, e il frutto in primo piano."
+          },
+          "glass": {
+            "title": "Ciliegia, fragola, rosa",
+            "text": "Ciliegia e fragola, poi la rosa. Il sorso è fresco e sapido, di corpo medio: il tannino, che nel rosso si fa sentire, qui resta indietro."
           }
         }
       },
@@ -2588,11 +2640,15 @@
           },
           "land": {
             "title": "La vigna più bassa",
-            "text": "A 70 metri è la vigna più bassa tra quelle della cantina elencate qui: più caldo, più maturità, e il Gaglioppo ne ricava un rosato polposo. Biologico certificato, medio impasto lievemente calcareo."
+            "text": "A 70 metri è tra le vigne più basse della cantina: più caldo, più maturità, e il Gaglioppo ne ricava un rosato polposo. Biologico certificato, medio impasto lievemente calcareo."
           },
           "cellar": {
             "title": "Polpa dalle fecce",
             "text": "Per un rosato la freschezza non basta: sulle fecce fini, in acciaio, il vino prende polpa. Nessun legno."
+          },
+          "glass": {
+            "title": "Ciliegia, rosa, una vena minerale",
+            "text": "Ciliegia e rosa, una vena minerale e la nota di lievito. In bocca è polposo, di buon corpo, fresco e sapido, con un finale complesso e lungo."
           }
         }
       },
@@ -2720,11 +2776,11 @@
         "narrative": {
           "grape": {
             "title": "Gaglioppo con un po' di Syrah",
-            "text": "Un rosato di due uve rosse: fiori, fragola e lampone; il Syrah porta un frutto più scuro e speziato di quanto il Gaglioppo darebbe da solo."
+            "text": "Un rosato di due uve nere, Gaglioppo e Syrah: la buccia dà il colore, il resto del vino resta leggero e delicato."
           },
-          "cellar": {
-            "title": "Quattro mesi di acciaio",
-            "text": "Acciaio e niente legno: la morbidezza e il finale delicato vengono dal tempo in serbatoio, non da una botte."
+          "glass": {
+            "title": "Fiori, fragola, lampone",
+            "text": "Fiori, poi fragola e lampone. In bocca è morbido e fresco, con un finale delicato: la morbidezza viene dal tempo in serbatoio, non da una botte."
           }
         }
       },

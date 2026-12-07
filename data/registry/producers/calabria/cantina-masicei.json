@@ -118,17 +118,13 @@
             "title": "Puntare sugli autoctoni",
             "text": "Cosmo Rombolà e la sua famiglia hanno creduto nei vitigni autoctoni, e il Magliocco di Kalibrio è uno di questi."
           },
-          "land": {
-            "title": "La resa più larga della casa",
-            "text": "Settanta quintali per ettaro sono la resa più alta tra i rossi della cantina: più uva per pianta, quindi un vino che punta sul frutto fresco più che sulla concentrazione."
-          },
           "grape": {
             "title": "Il Magliocco e il Sangiovese a fianco",
-            "text": "Il Magliocco, uva calabrese, fa la parte principale e il Sangiovese lo affianca: ne esce un rosso di marasca e frutta rossa, quasi in confettura."
+            "text": "Il Magliocco, uva nera calabrese, fa la parte maggiore e il Sangiovese lo affianca: ne esce un rosso rubino di marasca e frutta rossa."
           },
-          "cellar": {
-            "title": "Acciaio e pazienza in bottiglia",
-            "text": "Niente legno: dopo la macerazione il vino sta in acciaio e poi riposa a lungo in bottiglia. Per questo la marasca resta fresca e il tannino medio si arrotonda."
+          "glass": {
+            "title": "Marasca e confettura",
+            "text": "Frutti rossi e marasca, con una nota quasi di confettura. In bocca la freschezza è viva e il tannino medio, reso tondo da un lungo riposo in acciaio e in bottiglia, senza legno a coprirlo."
           }
         }
       },
@@ -247,17 +243,17 @@
             "title": "Un vino di famiglia",
             "text": "Dietro Kannata c'è la famiglia di Cosmo Rombolà, che a Brattirò ha creduto nelle potenzialità del territorio e ne ha fatto una cantina."
           },
-          "land": {
-            "title": "Un po' meno uva del Kalibrio",
-            "text": "Sessanta quintali per ettaro: meno uva per pianta del Kalibrio, e il vino ne guadagna in concentrazione. La vite è condotta con tecniche biologiche."
-          },
           "grape": {
             "title": "Un Magliocco con due ospiti",
-            "text": "Il Magliocco è in maggioranza e dà il carattere; Cabernet Sauvignon e Sangiovese lo completano. Ne vengono frutti rossi e neri, e spezie."
+            "text": "Il Magliocco è un'uva nera calabrese ed è in maggioranza: dà il carattere. Cabernet Sauvignon e Sangiovese lo completano, e il vino ha frutti rossi, frutti neri e spezie."
           },
           "cellar": {
             "title": "Acciaio e legno, poi tempo",
             "text": "Parte del tempo in acciaio, parte in legno, poi la bottiglia: il legno dà la vaniglia, e la lunga attesa prima di uscire spiega la morbidezza vellutata."
+          },
+          "glass": {
+            "title": "Vaniglia e velluto",
+            "text": "Frutti rossi e neri, la vaniglia del legno e una spezia. In bocca è morbido e vellutato, pieno e caldo, con un tannino levigato senza spigoli e un finale lungo."
           }
         }
       },
@@ -397,6 +393,10 @@
           "cellar": {
             "title": "Tonneau lungo, bottiglia dopo",
             "text": "Lunga macerazione, poi tonneau e bottiglia a lungo: il legno grande dà vaniglia e spezie senza dominare, e il tabacco viene con il tempo."
+          },
+          "glass": {
+            "title": "Severo, pieno, lunghissimo",
+            "text": "Frutti neri maturi, vaniglia e spezie, poi con il tempo il tabacco. In bocca è pieno, caldo e severo: il tannino fitto è ancora giovane e il finale molto lungo."
           }
         }
       },
@@ -526,11 +526,15 @@
           },
           "grape": {
             "title": "Magliocco canino, un tocco di Syrah",
-            "text": "Il Magliocco canino è la base e il Syrah una piccola parte: danno agrumi, rosa selvatica e frutti rossi."
+            "text": "Il Magliocco canino, uva nera calabrese, è la base e il Syrah una piccola parte: insieme danno un rosato color ciliegia, con poca struttura e molta freschezza."
           },
           "cellar": {
             "title": "Fecce fini e batonnage",
-            "text": "Le fecce fini restano in acciaio e vengono rimescolate (batonnage): cedono polpa al vino senza togliere l'acidità viva. Poi un breve riposo in bottiglia."
+            "text": "Le fecce fini restano in acciaio e vengono rimescolate (batonnage): cedono polpa al vino senza togliere l'acidità viva."
+          },
+          "glass": {
+            "title": "Agrumi, rosa, un finale minerale",
+            "text": "Agrumi e rosa selvatica al naso, poi frutti rossi. Il sorso è vivo e di media struttura, con una vena minerale in chiusura."
           }
         }
       },
@@ -647,11 +651,15 @@
         "narrative": {
           "grape": {
             "title": "Chardonnay e Malvasia a metà",
-            "text": "Una parte uguale di Chardonnay e di Malvasia: ne vengono ananas, fiori bianchi e un'impronta fresca e rotonda insieme."
+            "text": "Chardonnay e Malvasia, due uve bianche, pesano la metà ciascuna: nessuna prevale, e il vino sta in mezzo, fresco e rotondo insieme."
           },
           "cellar": {
             "title": "Il batonnage fa il lavoro del legno",
-            "text": "Le fecce fini vengono rimescolate di tanto in tanto (batonnage) e danno rotondità al posto della botte: il vino sta in acciaio, poi riposa in bottiglia."
+            "text": "Le fecce fini vengono rimescolate di tanto in tanto (batonnage) e danno rotondità al posto della botte: il vino sta solo in acciaio."
+          },
+          "glass": {
+            "title": "Ananas e banana, poi i fiori",
+            "text": "Ananas e banana, dolci e quasi tropicali, poi fiori bianchi e una nota di lievito. In bocca è fresco, rotondo e armonico, senza legno e senza spigoli."
           }
         }
       },
@@ -773,11 +781,15 @@
           },
           "grape": {
             "title": "Zibibbo, ma non dolce",
-            "text": "Lo Zibibbo è una varietà di moscato, aromatica per natura: tiglio, litchi e albicocca vengono dall'uva. Il finale sapido lo tiene asciutto."
+            "text": "Lo Zibibbo è una varietà di moscato, aromatica per natura: la riconoscete dal profumo, anche se qui il vino è secco. Il finale sapido lo tiene asciutto."
           },
           "cellar": {
             "title": "Malolattica completa, fecce",
             "text": "La malolattica è completa: l'acidità aspra del mosto si ammorbidisce. Con le fecce rimescolate in acciaio il vino diventa più largo senza perdere sapidità."
+          },
+          "glass": {
+            "title": "Tiglio, litchi, sale",
+            "text": "Prima il tiglio, poi litchi e albicocca, con un sottofondo di lievito. Il profumo da moscato non diventa zucchero: il sorso è asciutto, sapido e persistente."
           }
         }
       },
@@ -888,11 +900,15 @@
           },
           "grape": {
             "title": "Uve sovramature, vino fresco",
-            "text": "Il Magliocco canino viene raccolto sovramaturo: più colore e più morbidezza. Eppure il vino resta fresco, con acidità e mineralità sul finale."
+            "text": "Il Magliocco canino, uva nera calabrese, viene raccolto sovramaturo: più colore e più morbidezza. Eppure il vino resta fresco, con acidità e mineralità sul finale."
           },
           "cellar": {
             "title": "Il rosato che aspetta",
             "text": "Un rosato di solito si beve giovane; questo, dopo l'acciaio, resta a lungo in bottiglia prima di uscire. L'attesa smussa gli spigoli e lascia agrumi e fiori."
+          },
+          "glass": {
+            "title": "Morbido, ma teso",
+            "text": "Agrumi e fiori, poi frutti rossi e una nota minerale. Per un rosato è morbido e caldo, ma l'acidità e la sapidità lo rialzano e il finale è lungo."
           }
         }
       },
@@ -1014,17 +1030,17 @@
             "title": "Un dolce di Capo Vaticano",
             "text": "Kalìa viene da Drapia, in provincia di Vibo Valentia, area di Capo Vaticano e Tropea: un vino dolce da due uve aromatiche, in etichetta IGT Calabria."
           },
-          "land": {
-            "title": "Appassite sulla pianta",
-            "text": "Le uve non vengono raccolte e poi stese: appassiscono sulla pianta, perdendo acqua dove sono nate. Con una resa bassa il vino ne esce concentrato."
-          },
           "grape": {
             "title": "Due aromatiche in coppia",
-            "text": "Zibibbo e Malvasia sono uve profumate di loro: fieno, albicocca e miele d'acacia sono l'aroma dell'uva, non qualcosa di aggiunto."
+            "text": "Zibibbo e Malvasia sono uve profumate di loro: è da qui che viene l'albicocca, non da qualcosa di aggiunto."
           },
           "cellar": {
-            "title": "Bucce, poi acciaio e legno",
-            "text": "Le bucce cedono per qualche giorno profumo e struttura al mosto; poi acciaio e legno. Così il dolce resta caldo e armonico, non stucchevole."
+            "title": "Appassite sulla pianta",
+            "text": "L'uva non viene raccolta e poi stesa: appassisce sulla pianta e si concentra. Qualche giorno sulle bucce cede profumo e struttura al mosto, poi il vino passa in acciaio e legno."
+          },
+          "glass": {
+            "title": "Fieno, miele, dolce ma non stucchevole",
+            "text": "Fieno e albicocca, poi miele d'acacia e frutta secca. In bocca è dolce, caldo e morbidissimo, ma l'acidità lo tiene armonico e non stucchevole."
           }
         }
       },
@@ -1145,6 +1161,10 @@
           "cellar": {
             "title": "Metodo classico, niente dosaggio",
             "text": "La seconda fermentazione avviene in bottiglia e il vino riposa a lungo sui lieviti. Nessun dosaggio: l'asciutto è vero, e la rotondità viene dai lieviti."
+          },
+          "glass": {
+            "title": "Moscato, albicocca, lievito",
+            "text": "Note di moscato e di frutta bianca, poi albicocca e miele, con i lieviti sullo sfondo. Il perlage è fine e l'acidità viva rende il sorso asciutto e teso."
           }
         }
       },
@@ -1265,11 +1285,15 @@
           },
           "grape": {
             "title": "Magliocco canino, in rosa",
-            "text": "Per uno spumante lungo serve acidità: quella del Magliocco canino tiene teso il vino anche dopo molto tempo sui lieviti. Rosa canina, agrumi e melograno."
+            "text": "Per uno spumante che sosta a lungo sui lieviti serve acidità: quella del Magliocco canino, uva nera calabrese, tiene teso il vino anche dopo molto tempo."
           },
           "cellar": {
             "title": "Lunga sosta sui lieviti",
-            "text": "Il lungo contatto con i lieviti dà la crosta di pane; senza dosaggio il finale resta minerale e asciutto."
+            "text": "Il vino riposa a lungo sui lieviti e non riceve dosaggio: nessuno zucchero ad ammorbidirlo, il finale resta asciutto."
+          },
+          "glass": {
+            "title": "Rosa canina, melograno, crosta",
+            "text": "Rosa canina e agrumi, poi melograno e la crosta di pane dei lieviti. Il sorso è acido e minerale, con un perlage che lo rende più teso che largo."
           }
         }
       },

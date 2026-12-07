@@ -88,6 +88,10 @@
           "cellar": {
             "title": "Brut, poco zucchero",
             "text": "Il dosaggio brut aggiunge pochissimo zucchero a fine lavorazione: il vino resta asciutto e a farsi sentire è la nota dei lieviti, accanto al frutto."
+          },
+          "glass": {
+            "title": "Agrumi, pane e bollicina fine",
+            "text": "Cedro e mela aprono il sorso, i fiori bianchi li seguono, poi la crosta di pane che viene dai lieviti. La bollicina è fine e il gusto asciutto: freschezza e sapidità tengono tutto in piedi."
           }
         }
       },
@@ -181,6 +185,10 @@
           "cellar": {
             "title": "La bollicina nasce nel vetro",
             "text": "Nel metodo classico la seconda fermentazione avviene in bottiglia: l'anidride carbonica resta intrappolata e il perlage viene fine. Il brut tiene il sorso asciutto e armonico."
+          },
+          "glass": {
+            "title": "Fragola e rosa, fine e armonico",
+            "text": "Fragola, ribes e un fiore di rosa, con una nota di lievito sotto. Il perlage è fine e il sorso armonico: l'acidità vivace lo tiene fresco e lo accompagna a lungo, fino al finale."
           }
         }
       },
@@ -249,6 +257,10 @@
           "maker": {
             "title": "Una tenuta grande",
             "text": "La tenuta Statti si estende su circa cinquecento ettari a Lamezia Terme. Tra le sue molte etichette c'è anche questo rosato leggero."
+          },
+          "glass": {
+            "title": "Fragoline e melograno",
+            "text": "Un naso di piccoli frutti rossi, fragoline di bosco e melograno, con petali di rosa. Il sorso è leggero e vivace, appena frizzante, con acidità fresca e una persistenza piacevole e armoniosa."
           }
         }
       },
@@ -326,9 +338,9 @@
             "title": "Lo Chardonnay, l'ospite",
             "text": "In una tenuta che punta sulle uve calabresi lo Chardonnay è l'ospite internazionale. Qui è nella sua versione più immediata: frizzante, giovane, giallo chiaro con riflessi verdi."
           },
-          "cellar": {
-            "title": "Una vasca, nessun legno",
-            "text": "Fermenta in acciaio inox e non incontra legno né lunghi affinamenti: ciò che sentite è l'uva, vivace e fresca, fatta per essere bevuta giovane."
+          "glass": {
+            "title": "Pesca bianca e vivacità",
+            "text": "Pesca bianca e agrumi, con fiori bianchi sotto. Il frizzante lo tiene vivo sulla lingua, l'acidità fresco, il corpo leggero. Nato in acciaio senza legno, è un bianco giallo chiaro con riflessi verdi, da bere giovane."
           }
         }
       },
@@ -423,12 +435,16 @@
             "text": "Lavorare i vitigni calabresi è la linea dei Baroni Statti, e un passito di Greco ne è la prova più dolce: un'uva di casa trasformata in un vino da meditazione."
           },
           "grape": {
-            "title": "Sulla pianta, ad asciugare",
-            "text": "I grappoli restano sulla pianta e si asciugano lì: l'acqua evapora, zuccheri e acidità si concentrano. Per questo il dolce non stanca, perché l'acidità lo tiene in piedi."
+            "title": "Un'uva di molti bianchi",
+            "text": "Il Greco è l'uva bianca che in Calabria sta dietro molti vini: il Greco di Bianco, per esempio, è un passito che ne chiede almeno il 95%. Qui è l'unica uva."
           },
           "cellar": {
-            "title": "Acciaio, per non coprire",
-            "text": "Il mosto fermenta in acciaio inox, senza legno: nulla copre il carattere del Greco appassito. Il vino resta dolce ma sostenuto."
+            "title": "Appassito sulla pianta",
+            "text": "I grappoli restano sulla pianta e si asciugano lì: l'acqua evapora, zuccheri e acidità si concentrano. Per questo il dolce non stanca: l'acidità lo tiene in piedi."
+          },
+          "glass": {
+            "title": "Albicocca secca e miele",
+            "text": "Albicocca disidratata, marmellata di agrumi, miele e frutta secca: i profumi di un'uva asciugata. Il dolce è pieno ma non stanca, perché una buona acidità lo regge fino a un finale lungo. Colore oro brillante."
           }
         }
       },
@@ -547,6 +563,10 @@
           "cellar": {
             "title": "Botti grandi, poco legno",
             "text": "Le botti da trenta ettolitri cedono al vino poco sapore di legno e lo fanno respirare piano. Il Gaglioppo ne esce con tannino fitto e spezie: un rosso fatto per aspettare."
+          },
+          "glass": {
+            "title": "Ciliegia matura e tabacco",
+            "text": "Ciliegia matura e amarena, poi spezie dolci, liquirizia e un fondo di tabacco: il frutto si è fatto caldo con il tempo in botte e in bottiglia. Il tannino è fitto, il sorso pieno, il finale lungo."
           }
         }
       },
@@ -663,6 +683,10 @@
           "cellar": {
             "title": "Macerare a lungo, poi aspettare",
             "text": "Una lunga macerazione estrae colore e tannino; la botte grande e la bottiglia poi li smussano nel tempo. Ne esce un sorso ricco e tannico che si addolcisce con gli anni."
+          },
+          "glass": {
+            "title": "Scuro, fitto e speziato",
+            "text": "Mora e prugna, poi spezie, cacao e un tono di cuoio. Il colore è quasi viola e il sorso ricco e tannico: la struttura è del Magliocco, cacao e cuoio vengono dal tempo in botte e in bottiglia."
           }
         }
       },
@@ -769,6 +793,10 @@
           "cellar": {
             "title": "Due legni per un equilibrio",
             "text": "Un anno tra barriques francesi e botti da trenta ettolitri: le prime portano spezie e rotondità, le seconde ammorbidiscono senza coprire. Prima, la fermentazione in grandi vasche d'acciaio."
+          },
+          "glass": {
+            "title": "Cassis, vaniglia e un tocco verde",
+            "text": "Cassis e mora, vaniglia e tostatura dal legno francese, e sotto un accenno di peperone, vegetale e fresco. In bocca è equilibrato ed elegante, con tannino levigato e lunga persistenza."
           }
         }
       },
@@ -877,11 +905,15 @@
           },
           "grape": {
             "title": "Il nome è un impegno",
-            "text": "Scrivere Mantonico in etichetta vuol dire usarne almeno l'85%: la DOC non permette di fare un taglio e chiamarlo con il nome di un'uva sola."
+            "text": "Il Mantonico è un'uva bianca calabrese, una delle quattro che la DOC Lamezia lascia dare il nome al vino. Per scriverlo in etichetta ne serve almeno l'85%: non si può fare un taglio e chiamarlo così."
           },
           "cellar": {
             "title": "Acacia, il legno gentile",
-            "text": "L'acacia è un legno discreto: il Mantonico vi fermenta e vi matura sulle fecce nobili, che gli danno corpo. Ne esce un bianco con struttura quasi da rosso e freschezza intatta."
+            "text": "L'acacia è un legno discreto: il Mantonico vi fermenta e vi matura sulle fecce nobili, che gli danno corpo."
+          },
+          "glass": {
+            "title": "Pera, fiori d'acacia e fecce",
+            "text": "Pera matura e pesca, fiori d'acacia ed erbe aromatiche, con un'idea di legno dolce. Il colore è dorato e la bocca ha corpo quasi da rosso, ma acidità viva e sapidità la tengono fresca fino a un finale lungo."
           }
         }
       },
@@ -980,9 +1012,9 @@
             "title": "Un'uva di molte denominazioni",
             "text": "Cirò, Melissa e Lamezia mettono il Gaglioppo alla base dei loro rossi, in quote diverse. Questa bottiglia è IGT Calabria: libera dalle zone, con il nome dell'uva a dire tutto."
           },
-          "cellar": {
-            "title": "Poco tempo, niente legno",
-            "text": "Pochi giorni sulle bucce e solo acciaio: il Gaglioppo non ha nulla da nascondere. L'acidità viva e il tannino ancora evidente sono suoi, non della cantina."
+          "glass": {
+            "title": "Ciliegia, viola e tannino netto",
+            "text": "Ciliegia e fragola, viola, un pepe finale. È un rosso giovane di corpo medio, con acidità viva e tannino ancora evidente: sono caratteri dell'uva, che l'acciaio lascia intatti."
           }
         }
       },
@@ -1072,9 +1104,9 @@
             "title": "Un bianco di molte DOC",
             "text": "Il Greco bianco regge i bianchi di Cirò, Melissa e Lamezia e il passito di Greco di Bianco. Qui, in IGT Calabria, dà un vino asciutto e di buon corpo."
           },
-          "cellar": {
-            "title": "Fermentare al fresco",
-            "text": "La temperatura controllata rallenta la fermentazione e protegge i profumi: per questo il bianco resta netto, asciutto e potente senza bisogno di legno."
+          "glass": {
+            "title": "Polpa gialla e fiori bianchi",
+            "text": "Pesca e agrumi, fiori bianchi: frutta a polpa gialla, netta perché la fermentazione a temperatura controllata protegge i profumi. Il sorso è asciutto, di buon corpo, potente per un bianco in acciaio."
           }
         }
       },
@@ -1156,6 +1188,10 @@
           "cellar": {
             "title": "Il freddo in pressa",
             "text": "Il freddo frena fermentazione ed estrazione: il mosto prende colore e frutto dalle bucce ma non il loro peso. Per questo il rosato resta di media struttura."
+          },
+          "glass": {
+            "title": "Fragola, lampone e rosa",
+            "text": "Fragola e lampone, rosa: un naso tutto di frutto rosso fresco. L'acidità è viva, il tannino lieve, la struttura media: un rosato leggero e vivace."
           }
         }
       },
@@ -1235,9 +1271,9 @@
             "title": "Nessuna uva comanda",
             "text": "Due gruppi di uve nere reggono il rosso della DOC Lamezia: Gaglioppo e Magliocco da una parte, Greco nero e Marsigliana dall'altra. Nessun gruppo può dominare da solo: il rosso è un insieme."
           },
-          "cellar": {
-            "title": "Un rosso per ogni giorno",
-            "text": "Una macerazione contenuta e solo acciaio, senza legno: il colore resta vivo e il tannino medio. È il Lamezia pensato per la bottiglia quotidiana."
+          "glass": {
+            "title": "Giovane, di frutto e senza fronzoli",
+            "text": "Ciliegia, mora e pepe, in un rosso dal colore vivo. Una macerazione contenuta gli dà un tannino medio, l'acciaio lo lascia giovane e fruttato: un vino da tavola di ogni giorno."
           }
         }
       },
@@ -1313,6 +1349,10 @@
           "grape": {
             "title": "La spina dorsale del bianco",
             "text": "Nel bianco della DOC Lamezia il Greco bianco non può scendere sotto metà del vino. Il resto è lasciato alla scelta della tenuta, che qui punta sui vitigni autoctoni."
+          },
+          "glass": {
+            "title": "Mela, fiori e agrumi",
+            "text": "Mela e fiori bianchi, un tono di agrume. Giovane e di corpo medio, ha acidità viva che rende il sorso asciutto e fresco: in acciaio, senza legno, resta quello che l'uva dà."
           }
         }
       },
@@ -1404,9 +1444,9 @@
             "title": "Tre uve nere in squadra",
             "text": "Gaglioppo, Magliocco e Greco nero fanno squadra: la DOC prevede i rosati da questo gruppo di uve nere, senza che una sola firmi il vino."
           },
-          "cellar": {
-            "title": "Buccia di cipolla",
-            "text": "Fermentazione e maturazione in acciaio, senza legno: nulla toglie al colore buccia di cipolla e alla sapidità. Il rosato resta fresco, con una struttura che tiene la bocca."
+          "glass": {
+            "title": "Fragola, rosa e un filo salmastro",
+            "text": "Fragola, ciliegia e rosa, poi una nota salmastra che in bocca torna come sapidità. Il colore è buccia di cipolla e la struttura più piena di un rosato leggero; l'acciaio non copre nulla e il finale è lungo."
           }
         }
       },
@@ -1487,9 +1527,9 @@
         ],
         "tannin_quality": "polished",
         "narrative": {
-          "cellar": {
-            "title": "Morbido perché giovane",
-            "text": "Macerazione breve e solo acciaio non cercano struttura: cercano un rosso morbido, di frutto maturo, da stappare presto."
+          "glass": {
+            "title": "Frutto maturo, morbido",
+            "text": "Ciliegia e prugna, con un pizzico di pepe. È morbido, con tannino levigato e corpo medio: macerazione breve e solo acciaio non cercano struttura ma frutto maturo, da bere presto."
           }
         }
       },
@@ -1565,6 +1605,10 @@
           "grape": {
             "title": "Un bianco di uve internazionali",
             "text": "Qui la tenuta lascia i vitigni calabresi per uve internazionali. Ne esce un bianco fruttato e floreale, asciutto e di corpo medio, che non ha bisogno di legno per piacere."
+          },
+          "glass": {
+            "title": "Pesca e fiori, asciutto",
+            "text": "Pesca, fiori bianchi e agrumi: frutta matura e freschezza. Il sorso è asciutto, di corpo medio e acidità moderata, senza legno: un bianco pulito e immediato."
           }
         }
       },
@@ -1640,6 +1684,10 @@
           "cellar": {
             "title": "Più pallido che intenso",
             "text": "Un contatto breve e freddo con le bucce, poi solo acciaio inox: poca estrazione. Il colore resta rosa pallido e il sorso leggero, lontano dal rosato di struttura."
+          },
+          "glass": {
+            "title": "Fragola e pompelmo rosa",
+            "text": "Fragola, rosa e un'idea di pompelmo rosa: profumi chiari e freschi come il colore. In bocca è leggero, con acidità e sapidità moderate."
           }
         }
       },

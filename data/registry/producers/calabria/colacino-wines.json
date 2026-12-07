@@ -144,16 +144,20 @@
             "text": "Vittorio Colacino recupera i vitigni autoctoni del Savuto. In Britto li trovate insieme: Arvino, Greco nero e Magliocco, tre rossi del posto in un solo taglio."
           },
           "land": {
-            "title": "Un cespuglio al sole",
-            "text": "Ad alberello ogni ceppo è un cespuglio basso, raccolto a mano. Tra 450 e 500 metri, esposta a sud con i filari lungo l'asse nord-sud, la vigna prende il sole da entrambi i lati."
+            "title": "Sole da entrambi i lati",
+            "text": "La vigna sta tra 450 e 500 metri, esposta a sud, con i filari da nord a sud: il sole raggiunge l'uva da entrambi i lati e la porta a maturazione piena, da cui il corpo pieno."
           },
           "grape": {
             "title": "Che cosa vuol dire superiore",
-            "text": "Nel Savuto 'superiore' è il rosso invecchiato almeno tre anni dal primo novembre della vendemmia. È la ragione del corpo pieno e del tannino levigato di Britto."
+            "text": "Arvino è il nome locale del Gaglioppo; Greco nero e Magliocco completano il taglio. 'Superiore' è il rosso invecchiato almeno tre anni dal primo novembre della vendemmia."
           },
           "cellar": {
-            "title": "Barrique, acciaio, nessun filtro",
-            "text": "Il legno dà struttura, l'acciaio tiene il frutto. La malolattica completa addolcisce l'acidità, e senza filtrazione il vino arriva con tutto il corpo che ha."
+            "title": "Barrique francese e acciaio",
+            "text": "Matura per lo più in acciaio, con una parte in barrique francese: il legno dà struttura e spezie, l'acciaio tiene il frutto. La malolattica completa ammorbidisce l'acidità."
+          },
+          "glass": {
+            "title": "Maturo, speziato, lunghissimo",
+            "text": "Frutta matura e liquirizia, poi spezie e un fondo di tabacco. In bocca è pieno, con tannino levigato e una persistenza lunghissima: regge oltre dieci anni."
           }
         }
       },
@@ -286,12 +290,12 @@
             "text": "Barabba è il nome della vigna, tra 450 e 500 metri. In alto le notti rinfrescano e l'uva conserva la freschezza che ritrovate in frutta fresca e mora."
           },
           "grape": {
-            "title": "Chi comanda nel taglio",
-            "text": "Il Savuto mette un tetto ad Arvino, il Gaglioppo locale, e al Greco nero. La parte più grande deve così venire da altre uve: qui il Magliocco."
+            "title": "Nessuna uva comanda da sola",
+            "text": "Il Savuto tiene l'Arvino, nome locale del Gaglioppo, sotto il 45% e il Greco nero sotto il 10%: la voce maggiore tocca al Magliocco."
           },
-          "cellar": {
-            "title": "Qui non c'è botte",
-            "text": "Senza legno e con poco vetro prima dell'uscita, il vino resta viola di frutta fresca e spezie mediterranee, morbido e di media struttura."
+          "glass": {
+            "title": "Viola di frutta fresca",
+            "text": "Frutta fresca e mora, poi spezie mediterranee. Senza legno il frutto resta in primo piano; in bocca è morbido, di media struttura, con tannino levigato."
           }
         }
       },
@@ -411,16 +415,16 @@
             "text": "Quarto porta l'indicazione che copre le cinque province, non una zona stretta. La cantina è a Marzi, ma l'etichetta guarda a tutta la Calabria."
           },
           "land": {
-            "title": "Raccolta a mano",
-            "text": "Per un bianco la raccolta a mano conta: i grappoli arrivano interi e la fermentazione parte pulita. La vigna Sozze, a guyot, sta tra 450 e 500 metri."
+            "title": "Una vigna in quota",
+            "text": "La vigna Sozze sta tra 450 e 500 metri. In quota le notti rinfrescano, e il bianco tiene la nota acida che invita al sorso."
           },
           "grape": {
             "title": "Una punta di Malvasia",
-            "text": "L'IGT non obbliga a indicare l'uva in etichetta: la composizione è scelta della cantina. Qui il Pecorello fa la base e la Malvasia aggiunge fiori freschi e frutta a polpa gialla."
+            "text": "L'IGT non obbliga a indicare l'uva in etichetta: la composizione è scelta della cantina. Il Pecorello fa la base e la Malvasia, un decimo, aggiunge profumo."
           },
-          "cellar": {
-            "title": "Fermentazione controllata",
-            "text": "In acciaio nessun legno si mette tra l'uva e il bicchiere, e i fiori freschi arrivano in bottiglia senza sbavature. Resta la nota acida che invita al sorso."
+          "glass": {
+            "title": "Fiori freschi e polpa gialla",
+            "text": "Fiori freschi, poi frutta a polpa gialla e agrumi. Il colore è dorato, la bocca morbida: la nota acida rinfresca il sorso, e il vino è pronto da bere giovane."
           }
         }
       },
@@ -549,11 +553,11 @@
           },
           "grape": {
             "title": "Tre uve, nessuno Chardonnay",
-            "text": "La regola del Savuto ammette anche lo Chardonnay, fino a una certa quota. Qui non c'è: tre uve bianche calabresi, e la frutta tropicale è delicata."
+            "text": "Il Savuto bianco limita il Montonico al 40% e lo Chardonnay al 30%. Qui lo Chardonnay non c'è: tre uve bianche calabresi, Mantonico, Greco bianco e Pecorello."
           },
-          "cellar": {
-            "title": "Sale e frutta chiara",
-            "text": "Senza legno, la nota salina e la frutta tropicale restano nitide. Il vino è fresco, leggermente salino e va bevuto giovane."
+          "glass": {
+            "title": "Tropicale e salino",
+            "text": "Frutta tropicale delicata e fiori bianchi; la sapidità alta lascia il sale in bocca, la persistenza è lunga. Senza legno il frutto resta chiaro: va bevuto giovane."
           }
         }
       },
@@ -680,7 +684,11 @@
           },
           "cellar": {
             "title": "Rosa che nasce in poche ore",
-            "text": "Il colore tenue viene da poche ore di contatto con le bucce. L'acciaio tiene la rosa e la ginestra, e la fragola arriva con acidità elegante."
+            "text": "Il colore tenue viene da poche ore di contatto con le bucce: poco colore e quasi niente tannino, per un rosato leggero."
+          },
+          "glass": {
+            "title": "Fiori prima della fragola",
+            "text": "Rosa e ginestra aprono, poi fragola e spezie. L'acidità è elegante e il sorso persistente: in acciaio e senza legno il fiore resta in primo piano."
           }
         }
       },
@@ -804,16 +812,16 @@
             "text": "La cantina è a Marzi, uno dei comuni che il disciplinare nomina. Il rosso nasce in questa zona, nel Cosentino."
           },
           "land": {
-            "title": "Il guyot, a 500 metri",
-            "text": "Con il guyot ogni vite porta un tralcio lungo steso sul filo e poche gemme: meno grappoli, meglio esposti. Il risultato è un rosso concentrato ma equilibrato."
+            "title": "Un rosso di altura",
+            "text": "La vigna Sozze sta a 500 metri: la quota si sente nell'equilibrio tra concentrazione e freschezza del vino."
           },
           "grape": {
-            "title": "Frutto scuro e liquirizia",
-            "text": "Arvino e Magliocco canino danno ciliegia, frutti di bosco e liquirizia. Il tannino è medio e il finale chiude su un'amarena."
+            "title": "Due uve rosse del posto",
+            "text": "Arvino, il nome locale del Gaglioppo, e Magliocco canino. Insieme danno un rosso dal tannino medio, senza spigoli."
           },
-          "cellar": {
-            "title": "Acciaio e un poco di vetro",
-            "text": "Il tempo in acciaio e poi in bottiglia ammorbidisce un tannino che è già medio. Per questo il vino è pronto presto, anche se vuole un po' d'aria."
+          "glass": {
+            "title": "Frutto scuro e amarena",
+            "text": "Ciliegia e frutti di bosco, poi liquirizia; il finale chiude su un'amarena. È concentrato ma equilibrato, con tannino medio e levigato. Con un po' d'aria si apre meglio."
           }
         }
       },
@@ -949,11 +957,11 @@
           },
           "grape": {
             "title": "Magliocco da solo",
-            "text": "Negli altri rossi della cantina il Magliocco è parte di un taglio. Qui parla da solo: ciliegia, mora e sottobosco, con tannino contenuto."
+            "text": "Negli altri rossi della cantina il Magliocco è parte di un taglio. Qui parla da solo, e il tannino resta contenuto."
           },
-          "cellar": {
-            "title": "Non barricato",
-            "text": "Senza barrique il Magliocco resta fresco e fruttato. Il legno nasconderebbe il tannino contenuto e la rotondità del vino."
+          "glass": {
+            "title": "Fresco, fruttato, senza barrique",
+            "text": "Ciliegia e mora, poi il sottobosco: un frutto diretto. Senza barrique il tannino resta contenuto e il corpo rotondo, per un rosso da bere giovane."
           }
         }
       },
@@ -1064,11 +1072,15 @@
           },
           "grape": {
             "title": "Quando il nome è quello dell'uva",
-            "text": "Nelle tipologie varietali il Magliocco deve essere la quasi totalità. Qui lo è, e il rosato ne trae rosa, ginestra e pesca."
+            "text": "Nelle tipologie varietali il Magliocco deve essere almeno l'85%. Qui lo è del tutto: un rosato di una sola uva."
           },
           "cellar": {
             "title": "Un rosato che rinfresca",
-            "text": "Fermenta in acciaio e poi riposa in bottiglia. Il breve contatto con le bucce dà colore tenue e una lieve speziatura, per un vino rinfrescante."
+            "text": "Il breve contatto con le bucce dà un colore tenue e un tannino quasi assente: un rosato leggero e rinfrescante."
+          },
+          "glass": {
+            "title": "Rosa, pesca e una lieve spezia",
+            "text": "Rosa e ginestra, poi pesca e una leggera speziatura. Il colore è pallido, la bocca rinfrescante con acidità media e persistenza media."
           }
         }
       },
@@ -1178,17 +1190,13 @@
             "title": "Il bianco della provincia",
             "text": "Terre di Cosenza copre tutta la provincia e prevede anche il bianco. Questo Pecorello nasce a Marzi, dove ha sede la cantina."
           },
-          "land": {
-            "title": "Un bianco ad alberello",
-            "text": "Nella stessa vigna gli altri vini sono a guyot: il Pecorello è l'eccezione, ad alberello, a cespuglio basso. Raccolta a mano, tra 450 e 500 metri."
-          },
           "grape": {
             "title": "Pecorello senza compagni",
-            "text": "Quarto lo affianca a un po' di Malvasia, questo no. Per questo fiori freschi e miele arrivano senza altro profumo di mezzo."
+            "text": "Quarto lo affianca a un po' di Malvasia, questo no. Il Pecorello in purezza è qui il carattere intero: morbido e fresco insieme."
           },
-          "cellar": {
-            "title": "Il miele senza legno",
-            "text": "L'acciaio non ammorbidisce: la bocca morbida e il miele sono dell'uva, e la nota acida invitante tiene il sorso vivo."
+          "glass": {
+            "title": "Miele e freschezza",
+            "text": "Fiori freschi e miele, poi gli agrumi. La bocca è morbida, ma l'acidità alta la tiene sveglia e il miele non stanca. Senza legno la nota viene dall'uva; la persistenza è lunga."
           }
         }
       },

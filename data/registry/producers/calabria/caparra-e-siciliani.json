@@ -80,12 +80,12 @@
             "text": "Il Cirò Classico è DOCG ed è riservato al rosso: nessun bianco né rosato può portare quel nome. Solagi ne è una versione, nata nei due comuni della zona."
           },
           "grape": {
-            "title": "Tannino denso, uva sola",
-            "text": "Gaglioppo e nient'altro, uva dall'acidità viva e dal tannino fitto. Si sentono fiori appassiti e ciliegia, con una struttura piena."
+            "title": "Acidità viva, tannino fitto",
+            "text": "Il Gaglioppo è l'uva rossa di Cirò. Il Cirò Classico ne chiede almeno il 90%: Solagi è tutto Gaglioppo, con acidità viva e tannino fitto."
           },
-          "cellar": {
-            "title": "L'acciaio tiene la freschezza",
-            "text": "Senza legno, i profumi vengono dall'uva e dal tempo. L'acciaio protegge l'acidità: il vino è fresco e pulito pur con un tannino denso."
+          "glass": {
+            "title": "Fiori appassiti e ciliegia",
+            "text": "Fiori appassiti e ciliegia, poi frutta sotto spirito. L'acciaio protegge l'acidità, che tiene fresco il tannino denso: pulito, di corpo pieno, con il profumo tutto dell'uva."
           }
         }
       },
@@ -177,8 +177,12 @@
             "text": "Nel terreno argilloso-sabbioso l'argilla dà corpo e tiene l'acqua per l'estate, la sabbia alleggerisce e affina. Nel vino ritrovate entrambe: struttura piena e tannino setoso."
           },
           "grape": {
-            "title": "Un Gaglioppo già evoluto",
-            "text": "Scorza d'arancia, macchia mediterranea e spezie sono segni di un vino che ha cominciato a maturare. Il Gaglioppo in purezza può ancora crescere per qualche anno in bottiglia."
+            "title": "Un Gaglioppo che può crescere",
+            "text": "Gaglioppo in purezza, dove il Cirò Classico ne chiede il 90%. Con la sua acidità può ancora maturare in bottiglia, da cinque a dieci anni."
+          },
+          "glass": {
+            "title": "Arancia, macchia e spezie",
+            "text": "Scorza d'arancia e macchia mediterranea aprono, poi spezie e ciliegia: un naso complesso, già maturo. In bocca è fresco e sapido, e il finale è lunghissimo."
           }
         }
       },
@@ -269,11 +273,15 @@
           },
           "grape": {
             "title": "Un colore tra corallo e cerasuolo",
-            "text": "Il colore viene dalle bucce del Gaglioppo, non da una miscela di uve. È un rosato di corpo, deciso e armonico, più vicino a un rosso leggero che a un bianco."
+            "text": "Il Gaglioppo è un'uva rossa: il colore viene dalle sue bucce, non da una miscela. La DOC Cirò ne chiede almeno l'80% anche nel rosato, e qui è tutto."
           },
           "cellar": {
             "title": "Il freddo protegge i profumi",
             "text": "Le bucce restano nel mosto a bassa temperatura: il freddo difende fragola, ciliegia e rosa, che col caldo si disperderebbero. Il profumo viene prima del resto."
+          },
+          "glass": {
+            "title": "Più rosso che bianco",
+            "text": "Ciliegia, fragola e rosa. L'acidità è alta ma il corpo è pieno, quasi da rosso leggero: un rosato deciso e armonico, di media persistenza."
           }
         }
       },
@@ -355,7 +363,11 @@
           },
           "grape": {
             "title": "Un Greco con un compagno",
-            "text": "Il Greco bianco fa la base che la denominazione chiede maggioritaria; il Pecorello entra nella parte libera. Per questo Curiale non è un Greco puro, come invece è il Cirò Bianco della stessa cooperativa."
+            "text": "Il Cirò bianco chiede almeno l'80% di Greco bianco; il Pecorello entra nella parte restante. Per questo Curiale non è un Greco puro, come invece è il Cirò Bianco della stessa cooperativa."
+          },
+          "glass": {
+            "title": "Chiaro, vivace, delicato",
+            "text": "Fiori bianchi e agrumi, poi la mela: un profumo semplice e pulito. Il colore è un paglierino scarico, l'acidità vivace e la sapidità buona, in una bocca delicata."
           }
         }
       },
@@ -436,7 +448,11 @@
           },
           "grape": {
             "title": "Il nome promette l'uva",
-            "text": "Quando in etichetta c'è il nome dell'uva, la regola vuole che sia quasi tutta quella. Qui lo è del tutto: fiori, agrumi ed erbe mediterranee, con un finale minerale."
+            "text": "Quando in etichetta c'è il nome dell'uva, la regola vuole che sia almeno l'85%. Qui lo è del tutto: è il Pecorello che parla, senza compagni."
+          },
+          "glass": {
+            "title": "Luminoso e minerale",
+            "text": "Fiori e agrumi, poi erbe mediterranee. Acidità e sapidità alte, corpo medio, finale minerale e persistente: un bianco che può crescere ancora qualche anno."
           }
         }
       },
@@ -526,8 +542,12 @@
             "text": "L'IGT Calabria non indica un comune: Mastrogiurato è un taglio pensato dalla cantina, non il rosso di una vigna precisa."
           },
           "grape": {
-            "title": "Due rossi, più Greco nero",
-            "text": "Il Cirò Classico terrebbe il Greco nero a un decimo al massimo. Fuori da quel disciplinare la cantina lo spinge più in alto, e il vino è più morbido, con tannino fine e lampone."
+            "title": "Un terzo di Greco nero",
+            "text": "Il Cirò Classico terrebbe il Greco nero a un decimo al massimo. Fuori da quel disciplinare la cantina lo porta al 30%, accanto al Gaglioppo."
+          },
+          "glass": {
+            "title": "Lampone e riflessi aranciati",
+            "text": "Piccoli frutti rossi e lampone, poi una nota evoluta; il granato ha riflessi aranciati. È morbido e caldo, con tannini eleganti e affinati e un finale lungo."
           }
         }
       },
@@ -628,7 +648,11 @@
           },
           "cellar": {
             "title": "Un legno che si sente",
-            "text": "Cacao amaro e spezie da legno vengono dal rovere di Allier; sotto resta la ciliegia. È un vino da aprire con anticipo, che può maturare dieci anni e oltre."
+            "text": "Cacao amaro e spezie vengono dal rovere di Allier; sotto resta la ciliegia. Un vino da aprire con anticipo, che può maturare dieci anni e oltre."
+          },
+          "glass": {
+            "title": "Frutto maturo, poi il legno",
+            "text": "Si apre sul frutto maturo, poi il legno chiude amaro. In bocca il tannino è denso ma sapido e succoso, il corpo pieno e la persistenza lunga."
           }
         }
       },
@@ -724,8 +748,8 @@
         "opening_minutes": 30,
         "narrative": {
           "place": {
-            "title": "Un Classico che sa di pietra",
-            "text": "La zona è quella degli altri Classico della cooperativa. Qui compare però la pietra focaia, un profumo minerale accanto a ciliegia e arancia rossa."
+            "title": "Un Classico della stessa zona",
+            "text": "Vintage Edition nasce nella zona degli altri Classico della cooperativa: i comuni di Cirò e Cirò Marina, sullo Ionio."
           },
           "grape": {
             "title": "Superiore vuol dire più alcol",
@@ -733,7 +757,11 @@
           },
           "cellar": {
             "title": "Il rovere dà il tabacco",
-            "text": "Il tabacco tra i profumi e il tannino fine vengono dal rovere in cui matura. Il legno non copre la ciliegia: resta una guida, non un vestito."
+            "text": "Il tabacco viene dal rovere in cui il vino matura. Il legno non copre la ciliegia: resta una guida, non un vestito."
+          },
+          "glass": {
+            "title": "Fresco sotto il legno",
+            "text": "Pietra focaia e ciliegia, poi arancia rossa; il tabacco chiude. L'acidità alta tiene in equilibrio il corpo pieno e il tannino è fine, per un finale lungo e piacevole."
           }
         }
       },
@@ -831,11 +859,11 @@
           },
           "grape": {
             "title": "Un Gaglioppo da ossigenare",
-            "text": "Il tannino è fitto e si apre con l'aria: la scheda consiglia di dargli ossigeno prima di servirlo. Ne escono fiori e amarena, più larghi."
+            "text": "Il Gaglioppo ha un tannino fitto che si apre con l'aria: la scheda consiglia di dargli ossigeno prima di servirlo."
           },
-          "cellar": {
-            "title": "Il corpo senza botte",
-            "text": "Senza legno il rosso non perde nulla: corpo e armonia sono già nell'uva. L'acciaio lascia in primo piano amarena e fiori."
+          "glass": {
+            "title": "Fiori e amarena, senza legno",
+            "text": "Fiori e amarena, poi la ciliegia: un naso netto e semplice. Senza legno il frutto resta in primo piano; il corpo è pieno, l'acidità viva e il tannino fitto."
           }
         }
       },
@@ -932,11 +960,15 @@
           },
           "grape": {
             "title": "Il Gaglioppo, quasi senza tannino",
-            "text": "Da uva rossa a rosato: del Gaglioppo restano fragola e ciliegia, mentre il tannino quasi sparisce. Rimane un vino morbido e caldo."
+            "text": "Da uva rossa a rosato: del Gaglioppo restano fragola e ciliegia, mentre il tannino quasi sparisce."
           },
           "cellar": {
             "title": "Il colore è una scelta",
             "text": "Una breve macerazione: meno tempo sulle bucce, meno colore e meno tannino. Poi acciaio, senza legno, per tenere il tono delicato."
+          },
+          "glass": {
+            "title": "Delicato e vinoso",
+            "text": "Fragola e ciliegia con un tono vinoso, poco intensi come il colore. In bocca è morbido e caldo, di corpo medio, con un'acidità che non punge."
           }
         }
       },
@@ -1028,11 +1060,11 @@
           },
           "grape": {
             "title": "Greco, senza altre uve",
-            "text": "Il disciplinare accetterebbe fino a un quinto di altre uve. Qui non ce n'è: fiori bianchi, agrumi e mela, in una bocca leggera e secca."
+            "text": "Il Greco bianco è l'uva del Cirò bianco. Il disciplinare chiede almeno l'80% di Greco e accetta fino a un quinto di altre uve: qui non ce n'è."
           },
-          "cellar": {
-            "title": "Leggero per scelta",
-            "text": "Acciaio e niente legno: un bianco di corpo leggero e vivace, che non vuole essere aspettato ma bevuto giovane."
+          "glass": {
+            "title": "Secco e leggero",
+            "text": "Fiori bianchi, agrumi e mela: un profumo genuino. Senza legno la bocca è secca e leggera, con acidità vivace: un bianco che chiede di essere bevuto giovane e freddo."
           }
         }
       },

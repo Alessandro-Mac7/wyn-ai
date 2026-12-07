@@ -134,12 +134,16 @@
             "text": "Vigne di collina, certificate biologiche. La raccolta a mano permette di scartare in vigna ciò che non serve, e un rosso così strutturato parte da uva scelta grappolo per grappolo."
           },
           "grape": {
-            "title": "Un blend senza capofila",
-            "text": "Nessuna delle tre uve dà il nome al vino, e l'IGT non fissa le proporzioni di un taglio senza nome d'uva. Magliocco, Calabrese e Castiglione si completano, e ne esce un rosso di struttura piena."
+            "title": "Tre uve nere, nessun capofila",
+            "text": "Magliocco, Calabrese e Castiglione: nessuna dà il nome al vino e l'IGT non ne fissa le quote. Nel Cosentino il Magliocco è l'uva del rosso: la DOC Terre di Cosenza ne chiede almeno il 60%."
           },
           "cellar": {
             "title": "Il legno come secondo passo",
             "text": "Fermenta in acciaio, che tiene il frutto pulito, poi matura in parte in barrique di rovere francese: il legno aggiunge spezie e arrotonda il tannino. Il tempo in bottiglia chiude il lavoro."
+          },
+          "glass": {
+            "title": "Frutta nera, poi spezie e tabacco",
+            "text": "Mora e prugna aprono il naso, poi vaniglia, cacao e tabacco: li portano il legno e il tempo. In bocca è fitto e pieno, dal tannino serrato e dal finale lunghissimo: un rosso che chiede aria prima di darsi."
           }
         }
       },
@@ -277,11 +281,11 @@
           },
           "grape": {
             "title": "Un'uva sola, a nudo",
-            "text": "Senza altre varietà a correggerlo, il carattere è tutto del Calabrese: se lo trovate pieno e con il tannino morbido, è merito suo e di nessun altro."
+            "text": "Il Calabrese è un'uva nera di corpo pieno e tannino morbido. Qui è l'unica nel vino, senza altre a correggerla: per portarne il nome l'IGT Calabria ne chiede almeno l'85%."
           },
-          "cellar": {
-            "title": "Cosa fa l'acciaio al Calabrese",
-            "text": "L'acciaio non cede nulla e non toglie nulla: il vino resta quello che l'uva ha dato in vigna, con il frutto davanti. Un breve riposo in bottiglia lo assesta prima del tavolo."
+          "glass": {
+            "title": "Pieno, con il tannino gentile",
+            "text": "Prima il ribes nero e la ciliegia, con un'ombra di viola. Senza legno il frutto resta davanti a tutto: bocca piena e calda, tannino morbido, un rosso che accompagna la carne senza irrigidirsi."
           }
         }
       },
@@ -408,11 +412,11 @@
           },
           "grape": {
             "title": "Magliocco senza compagni",
-            "text": "Per scrivere il nome dell'uva l'IGT Calabria ne chiede l'85% e basta. L'azienda non si ferma a quella soglia: nel bicchiere c'è solo Magliocco, e il tannino dolce è il suo."
+            "text": "Il Magliocco è un'uva nera dal frutto scuro e dal tannino dolce. Per portarne il nome l'IGT Calabria ne chiede l'85%: l'azienda va oltre la soglia e nel bicchiere c'è solo lui."
           },
-          "cellar": {
-            "title": "Tre mesi per assestarsi",
-            "text": "Nessun legno: il tannino dolce del Magliocco arriva tal quale, senza note tostate sopra. Il tempo che il vino passa in bottiglia serve ad armonizzarlo prima di servirlo."
+          "glass": {
+            "title": "Piccoli frutti e tannino dolce",
+            "text": "Mirtillo, amarena e sottobosco, in un rosso caldo e avvolgente. Senza legno il tannino arriva levigato e dolce, senza spigoli, e il finale resta a lungo in bocca."
           }
         }
       },
@@ -537,9 +541,9 @@
             "title": "Uva nera, vino rosa",
             "text": "Il Magliocco dolce è un'uva a bacca scura: il colore viene tutto dalla buccia, non da aggiunte. Intero, senza altre uve, dà un rosato di tinta decisa."
           },
-          "cellar": {
-            "title": "Acciaio e bottiglia, niente legno",
-            "text": "Senza legno il rosato conserva la sapidità e il frutto fresco, che sono la sua ragione d'essere. Il riposo in bottiglia gli dà il tempo di tenere insieme le sue parti."
+          "glass": {
+            "title": "Fragolina, sale e un'ombra dolce",
+            "text": "Ciliegia e fragolina di bosco al naso, poi la bocca cambia passo: sapida, quasi minerale, con un finale lungo e un lieve richiamo dolce di frutto. Il colore è un rosa deciso, il sorso fresco."
           }
         }
       },
@@ -663,9 +667,9 @@
             "title": "Aromatica di nome e di fatto",
             "text": "La Malvasia aromatica porta i profumi già con sé: fiori e frutta vengono dall'uva, non dal legno né dalla cantina. In un vino così, tutto il lavoro è non coprirli."
           },
-          "cellar": {
-            "title": "Chiaro perché senza legno",
-            "text": "Acciaio e niente legno: il colore resta paglierino chiaro e i profumi non vengono mascherati. Tre mesi di bottiglia lo rendono pronto da bere subito."
+          "glass": {
+            "title": "Fiori bianchi e un sorso salato",
+            "text": "Frutta matura e fiori bianchi, intensi perché l'uva è aromatica. Poi un sorso asciutto, fresco e sapido, con una nota minerale che pulisce la bocca. Senza legno il colore resta chiaro e i profumi netti."
           }
         }
       },
@@ -789,9 +793,9 @@
             "title": "Montonico, senza maschere",
             "text": "Montonico in purezza: la sua acidità e la bocca minerale sono tutte sue, senza altre uve a smussarle. Nel bianco di Savuto, sempre in Cosentino, può arrivare fino al 40%."
           },
-          "cellar": {
-            "title": "L'acciaio lascia intatta l'acidità",
-            "text": "Il vino non incontra legno né ossigeno extra: l'acidità del Montonico resta intera e la bocca minerale non viene coperta. Per questo morbidezza e freschezza stanno insieme."
+          "glass": {
+            "title": "Esotico al naso, minerale in bocca",
+            "text": "Fiori bianchi e frutta esotica, poi un sorso morbido che l'acidità tiene sveglio, con una bocca minerale. Il Montonico qui è insieme rotondo e fresco, e il finale è lungo."
           }
         }
       },
