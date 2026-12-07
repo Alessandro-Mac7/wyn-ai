@@ -1,0 +1,198 @@
+{
+  "producer": {
+    "name": "'A Vita",
+    "slug": "a-vita",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://www.avitavini.it"
+  },
+  "producer_sources": {
+    "province": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf",
+    "municipality": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf",
+    "website": "https://www.avitavini.it/category/scheda-vino/"
+  },
+  "labels": [
+    {
+      "name": "Leukò",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        { "name": "Greco Bianco", "percent": 70 },
+        { "name": "Gaglioppo", "percent": 30 }
+      ],
+      "soil": ["argilloso-calcareo"],
+      "vine_age_years": 22,
+      "aging_vessels": ["acciaio"],
+      "oak": "none",
+      "malolactic": "full",
+      "yeast": "indigenous",
+      "sources": {
+        "grape_varieties": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/11/Leuk%C3%B2-2024-A5.pdf" },
+        "soil": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/11/Leuk%C3%B2-2024-A5.pdf" },
+        "vine_age_years": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/11/Leuk%C3%B2-2024-A5.pdf" },
+        "aging_vessels": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/11/Leuk%C3%B2-2024-A5.pdf" },
+        "oak": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/11/Leuk%C3%B2-2024-A5.pdf" },
+        "malolactic": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/11/Leuk%C3%B2-2024-A5.pdf" },
+        "yeast": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/11/Leuk%C3%B2-2024-A5.pdf" }
+      },
+      "profile": {
+        "color": "straw", "color_intensity": 2,
+        "aroma_intensity": 3, "aroma_complexity": 3, "aroma_quality": 3,
+        "sweetness": 1, "alcohol": 2, "softness": 2, "acidity": 3, "tannin": 1,
+        "sapidity": 4, "body": 3, "flavor_intensity": 3, "persistence": 3, "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3, "balance_leaning": "none", "aging_potential": "y3_5",
+        "tasting_notes": "Bianco fresco e sapido, con frutta a polpa bianca e agrumi e una nota salmastra mediterranea. Corpo medio, finale pulito.",
+        "serving_temp_min": 8, "serving_temp_max": 10, "glass_type": "white",
+        "opening": "none",
+        "meal_stages": ["aperitif", "starter"]
+      },
+      "aromas": [
+        { "family": "citrus", "origin": "primary", "descriptor": "scorza di limone" },
+        { "family": "orchard_fruit", "origin": "primary", "descriptor": "mela" },
+        { "family": "floral", "origin": "primary", "descriptor": "fiori bianchi" },
+        { "family": "mineral", "origin": "primary", "descriptor": "salmastro" },
+        { "family": "yeast_bakery", "origin": "secondary", "descriptor": "crosta di pane" }
+      ],
+      "vintages": [{ "year": 2024, "abv": 11.5, "bottles_produced": 6900, "drink_from": 2025, "drink_until": 2028 }]
+    },
+    {
+      "name": "'A Vita Rosato",
+      "wine_type": "rose",
+      "denomination": "calabria",
+      "grape_varieties": [{ "name": "Gaglioppo", "percent": 100 }],
+      "soil": ["argilloso-calcareo"],
+      "vine_age_years": 22,
+      "aging_vessels": ["acciaio"],
+      "oak": "none",
+      "malolactic": "full",
+      "yeast": "indigenous",
+      "sources": {
+        "denomination": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Rosato-2024-A5.pdf" },
+        "grape_varieties": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Rosato-2024-A5.pdf" },
+        "soil": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Rosato-2024-A5.pdf" },
+        "vine_age_years": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Rosato-2024-A5.pdf" },
+        "aging_vessels": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Rosato-2024-A5.pdf" },
+        "oak": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Rosato-2024-A5.pdf" },
+        "malolactic": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Rosato-2024-A5.pdf" },
+        "yeast": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Rosato-2024-A5.pdf" }
+      },
+      "profile": {
+        "color": "cherry_rose", "color_intensity": 2,
+        "aroma_intensity": 3, "aroma_complexity": 3, "aroma_quality": 3,
+        "sweetness": 1, "alcohol": 3, "softness": 2, "acidity": 4, "tannin": 1,
+        "sapidity": 4, "body": 3, "flavor_intensity": 3, "persistence": 3, "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3, "balance_leaning": "none", "aging_potential": "drink_now",
+        "tasting_notes": "Rosato sapido e fruttato, con fragola e agrumi e un finale salmastro. Struttura più piena di un rosato leggero, adatto a tutto pasto.",
+        "serving_temp_min": 9, "serving_temp_max": 11, "glass_type": "white",
+        "opening": "none",
+        "meal_stages": ["aperitif", "starter", "first"]
+      },
+      "aromas": [
+        { "family": "red_fruit", "origin": "primary", "descriptor": "fragola" },
+        { "family": "red_fruit", "origin": "primary", "descriptor": "ciliegia" },
+        { "family": "citrus", "origin": "primary", "descriptor": "pompelmo rosa" },
+        { "family": "floral", "origin": "primary", "descriptor": "rosa" },
+        { "family": "mineral", "origin": "primary", "descriptor": "salmastro" }
+      ],
+      "vintages": [{ "year": 2024, "abv": 13.4, "bottles_produced": 7500, "drink_from": 2025, "drink_until": 2027 }]
+    },
+    {
+      "name": "il Rosso",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        { "name": "Gaglioppo", "percent": 92 },
+        { "name": "Magliocco", "percent": 8 }
+      ],
+      "soil": ["argille marnose"],
+      "altitude_min_m": 0,
+      "altitude_max_m": 100,
+      "aging_vessels": ["acciaio"],
+      "oak": "none",
+      "yeast": "indigenous",
+      "sources": {
+        "denomination": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-ilRossoIGP-2023-A5.pdf" },
+        "grape_varieties": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-ilRossoIGP-2023-A5.pdf" },
+        "soil": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-ilRossoIGP-2023-A5.pdf" },
+        "altitude_min_m": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-ilRossoIGP-2023-A5.pdf" },
+        "altitude_max_m": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-ilRossoIGP-2023-A5.pdf" },
+        "aging_vessels": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-ilRossoIGP-2023-A5.pdf" },
+        "oak": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-ilRossoIGP-2023-A5.pdf" },
+        "yeast": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-ilRossoIGP-2023-A5.pdf" }
+      },
+      "profile": {
+        "color": "ruby", "color_intensity": 3,
+        "aroma_intensity": 3, "aroma_complexity": 3, "aroma_quality": 3,
+        "sweetness": 1, "alcohol": 4, "softness": 2, "acidity": 4, "tannin": 3,
+        "sapidity": 3, "body": 3, "flavor_intensity": 3, "persistence": 3, "flavor_quality": 3,
+        "tannin_quality": "polished", "effervescence": "still",
+        "balance": 3, "balance_leaning": "none", "aging_potential": "y3_5",
+        "tasting_notes": "Rosso sottile e fruttato, con ciliegia e amarena e una buona sapidità. Tannino contenuto, beva scorrevole.",
+        "serving_temp_min": 14, "serving_temp_max": 16, "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": ["first", "main"]
+      },
+      "aromas": [
+        { "family": "red_fruit", "origin": "primary", "descriptor": "ciliegia" },
+        { "family": "black_fruit", "origin": "primary", "descriptor": "amarena" },
+        { "family": "floral", "origin": "primary", "descriptor": "viola" },
+        { "family": "herbal_balsamic", "origin": "primary", "descriptor": "erbe mediterranee" },
+        { "family": "mineral", "origin": "primary", "descriptor": "salmastro" }
+      ],
+      "vintages": [{ "year": 2023, "abv": 13.7, "bottles_produced": 6850, "drink_from": 2025, "drink_until": 2029 }]
+    },
+    {
+      "name": "il Cirò di 'A Vita Riserva",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "mentions": ["classico", "superiore", "riserva"],
+      "grape_varieties": [{ "name": "Gaglioppo" }],
+      "soil": ["argille marnose"],
+      "altitude_min_m": 50,
+      "altitude_max_m": 100,
+      "vine_age_years": 50,
+      "yield_q_ha": 50,
+      "aging_months": 12,
+      "aging_vessels": ["botte di rovere da 2000 litri"],
+      "oak": "large_cask",
+      "yeast": "indigenous",
+      "sources": {
+        "denomination": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf" },
+        "mentions": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf" },
+        "grape_varieties": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf" },
+        "soil": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf" },
+        "altitude_min_m": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf" },
+        "altitude_max_m": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf" },
+        "vine_age_years": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf" },
+        "yield_q_ha": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf" },
+        "aging_months": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf" },
+        "aging_vessels": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf" },
+        "oak": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf" },
+        "yeast": { "type": "producer_sheet", "url": "https://www.avitavini.it/wp-content/uploads/2016/07/Scheda-Riserva-2020-A5.pdf" }
+      },
+      "profile": {
+        "color": "ruby", "color_intensity": 4,
+        "aroma_intensity": 4, "aroma_complexity": 4, "aroma_quality": 4,
+        "sweetness": 1, "alcohol": 4, "softness": 3, "acidity": 3, "tannin": 4,
+        "sapidity": 3, "body": 4, "flavor_intensity": 4, "persistence": 4, "flavor_quality": 4,
+        "tannin_quality": "dense", "effervescence": "still",
+        "balance": 3, "balance_leaning": "hardness", "aging_potential": "y5_10",
+        "tasting_notes": "Cirò di carattere, con frutta rossa e nera, note di sottobosco e cuoio dal lungo affinamento. Tannino fitto e finale persistente.",
+        "serving_temp_min": 16, "serving_temp_max": 18, "glass_type": "large_red",
+        "opening": "open_ahead", "opening_minutes": 30,
+        "meal_stages": ["main"]
+      },
+      "aromas": [
+        { "family": "red_fruit", "origin": "primary", "descriptor": "ciliegia" },
+        { "family": "black_fruit", "origin": "primary", "descriptor": "amarena" },
+        { "family": "floral", "origin": "primary", "descriptor": "viola" },
+        { "family": "herbal_balsamic", "origin": "primary", "descriptor": "erbe aromatiche" },
+        { "family": "tobacco_leather", "origin": "tertiary", "descriptor": "cuoio" },
+        { "family": "earthy", "origin": "tertiary", "descriptor": "sottobosco" }
+      ],
+      "vintages": [{ "year": 2020, "abv": 14.5, "bottles_produced": 2600, "drink_from": 2025, "drink_until": 2033 }]
+    }
+  ]
+}

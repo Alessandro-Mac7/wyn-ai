@@ -1,0 +1,1203 @@
+{
+  "producer": {
+    "name": "Baroni Capoano",
+    "slug": "baroni-capoano",
+    "province": "KR",
+    "municipality": "Cirò Marina",
+    "website": "https://www.capoano.it",
+    "producer_type": "estate",
+    "history": "Azienda di famiglia nella contrada Ceramidio, sulle colline sopra Cirò Marina, attorno a un antico palazzo dei Baroni Capoano. Dal 1997 il dottor Raffaele Capoano imbottiglia il vino della tenuta; dal 2005 la guida il figlio Massimiliano."
+  },
+  "producer_sources": {
+    "province": "https://www.capoano.it/contatti-tenuta-dei-baroni-capoano/",
+    "municipality": "https://www.capoano.it/contatti-tenuta-dei-baroni-capoano/",
+    "website": "https://www.capoano.it",
+    "producer_type": "https://www.capoano.it/azienda-tenuta-dei-baroni-capoano/",
+    "history": "https://www.capoano.it/wp-content/uploads/2022/10/catalogo-nuovo-prodotti.pdf"
+  },
+  "labels": [
+    {
+      "name": "Torre Aragonese Rosso",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Greco nero"
+        },
+        {
+          "name": "Magliocco"
+        },
+        {
+          "name": "Gaglioppo"
+        }
+      ],
+      "fermentation_vessels": [
+        "acciaio termocondizionato"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "sources": {
+        "denomination": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-i-g-p-calabria-rosso/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-i-g-p-calabria-rosso/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-i-g-p-calabria-rosso/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-i-g-p-calabria-rosso/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-i-g-p-calabria-rosso/"
+        }
+      },
+      "profile": {
+        "color": "purple",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 2,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "tannin_quality": "dense",
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "hardness",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosso giovane e succoso, con frutto rosso fresco e un tannino ben presente. Morbido ma senza troppa complessità: da tavola, per arrosti e formaggi.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "none",
+        "meal_stages": [
+          "main",
+          "cheese"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ribes"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "prugna"
+        }
+      ]
+    },
+    {
+      "name": "Ceramidio",
+      "wine_type": "red",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Cabernet Sauvignon",
+          "percent": 25
+        },
+        {
+          "name": "Gaglioppo",
+          "percent": 25
+        },
+        {
+          "name": "Syrah",
+          "percent": 25
+        },
+        {
+          "name": "Merlot",
+          "percent": 25
+        }
+      ],
+      "fermentation_vessels": [
+        "fermentini termocondizionati"
+      ],
+      "aging_vessels": [
+        "barrique di rovere francese di secondo e terzo passaggio"
+      ],
+      "aging_months": 12,
+      "oak": "barrique",
+      "sources": {
+        "denomination": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/aeternum/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/aeternum/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/aeternum/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/aeternum/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/aeternum/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/aeternum/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 2,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "tannin_quality": "polished",
+        "effervescence": "still",
+        "balance": 2,
+        "balance_leaning": "softness",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Rosso pieno, asciutto e robusto, con frutto nero maturo e spezie dolci dal legno usato. Tannino maturo e corpo ricco, adatto a carni e cucina contadina.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "opening_minutes": 30,
+        "meal_stages": [
+          "main",
+          "cheese"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "mora"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe nero"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        },
+        {
+          "family": "toasted",
+          "origin": "secondary",
+          "descriptor": "cacao"
+        }
+      ]
+    },
+    {
+      "name": "Neruda",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "mentions": [
+        "classico",
+        "superiore"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 90
+        },
+        {
+          "name": "Merlot",
+          "percent": 10
+        }
+      ],
+      "sources": {
+        "denomination": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/neruda/"
+        },
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/neruda/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/neruda/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 4,
+        "tannin_quality": "dense",
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo di buon corpo, secco e persistente, con profumo vinoso e frutto rosso maturo. Tannino fitto, adatto a primi elaborati, arrosti e cacciagione.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "opening_minutes": 30,
+        "meal_stages": [
+          "first",
+          "main",
+          "cheese"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "viola"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        }
+      ]
+    },
+    {
+      "name": "Don Raffaele",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "mentions": [
+        "classico",
+        "superiore",
+        "riserva"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "botti di acciaio"
+      ],
+      "aging_months": 36,
+      "oak": "none",
+      "sources": {
+        "denomination": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/don-raffaele/"
+        },
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/don-raffaele/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/don-raffaele/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/don-raffaele/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/don-raffaele/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/don-raffaele/"
+        }
+      },
+      "profile": {
+        "color": "garnet",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 4,
+        "aroma_quality": 4,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 5,
+        "flavor_intensity": 4,
+        "persistence": 5,
+        "flavor_quality": 4,
+        "tannin_quality": "polished",
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y10_plus",
+        "tasting_notes": "Gaglioppo in purezza, a lungo affinato in acciaio: corposo, morbido e molto persistente. Frutto maturo e note evolute di tabacco e sottobosco.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "aerate",
+        "opening_minutes": 30,
+        "meal_stages": [
+          "first",
+          "main",
+          "cheese"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "amarena"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "liquirizia"
+        },
+        {
+          "family": "cooked_fruit",
+          "origin": "tertiary",
+          "descriptor": "prugna cotta"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        },
+        {
+          "family": "earthy",
+          "origin": "tertiary",
+          "descriptor": "sottobosco"
+        }
+      ]
+    },
+    {
+      "name": "Torre Aragonese Rosso Classico Riserva",
+      "wine_type": "red",
+      "denomination": "ciro",
+      "mentions": [
+        "classico",
+        "riserva"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "aging_vessels": [
+        "acciaio",
+        "barrique"
+      ],
+      "aging_months": 24,
+      "sources": {
+        "denomination": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-rosso-classico-riserva-d-o-p/"
+        },
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-rosso-classico-riserva-d-o-p/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-rosso-classico-riserva-d-o-p/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-rosso-classico-riserva-d-o-p/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-rosso-classico-riserva-d-o-p/"
+        }
+      },
+      "profile": {
+        "color": "ruby",
+        "color_intensity": 4,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 4,
+        "softness": 4,
+        "acidity": 3,
+        "tannin": 4,
+        "sapidity": 3,
+        "body": 4,
+        "flavor_intensity": 4,
+        "persistence": 4,
+        "flavor_quality": 3,
+        "tannin_quality": "dense",
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y5_10",
+        "tasting_notes": "Gaglioppo robusto e avvolgente, con profumo speziato intenso e riflessi granata. Adatto ad arrosti, cacciagione e formaggi stagionati.",
+        "serving_temp_min": 16,
+        "serving_temp_max": 18,
+        "glass_type": "large_red",
+        "opening": "open_ahead",
+        "opening_minutes": 30,
+        "meal_stages": [
+          "main",
+          "cheese"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "ciliegia"
+        },
+        {
+          "family": "varietal_spice",
+          "origin": "primary",
+          "descriptor": "pepe nero"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "chiodo di garofano"
+        },
+        {
+          "family": "tobacco_leather",
+          "origin": "tertiary",
+          "descriptor": "tabacco"
+        }
+      ]
+    },
+    {
+      "name": "Oneiro Pecorello",
+      "wine_type": "white",
+      "denomination": "calabria",
+      "grape_varieties": [
+        {
+          "name": "Pecorello",
+          "percent": 100
+        }
+      ],
+      "fermentation_vessels": [
+        "acciaio termocondizionato"
+      ],
+      "sources": {
+        "denomination": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/oneiro/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/oneiro/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/oneiro/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 4,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Bianco fresco e profumato, con frutta gialla matura e fiori di macchia mediterranea. Adatto a piatti di pesce.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "pesca matura"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori di macchia mediterranea"
+        },
+        {
+          "family": "herbal_balsamic",
+          "origin": "primary",
+          "descriptor": "erbe di macchia"
+        }
+      ]
+    },
+    {
+      "name": "Arumar Bianco",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 100
+        }
+      ],
+      "fermentation_vessels": [
+        "acciaio termocondizionato"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "harvest": "manual",
+      "sources": {
+        "denomination": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/arumar-ciro-d-o-p-bianco/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/arumar-ciro-d-o-p-bianco/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/arumar-ciro-d-o-p-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/arumar-ciro-d-o-p-bianco/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/arumar-ciro-d-o-p-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/arumar-ciro-d-o-p-bianco/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 2,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "hardness",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco secco e fresco, con frutta gialla e note di agrumi, di buona persistenza. Da piatti di pesce e verdure.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "frutta gialla"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        }
+      ]
+    },
+    {
+      "name": "Arumar Rosato",
+      "wine_type": "rose",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Gaglioppo",
+          "percent": 100
+        }
+      ],
+      "fermentation_vessels": [
+        "acciaio termocondizionato"
+      ],
+      "harvest": "manual",
+      "sources": {
+        "denomination": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/arumar-ciro-d-o-p-rosato/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/arumar-ciro-d-o-p-rosato/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/arumar-ciro-d-o-p-rosato/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/arumar-ciro-d-o-p-rosato/"
+        }
+      },
+      "profile": {
+        "color": "cherry_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 2,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 4,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "hardness",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato fresco, sapido e minerale, con frutti di bosco e lampone. Adatto a carni bianche e pesce.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "lampone"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragolina"
+        },
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "sapidità minerale"
+        }
+      ]
+    },
+    {
+      "name": "Torre Aragonese Bianco",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 100
+        }
+      ],
+      "fermentation_vessels": [
+        "acciaio termocondizionato"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "harvest": "manual",
+      "sources": {
+        "denomination": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-ciro-d-o-p-bianco/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-ciro-d-o-p-bianco/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-ciro-d-o-p-bianco/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-ciro-d-o-p-bianco/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-ciro-d-o-p-bianco/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-ciro-d-o-p-bianco/"
+        }
+      },
+      "profile": {
+        "color": "greenish",
+        "color_intensity": 1,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco leggero, fresco e morbido, con delicate note floreali e un cenno di mandorla. Ideale all'aperitivo, anche su antipasti e primi.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "dried_fruit_nuts",
+          "origin": "primary",
+          "descriptor": "mandorla"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "cedro"
+        }
+      ]
+    },
+    {
+      "name": "Torre Aragonese Rosato",
+      "wine_type": "rose",
+      "denomination": "ciro",
+      "fermentation_vessels": [
+        "acciaio termocondizionato"
+      ],
+      "aging_vessels": [
+        "acciaio"
+      ],
+      "oak": "none",
+      "harvest": "manual",
+      "sources": {
+        "denomination": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-ciro-d-o-p-rosato/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-ciro-d-o-p-rosato/"
+        },
+        "aging_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-ciro-d-o-p-rosato/"
+        },
+        "oak": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-ciro-d-o-p-rosato/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/torre-aragonese-ciro-d-o-p-rosato/"
+        }
+      },
+      "profile": {
+        "color": "pale_rose",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 2,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "hardness",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Rosato fresco, con frutti di bosco al naso e una piacevole vena di agrumi. Adatto ad antipasti e primi di mare.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "first"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "black_fruit",
+          "origin": "primary",
+          "descriptor": "frutti di bosco"
+        },
+        {
+          "family": "red_fruit",
+          "origin": "primary",
+          "descriptor": "fragolina"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        }
+      ]
+    },
+    {
+      "name": "Cirò Bianco Classico",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "mentions": [
+        "classico"
+      ],
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 100
+        }
+      ],
+      "sources": {
+        "denomination": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/ciro-bianco-classico/"
+        },
+        "mentions": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/ciro-bianco-classico/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/ciro-bianco-classico/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 2,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 2,
+        "softness": 2,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 2,
+        "flavor_intensity": 3,
+        "persistence": 2,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco secco, fresco e delicato, di sapore caratteristico. Si abbina a carni bianche e piatti di pesce.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "aperitif",
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "mela"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "limone"
+        }
+      ]
+    },
+    {
+      "name": "Antea",
+      "wine_type": "white",
+      "denomination": "ciro",
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 80
+        },
+        {
+          "name": "Mantonico",
+          "percent": 20
+        }
+      ],
+      "fermentation_vessels": [
+        "acciaio a temperatura controllata"
+      ],
+      "harvest": "manual",
+      "sources": {
+        "denomination": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/antea/"
+        },
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/antea/"
+        },
+        "fermentation_vessels": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/antea/"
+        },
+        "harvest": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/antea/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 2,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 4,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "drink_now",
+        "tasting_notes": "Bianco di fragranza delicata e intensità armonica, giallo paglierino. Adatto a pesce, frutti di mare e crostacei.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "cedro"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "fiori bianchi"
+        },
+        {
+          "family": "orchard_fruit",
+          "origin": "primary",
+          "descriptor": "pera"
+        },
+        {
+          "family": "mineral",
+          "origin": "primary",
+          "descriptor": "salmastro"
+        }
+      ]
+    },
+    {
+      "name": "Pian dei Saraceni Bianco Barrique",
+      "wine_type": "white",
+      "denomination": null,
+      "grape_varieties": [
+        {
+          "name": "Greco bianco",
+          "percent": 100
+        }
+      ],
+      "aging_months": 6,
+      "sources": {
+        "grape_varieties": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/pian-dei-saraceni-bianco-barrique/"
+        },
+        "aging_months": {
+          "type": "producer_sheet",
+          "url": "https://www.capoano.it/prodotto/pian-dei-saraceni-bianco-barrique/"
+        }
+      },
+      "profile": {
+        "color": "straw",
+        "color_intensity": 3,
+        "aroma_intensity": 3,
+        "aroma_complexity": 3,
+        "aroma_quality": 3,
+        "sweetness": 1,
+        "alcohol": 3,
+        "softness": 3,
+        "acidity": 3,
+        "tannin": 1,
+        "sapidity": 3,
+        "body": 3,
+        "flavor_intensity": 3,
+        "persistence": 3,
+        "flavor_quality": 3,
+        "effervescence": "still",
+        "balance": 3,
+        "balance_leaning": "none",
+        "aging_potential": "y3_5",
+        "tasting_notes": "Greco bianco affinato sei mesi in legno: fiori di pesco e ginestra, sapore fresco con nota di agrumi. Adatto a crudo di mare e polpo alla brace.",
+        "serving_temp_min": 8,
+        "serving_temp_max": 10,
+        "glass_type": "white",
+        "opening": "none",
+        "meal_stages": [
+          "starter",
+          "main"
+        ]
+      },
+      "aromas": [
+        {
+          "family": "stone_fruit",
+          "origin": "primary",
+          "descriptor": "fiori di pesco"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "ginestra"
+        },
+        {
+          "family": "floral",
+          "origin": "primary",
+          "descriptor": "glicine"
+        },
+        {
+          "family": "citrus",
+          "origin": "primary",
+          "descriptor": "agrumi"
+        },
+        {
+          "family": "oak_sweet_spice",
+          "origin": "secondary",
+          "descriptor": "vaniglia"
+        }
+      ]
+    }
+  ]
+}
