@@ -140,7 +140,7 @@
 .wyn-giant {
   position: absolute;
   /* It stands high at lunch and comes down with the evening. */
-  top: calc(1rem + var(--sky, 1) * 3.5rem);
+  top: calc(-1.5rem + var(--sky, 1) * 2.5rem);
   right: -38vw;
   width: min(92vw, 30rem);
   aspect-ratio: 1;
@@ -250,22 +250,54 @@
   to { transform: translateX(-50%); }
 }
 
-/* ---------- The welcome: the venue's name is written by pen and underlined ---------- */
+/* ---------- The welcome: the first pour. Wine comes down, rises with the greeting on it, and the venue signs inside ---------- */
+.wyn-stream {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 6px;
+  margin-left: -3px;
+  background: hsl(var(--wyn-rosso));
+  transform-origin: top;
+  animation: wyn-stream 2.3s cubic-bezier(.4, 0, .6, 1) .2s both;
+}
+@keyframes wyn-stream {
+  from { transform: scaleY(0); }
+  18%, 72% { transform: scaleY(1); }
+  to { transform: translateY(100%); }
+}
+.wyn-rise { animation: wyn-rise 1.6s cubic-bezier(.3, .6, .3, 1) .5s both; }
+@keyframes wyn-rise {
+  from { transform: translateY(100%); }
+}
+.wyn-bob { margin-bottom: .35rem; animation: wyn-bob 3.2s ease-in-out 2.1s infinite; }
+@keyframes wyn-bob {
+  50% { transform: translateY(5px) rotate(-.6deg); }
+}
+/* The wine fills the bottom of the screen, edge to edge. */
+.wyn-glass {
+  position: relative;
+  margin: 0 -1.5rem -2rem;
+  padding: 1rem 1.5rem 2rem;
+  background: hsl(var(--wyn-rosso));
+}
+.wyn-glass__surface { position: absolute; left: 0; right: 0; top: -11px; height: 12px; }
 .wyn-sign { position: relative; display: inline-block; padding-bottom: .5rem; }
 .wyn-sign__name {
   display: inline-block;
   clip-path: inset(0 100% 0 0);
-  animation: wyn-write 1.1s cubic-bezier(.5, 0, .3, 1) 1.2s forwards;
+  animation: wyn-write 1.1s cubic-bezier(.5, 0, .3, 1) 2.1s forwards;
 }
 .wyn-sign__line { position: absolute; left: 0; bottom: 0; width: 100%; height: .75rem; overflow: visible; }
 .wyn-sign__line path {
   fill: none;
-  stroke: hsl(var(--wyn-rosso));
+  stroke: hsl(var(--wyn-cerasuolo));
   stroke-width: 2.5;
   stroke-linecap: round;
   stroke-dasharray: 1;
   stroke-dashoffset: 1;
-  animation: wyn-pen-draw .6s cubic-bezier(.4, 0, .2, 1) 2.2s forwards;
+  animation: wyn-pen-draw .6s cubic-bezier(.4, 0, .2, 1) 3.1s forwards;
 }
 @keyframes wyn-write {
   to { clip-path: inset(0 -5% 0 0); }
@@ -460,6 +492,8 @@ html:has(.wyn-carta) { transition: background-color .9s ease; }
   .wyn-how__words { animation: none; background-size: 100% 1px; }
   .wyn-pour__wave { animation: none; }
   .wyn-pour__level { transition: none; }
+  .wyn-stream { display: none; }
+  .wyn-rise, .wyn-bob { animation: none; }
   .wyn-sign__name { animation: none; clip-path: none; }
   .wyn-sign__line path { animation: none; stroke-dashoffset: 0; }
   .wyn-drop, .wyn-splash { display: none; }

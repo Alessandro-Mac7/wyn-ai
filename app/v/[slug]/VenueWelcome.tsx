@@ -7,6 +7,7 @@ import { motion } from 'framer-motion'
 import { WynLogo, WynRing, type RingState } from '@/components/brand'
 import { Button } from '@/components/ui/button'
 import { homeRevealVariants } from '@/lib/motion'
+import { WineSurface } from '@/components/ui/WineSurface'
 import { cn } from '@/lib/utils'
 
 interface VenueWelcomeProps {
@@ -17,8 +18,8 @@ interface VenueWelcomeProps {
   sky: number
 }
 
-/** How long the ring takes to roll in, and to swallow the screen on the way out. */
-const ENTER_S = 1.3
+/** When the wine has finished rising, in seconds: what is written in it starts then. Matches `.wyn-rise` in brand.css. */
+const POUR_S = 2.1
 const LEAVE_MS = 650
 const HELLO_MS = 1400
 
@@ -70,34 +71,37 @@ export function VenueWelcome({ slug, venueName, greeting, sky }: VenueWelcomePro
         <WynRing state={ring} tone="rose" className="h-full w-full" />
       </button>
 
-      <motion.div
-        className="relative z-10 mt-auto max-w-sm"
-        initial="hidden"
-        animate={leaving ? 'hidden' : 'visible'}
-      >
-        <motion.h1 variants={homeRevealVariants} custom={ENTER_S - 0.4} className="font-display text-7xl leading-[0.9]">
-          {greeting}.
-        </motion.h1>
-        {/* The venue signs the greeting: its name is written by pen and underlined. */}
-        <p className="wyn-sign mt-1 font-display text-4xl italic leading-tight text-wine-light">
-          <span className="wyn-sign__name">da {venueName}</span>
-          <svg className="wyn-sign__line" viewBox="0 0 240 12" preserveAspectRatio="none" aria-hidden>
-            <path pathLength={1} d="M3 8C60 2 140 11 237 4" />
-          </svg>
-        </p>
-        <motion.p variants={homeRevealVariants} custom={ENTER_S + 0.9} className="mt-5 text-lg text-foreground/85">
-          Dimmi cosa mangi: scelgo tre bottiglie dalla carta.
-        </motion.p>
-        <motion.div variants={homeRevealVariants} custom={ENTER_S + 1.1} className="mt-7">
-          <Button
-            onClick={start}
-            onPointerEnter={() => ring === 'idle' && setRing('listening')}
-            onPointerLeave={() => ring === 'listening' && setRing('idle')}
-            className="h-14 rounded-full bg-foreground px-8 text-base text-background hover:bg-foreground/90"
-          >
-            Scegliamo il vino
-          </Button>
-        </motion.div>
+      {/* The first pour: wine comes down, rises, and carries the greeting on its surface. */}
+      <span aria-hidden className="wyn-stream" />
+      <motion.div className="wyn-rise relative z-10 mt-auto" initial={false} animate={{ opacity: leaving ? 0 : 1 }}>
+        <h1 className="wyn-bob font-display text-7xl leading-[0.9]">{greeting}.</h1>
+        <div className="wyn-glass">
+          <div aria-hidden className="wyn-glass__surface wyn-pour">
+            <WineSurface />
+          </div>
+          <motion.div className="max-w-sm" initial="hidden" animate="visible">
+            {/* The venue signs the greeting: its name is written by pen and underlined. */}
+            <p className="wyn-sign font-display text-4xl italic leading-tight">
+              <span className="wyn-sign__name">da {venueName}</span>
+              <svg className="wyn-sign__line" viewBox="0 0 240 12" preserveAspectRatio="none" aria-hidden>
+                <path pathLength={1} d="M3 8C60 2 140 11 237 4" />
+              </svg>
+            </p>
+            <motion.p variants={homeRevealVariants} custom={POUR_S + 0.7} className="mt-4 text-lg">
+              Dimmi cosa mangi: scelgo tre bottiglie dalla carta.
+            </motion.p>
+            <motion.div variants={homeRevealVariants} custom={POUR_S + 0.9} className="mt-6">
+              <Button
+                onClick={start}
+                onPointerEnter={() => ring === 'idle' && setRing('listening')}
+                onPointerLeave={() => ring === 'listening' && setRing('idle')}
+                className="h-14 rounded-full bg-foreground px-8 text-base text-background hover:bg-foreground/90"
+              >
+                Scegliamo il vino
+              </Button>
+            </motion.div>
+          </motion.div>
+        </div>
       </motion.div>
     </main>
   )
