@@ -124,7 +124,7 @@ export default function HomePage() {
               initial="hidden"
               animate="visible"
             >
-              Il sommelier del locale dove siete seduti.
+              Dal piatto alla bottiglia giusta.
             </motion.p>
 
             <motion.div className="mt-12" variants={homeRevealVariants} custom={ctaDelay} initial="hidden" animate="visible">

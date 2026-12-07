@@ -229,6 +229,26 @@
   to { background-size: 100% 1px; }
 }
 
+/* ---------- The line under the home's question: wine that ripples, and rises with every letter ---------- */
+.wyn-pour { overflow: hidden; }
+.wyn-pour__wave {
+  display: flex;
+  width: 200%;
+  animation: wyn-pour-slide 3.5s linear infinite;
+}
+.wyn-pour--typing .wyn-pour__wave { animation-duration: 1.1s; }
+.wyn-pour__wave svg { width: 50%; height: 12px; flex: none; display: block; overflow: visible; }
+.wyn-pour__wine { fill: hsl(var(--wyn-rosso)); }
+.wyn-pour__surface { fill: none; stroke: hsl(var(--wyn-cerasuolo)); stroke-width: 1.5; }
+.wyn-pour__level {
+  height: calc(var(--level, 0) * 6px);
+  background: hsl(var(--wyn-rosso));
+  transition: height .5s cubic-bezier(.2, .8, .3, 1);
+}
+@keyframes wyn-pour-slide {
+  to { transform: translateX(-50%); }
+}
+
 /* ---------- The map of where a wine comes from ---------- */
 /* The region draws itself, the zone lights up, then the view closes in. */
 .wyn-map { overflow: visible; }
@@ -338,6 +358,8 @@
   .wyn-map__pulse { animation: none; opacity: .6; }
   .wyn-grow { animation: none; transform: none; }
   .wyn-how__words { animation: none; background-size: 100% 1px; }
+  .wyn-pour__wave { animation: none; }
+  .wyn-pour__level { transition: none; }
   .wyn-logo__look { transform: none; transition: none; }
   @keyframes wyn-pulse {
     50% { opacity: .4; }
