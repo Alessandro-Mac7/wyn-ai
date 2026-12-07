@@ -1,57 +1,34 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { createSupabaseBrowserClient } from '@/lib/supabase-auth'
+import { getStaffHome } from '@/lib/auth/roles'
 import { LoginForm } from '@/components/admin'
 import { LoadingSpinner } from '@/components/ui/loading-spinner'
 
 export default function AdminLoginPage() {
   const router = useRouter()
   const [supabase] = useState(() => createSupabaseBrowserClient())
-  const [isLoading, setIsLoading] = useState(true)
+  const [isChecking, setIsChecking] = useState(true)
   const [error, setError] = useState<string | null>(null)
 
-  // Check if already logged in on mount
+  // Someone already signed in goes straight to their page.
   useEffect(() => {
     let mounted = true
-
-    async function checkAuth() {
+    async function checkSession() {
       try {
         const { data: { user } } = await supabase.auth.getUser()
-
+        const home = user ? await getStaffHome(supabase, user.id) : null
         if (!mounted) return
-
-        if (user) {
-          // Check roles to redirect to appropriate page
-          const { data: rolesData } = await supabase
-            .from('user_roles')
-            .select('role')
-            .eq('user_id', user.id)
-
-          if (!mounted) return
-
-          const isSuperAdmin = rolesData?.some(r => r.role === 'super_admin')
-          const isVenueAdmin = rolesData?.some(r => r.role === 'venue_admin')
-
-          if (isSuperAdmin) {
-            router.push('/internal/venues')
-            return
-          } else if (isVenueAdmin) {
-            router.push('/admin/dashboard')
-            return
-          }
-        }
-
-        setIsLoading(false)
+        if (home) router.push(home)
+        else setIsChecking(false)
       } catch (err) {
         console.error('Auth check error:', err)
-        if (mounted) setIsLoading(false)
+        if (mounted) setIsChecking(false)
       }
     }
-
-    checkAuth()
-
+    checkSession()
     return () => {
       mounted = false
     }
@@ -59,60 +36,30 @@ export default function AdminLoginPage() {
 
   const handleLogin = async (email: string, password: string): Promise<boolean> => {
     setError(null)
-
     try {
-      const { error: signInError } = await supabase.auth.signInWithPassword({
-        email,
-        password,
-      })
-
-      if (signInError) {
-        setError(signInError.message)
+      const { data, error: signInError } = await supabase.auth.signInWithPassword({ email, password })
+      if (signInError || !data.user) {
+        setError('Email o password non corretti.')
         return false
       }
-
-      // After successful login, check roles and redirect
-      const { data: { user } } = await supabase.auth.getUser()
-
-      if (user) {
-        const { data: rolesData } = await supabase
-          .from('user_roles')
-          .select('role')
-          .eq('user_id', user.id)
-
-        const isSuperAdmin = rolesData?.some(r => r.role === 'super_admin')
-        const isVenueAdmin = rolesData?.some(r => r.role === 'venue_admin')
-
-        if (isSuperAdmin) {
-          router.push('/internal/venues')
-        } else if (isVenueAdmin) {
-          router.push('/admin/dashboard')
-        } else {
-          setError('Accesso non autorizzato')
-          await supabase.auth.signOut()
-          return false
-        }
+      const home = await getStaffHome(supabase, data.user.id)
+      if (!home) {
+        await supabase.auth.signOut()
+        setError('Questo account non ha accesso alla gestione.')
+        return false
       }
-
+      router.push(home)
       return true
     } catch (err) {
       console.error('Login error:', err)
-      setError('Errore durante il login')
+      setError('Errore durante l\'accesso. Riprova.')
       return false
     }
   }
 
-  if (isLoading) {
-    return (
-      <main className="flex min-h-screen items-center justify-center">
-        <LoadingSpinner />
-      </main>
-    )
-  }
-
   return (
-    <main className="flex min-h-screen items-center justify-center p-4">
-      <LoginForm onSubmit={handleLogin} error={error} />
+    <main id="main-content" className="flex min-h-screen items-center justify-center p-4">
+      {isChecking ? <LoadingSpinner /> : <LoginForm onSubmit={handleLogin} error={error} />}
     </main>
   )
 }

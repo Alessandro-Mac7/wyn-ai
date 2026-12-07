@@ -1,11 +1,13 @@
 'use client'
 
-import { useState, FormEvent } from 'react'
+import { useId, useState, type FormEvent } from 'react'
 import Link from 'next/link'
-import Image from 'next/image'
-import { Mail, Lock, ArrowRight, ArrowLeft, Eye, EyeOff } from 'lucide-react'
+import { ArrowLeft, Eye, EyeOff } from 'lucide-react'
+import { WynLogo } from '@/components/brand'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
+import { Input } from '@/components/ui/input'
+import { Label } from '@/components/ui/label'
 
 interface LoginFormProps {
   onSubmit: (email: string, password: string) => Promise<boolean>
@@ -13,6 +15,8 @@ interface LoginFormProps {
 }
 
 export function LoginForm({ onSubmit, error }: LoginFormProps) {
+  const emailId = useId()
+  const passwordId = useId()
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [showPassword, setShowPassword] = useState(false)
@@ -21,111 +25,79 @@ export function LoginForm({ onSubmit, error }: LoginFormProps) {
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault()
     if (!email || !password) return
-
     setIsLoading(true)
     await onSubmit(email, password)
     setIsLoading(false)
   }
 
   return (
-    <div className="w-full max-w-md">
-      <Card className="glass-card border-white/[0.08]">
-        <CardContent className="pt-8 pb-6 px-8">
-          {/* Logo */}
-          <div className="flex justify-center mb-6">
-            <Image
-              src="/wyn-logo.png"
-              alt="WYN"
-              width={80}
-              height={80}
-              className="w-20 h-20"
-            />
-          </div>
+    <div className="w-full max-w-sm">
+      <WynLogo className="mx-auto mb-10 h-14" />
 
-          {/* Title */}
-          <h1 className="mina-regular text-2xl text-center mb-2">BENTORNATO</h1>
-          <p className="text-sm text-muted-foreground text-center mb-8">
-            Accedi per gestire la carta dei vini del tuo ristorante
+      <Card>
+        <CardContent className="p-6 sm:p-8">
+          <h1 className="font-display text-3xl">Bentornato</h1>
+          <p className="mb-6 mt-1 text-sm text-muted-foreground">
+            Accedi per gestire la carta dei vini del tuo locale.
           </p>
 
-          {/* Form */}
           <form onSubmit={handleSubmit} className="space-y-4">
             <div className="space-y-2">
-              <label className="text-sm font-medium">Email</label>
-              <div className="relative">
-                <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-                <input
-                  type="email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="admin@ristorante.com"
-                  className="w-full h-11 pl-10 pr-4 glass-input text-sm"
-                  required
-                />
-              </div>
+              <Label htmlFor={emailId}>Email</Label>
+              <Input
+                id={emailId}
+                type="email"
+                autoComplete="email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                className="h-11"
+                required
+              />
             </div>
 
             <div className="space-y-2">
-              <label className="text-sm font-medium">Password</label>
+              <Label htmlFor={passwordId}>Password</Label>
               <div className="relative">
-                <Lock className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-                <input
+                <Input
+                  id={passwordId}
                   type={showPassword ? 'text' : 'password'}
+                  autoComplete="current-password"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  placeholder="••••••••"
-                  className="w-full h-11 pl-10 pr-10 glass-input text-sm"
+                  className="h-11 pr-11"
                   required
                 />
                 <button
                   type="button"
                   onClick={() => setShowPassword(!showPassword)}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground transition-colors"
-                  tabIndex={-1}
+                  aria-label={showPassword ? 'Nascondi la password' : 'Mostra la password'}
+                  className="absolute right-0 top-0 flex h-11 w-11 items-center justify-center text-muted-foreground hover:text-foreground"
                 >
-                  {showPassword ? (
-                    <EyeOff className="h-4 w-4" />
-                  ) : (
-                    <Eye className="h-4 w-4" />
-                  )}
+                  {showPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
                 </button>
               </div>
             </div>
 
             {error && (
-              <div className="text-sm text-destructive bg-destructive/10 p-3 rounded-lg text-center">
+              <p role="alert" className="rounded-md bg-destructive/10 p-3 text-sm text-destructive">
                 {error}
-              </div>
+              </p>
             )}
 
-            <Button
-              type="submit"
-              className="w-full h-11 bg-wine hover:bg-wine-dark"
-              disabled={isLoading}
-            >
-              {isLoading ? 'Accesso in corso...' : 'Accedi'}
-              {!isLoading && <ArrowRight className="h-4 w-4 ml-2" />}
+            <Button type="submit" className="h-11 w-full" disabled={isLoading}>
+              {isLoading ? 'Accesso in corso…' : 'Accedi'}
             </Button>
           </form>
-
-          {/* Demo Note */}
-          <p className="text-xs text-muted-foreground text-center mt-6">
-            Demo: Usa <span className="text-foreground">admin@osteria.com</span>{' '}
-            e <span className="text-foreground">demo</span> per accedere
-          </p>
         </CardContent>
       </Card>
 
-      {/* Back Link */}
-      <div className="mt-6 text-center">
-        <Link
-          href="/"
-          className="inline-flex items-center gap-2 text-sm text-wine hover:underline"
-        >
-          <ArrowLeft className="h-4 w-4" />
-          Torna alla home
-        </Link>
-      </div>
+      <Link
+        href="/"
+        className="mt-6 flex items-center justify-center gap-2 text-sm text-muted-foreground hover:text-foreground"
+      >
+        <ArrowLeft className="h-4 w-4" />
+        Torna alla home
+      </Link>
     </div>
   )
 }

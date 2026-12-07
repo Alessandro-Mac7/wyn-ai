@@ -2,7 +2,7 @@
  * QR Code Utility Functions
  *
  * Provides utilities for generating venue chat URLs and handling QR code operations
- * (download, print, copy to clipboard).
+ * (download, copy to clipboard).
  */
 
 /**
@@ -25,48 +25,6 @@ export function downloadQrCode(
   link.download = `${fileName}-qr.png`
   link.href = url
   link.click()
-}
-
-/**
- * Print QR code with venue information
- */
-export function printQrCode(
-  imageDataUrl: string,
-  venueName: string,
-  venueUrl: string
-): void {
-  const printWindow = window.open('', '_blank')
-  if (!printWindow) return
-
-  printWindow.document.write(`
-    <!DOCTYPE html>
-    <html>
-      <head>
-        <title>QR Code - ${venueName}</title>
-        <style>
-          body {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            margin: 0;
-            font-family: system-ui, sans-serif;
-          }
-          img { width: 300px; height: 300px; }
-          h1 { margin: 20px 0 10px; font-size: 24px; }
-          p { margin: 0; color: #666; font-size: 14px; }
-        </style>
-      </head>
-      <body>
-        <img src="${imageDataUrl}" alt="QR Code" />
-        <h1>${venueName}</h1>
-        <p>${venueUrl}</p>
-      </body>
-    </html>
-  `)
-  printWindow.document.close()
-  printWindow.print()
 }
 
 /**
