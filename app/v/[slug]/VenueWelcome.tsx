@@ -1,0 +1,90 @@
+'use client'
+
+import { useEffect, useRef, useState } from 'react'
+import { useRouter } from 'next/navigation'
+import { motion } from 'framer-motion'
+import { WynLogo, WynRing, type RingState } from '@/components/brand'
+import { Button } from '@/components/ui/button'
+import { homeRevealVariants } from '@/lib/motion'
+import { cn } from '@/lib/utils'
+
+interface VenueWelcomeProps {
+  slug: string
+  venueName: string
+  greeting: string
+}
+
+/** How long the ring takes to roll in, and to swallow the screen on the way out. */
+const ENTER_S = 1.3
+const LEAVE_MS = 650
+const HELLO_MS = 1400
+
+export function VenueWelcome({ slug, venueName, greeting }: VenueWelcomeProps) {
+  const router = useRouter()
+  const [ring, setRing] = useState<RingState>('idle')
+  const [leaving, setLeaving] = useState(false)
+  const timer = useRef<ReturnType<typeof setTimeout>>()
+
+  const next = `/chat?venue=${encodeURIComponent(slug)}&from=qr`
+
+  useEffect(() => {
+    router.prefetch(next)
+    return () => clearTimeout(timer.current)
+  }, [router, next])
+
+  const greet = () => {
+    if (leaving || ring !== 'idle') return
+    setRing('hello')
+    timer.current = setTimeout(() => setRing('idle'), HELLO_MS)
+  }
+
+  const start = () => {
+    if (leaving) return
+    setLeaving(true)
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    timer.current = setTimeout(() => router.push(next), still ? 0 : LEAVE_MS)
+  }
+
+  return (
+    <main className="relative flex min-h-screen flex-col overflow-hidden px-6 pb-8 pt-5">
+      <header className="relative z-10 flex items-center justify-between gap-4 text-sm text-muted-foreground">
+        <WynLogo state="still" className="h-7" />
+        <span className="truncate">{venueName}</span>
+      </header>
+
+      {/* The alter ego: far larger than the screen, half out of it. Tap it and it says hello. */}
+      <button
+        type="button"
+        onClick={greet}
+        aria-label="Saluta"
+        tabIndex={-1}
+        className={cn('wyn-giant', leaving && 'wyn-giant--leave')}
+      >
+        <WynRing state={ring} tone="rose" className="h-full w-full" />
+      </button>
+
+      <motion.div
+        className="relative z-10 mt-auto max-w-sm"
+        initial="hidden"
+        animate={leaving ? 'hidden' : 'visible'}
+      >
+        <motion.h1 variants={homeRevealVariants} custom={ENTER_S - 0.4} className="font-display text-7xl leading-[0.9]">
+          {greeting}.
+        </motion.h1>
+        <motion.p variants={homeRevealVariants} custom={ENTER_S - 0.2} className="mt-4 text-lg text-foreground/85">
+          Ditemi cosa mangiate. Dalla carta di {venueName} scelgo io tre bottiglie.
+        </motion.p>
+        <motion.div variants={homeRevealVariants} custom={ENTER_S} className="mt-7">
+          <Button
+            onClick={start}
+            onPointerEnter={() => ring === 'idle' && setRing('listening')}
+            onPointerLeave={() => ring === 'listening' && setRing('idle')}
+            className="h-14 rounded-full bg-foreground px-8 text-base text-background hover:bg-foreground/90"
+          >
+            Scegliamo il vino
+          </Button>
+        </motion.div>
+      </motion.div>
+    </main>
+  )
+}

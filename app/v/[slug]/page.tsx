@@ -1,25 +1,20 @@
 import { redirect } from 'next/navigation'
-import { checkVenueExists } from '@/lib/supabase'
-import { VenueRedirectClient } from './VenueRedirectClient'
+import { getVenueBySlug } from '@/lib/supabase'
+import { greetingAt } from '@/lib/greeting'
+import { VenueWelcome } from './VenueWelcome'
 
 interface VenuePageProps {
   params: Promise<{ slug: string }>
 }
 
+/** Where the table's QR code lands: the ring greets the guest by the venue's name. */
 export default async function VenuePage({ params }: VenuePageProps) {
   const { slug } = await params
+  const venue = slug ? await getVenueBySlug(slug) : null
 
-  if (!slug) {
-    redirect('/chat')
+  if (!venue) {
+    redirect(`/chat?venue_error=${encodeURIComponent(slug ?? '')}`)
   }
 
-  // Server-side venue validation
-  const exists = await checkVenueExists(slug)
-
-  if (!exists) {
-    redirect(`/chat?venue_error=${encodeURIComponent(slug)}`)
-  }
-
-  // Pass to client component for splash/redirect logic
-  return <VenueRedirectClient slug={slug} />
+  return <VenueWelcome slug={venue.slug} venueName={venue.name} greeting={greetingAt(new Date())} />
 }
