@@ -27,11 +27,11 @@ Nobody uses the app yet, so old screens are replaced, not migrated: build the ne
 Order:
 
 1. Foundations. Done: colour tokens across the app with a dark theme (guest, default) and a light theme (restaurateur, `.theme-light`), and type (Instrument Sans for text, Instrument Serif for display). Still to do: review the shared components in `components/ui/` as the first new screens use them. Every later screen uses only these.
-2. Restaurateur side. Done: light theme on `/admin`, sign-in, wine list, and the wine sheet, file import and table QR rebuilt on `SidePanel` (`components/ui/side-panel.tsx`). Seen only with sample data: not yet exercised against the database. Still to do: the internal venues page.
+2. Restaurateur side. Done: light theme on `/admin`, sign-in, wine list, and the wine sheet, file import and table QR rebuilt on `SidePanel` (`components/ui/side-panel.tsx`). Seen only with sample data: not yet exercised against the database. The internal venues page is rebuilt too.
 3. Guest entry. Done: home, and the QR landing (`app/v/[slug]`) with the giant ring.
 4. Table flow, built together with the pairing engine (item 4 above). Done in a first version at `app/v/[slug]/table`: word questions, the circled list, the labels. Seen only with sample picks: the demo venue has no wine linked to the registry yet. The old chat, sidebar, history, label scanning, venue discovery, guest accounts with memory, and the install prompt are deleted, with the model, retrieval and enrichment code only they used.
 
-The guest enters from the QR code without signing in; accounts are for restaurateurs. The home page keeps a plain field for the venue's code until the venue list is designed. Still old and to be rebuilt: the legal pages (their text still describes the chat and guest accounts), the internal venues page. The about and contacts pages are deleted. The cookie banner is removed: the app sets only technical cookies.
+The guest enters from the QR code without signing in; accounts are for restaurateurs. The home says to scan the QR; `/find` searches a venue by name. The legal text is one page, `/privacy`, a draft the owner still has to have checked. The internal venues page is rebuilt on `AdminShell` and `SidePanel`, not yet seen signed in. No old screen is left.
 
 ## Validation, not yet done
 

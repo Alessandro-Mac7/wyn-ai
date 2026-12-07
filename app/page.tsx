@@ -1,14 +1,10 @@
 'use client'
 
 import { useState, useCallback, useEffect, useRef } from 'react'
-import { useRouter } from 'next/navigation'
 import { motion } from 'framer-motion'
 import Link from 'next/link'
-import { Button } from '@/components/ui/button'
-import { Input } from '@/components/ui/input'
 import { WynLogo, type RingState } from '@/components/brand'
 import { homeRevealVariants } from '@/lib/motion'
-import { slugify } from '@/lib/registry/sheet'
 
 const INTRO_SEEN_KEY = 'wyn-intro-seen'
 /** Length of the logo's opening sequence, in ms (see app/brand.css). */
@@ -21,9 +17,6 @@ const IDLE_GESTURES: RingState[] = ['hello', 'settle', 'doubt']
 const LOOK_RANGE = 9
 
 export default function HomePage() {
-  const router = useRouter()
-  const [code, setCode] = useState('')
-  const [notFound, setNotFound] = useState(false)
 
   // The ring in the logo. `intro` is null until we know whether this session
   // has already seen the opening sequence.
@@ -97,23 +90,6 @@ export default function HomePage() {
     el.style.setProperty('--wyn-look-y', (Math.max(-1, Math.min(1, dy * 2)) * LOOK_RANGE).toFixed(1))
   }, [])
 
-  // The venue code opens its table page.
-  const enter = async (event: React.FormEvent) => {
-    event.preventDefault()
-    const slug = slugify(code)
-    if (!slug) return
-    clearTimeout(gestureTimer.current)
-    setNotFound(false)
-    setRing('thinking')
-    const response = await fetch(`/api/venue/${slug}`).catch(() => null)
-    if (response?.ok) {
-      router.push(`/v/${slug}`)
-    } else {
-      setNotFound(true)
-      gesture('doubt')
-    }
-  }
-
   // Text and button wait for the logo when the intro plays.
   const textDelay = intro ? INTRO_MS / 1000 - 0.3 : 0.1
   const ctaDelay = intro ? INTRO_MS / 1000 - 0.1 : 0.15
@@ -145,56 +121,28 @@ export default function HomePage() {
               initial="hidden"
               animate="visible"
             >
-              <p className="text-2xl sm:text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-wine to-wine-dark">
-                Drink Smart.
-              </p>
-              <p className="text-lg sm:text-xl text-foreground mt-1">
-                Il vino giusto, al momento giusto.
+              <p className="mx-auto max-w-[22ch] text-lg text-foreground/85">
+                Il sommelier del locale dove siete seduti.
               </p>
             </motion.div>
           )}
 
-          {/* The way in for a guest without the QR code at hand */}
           {intro !== null && (
-            <motion.form
-              onSubmit={enter}
-              className="w-full max-w-sm"
+            <motion.p
+              className="font-display text-4xl leading-none text-center"
               variants={homeRevealVariants}
               custom={ctaDelay}
               initial="hidden"
               animate="visible"
             >
-              <label htmlFor="venue-code" className="mb-2 block text-center text-sm text-muted-foreground">
-                Siete al tavolo? Inquadrate il QR, oppure scrivete il codice del locale.
-              </label>
-              <div className="flex gap-2">
-                <Input
-                  id="venue-code"
-                  value={code}
-                  onChange={(event) => setCode(event.target.value)}
-                  onFocus={() => ring === 'idle' && setRing('listening')}
-                  onBlur={() => ring === 'listening' && setRing('idle')}
-                  placeholder="codice-del-locale"
-                  autoCapitalize="none"
-                  autoCorrect="off"
-                  aria-invalid={notFound}
-                  className="h-12 rounded-full px-5 text-base"
-                />
-                <Button type="submit" className="h-12 rounded-full bg-foreground px-6 text-base text-background hover:bg-foreground/90">
-                  Entra
-                </Button>
-              </div>
-              {notFound && (
-                <p role="alert" className="mt-3 text-center text-sm text-wine-light">
-                  Non trovo questo locale. Controllate il codice.
-                </p>
-              )}
-            </motion.form>
+              Inquadrate il QR sul tavolo
+            </motion.p>
           )}
         </div>
       </main>
 
       <footer className="absolute inset-x-0 bottom-4 flex justify-center gap-6 text-sm text-muted-foreground">
+        <Link href="/find" className="underline-offset-4 hover:underline">Cercate il locale</Link>
         <Link href="/admin" className="underline-offset-4 hover:underline">Area ristoratori</Link>
         <Link href="/privacy" className="underline-offset-4 hover:underline">Privacy</Link>
       </footer>
