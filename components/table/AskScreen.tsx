@@ -5,7 +5,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { MAX_DISHES, MAX_TEXT } from '@/lib/pairing/limits'
-import { BUDGETS, DISH_GROUPS, type Budget, type DishGroup } from '@/lib/pairing/questions'
+import { BUDGETS, type Budget, type DishGroup } from '@/lib/pairing/questions'
 import { wordListVariants, wordVariants } from '@/lib/motion'
 import { cn } from '@/lib/utils'
 
@@ -27,6 +27,8 @@ interface AskScreenProps {
   onChange: (answers: Answers) => void
   onSubmit: () => void
   onBrowse: () => void
+  /** The groups of dishes this venue cooks. */
+  kitchen: DishGroup[]
   /** Whether the guest may also write the dish in their own words. */
   freeText: boolean
 }
@@ -34,7 +36,7 @@ interface AskScreenProps {
 const WORD = 'flex min-h-11 items-center gap-3 text-left text-foreground/45 transition-colors hover:text-foreground active:text-wine-light'
 
 /** The questions of the table: what is on the plates, and how much to spend. */
-export function AskScreen({ answers, onChange, onSubmit, onBrowse, freeText }: AskScreenProps) {
+export function AskScreen({ answers, onChange, onSubmit, onBrowse, kitchen, freeText }: AskScreenProps) {
   const { dishes, text, budget } = answers
   const [group, setGroup] = useState<DishGroup | null>(null)
   const [adding, setAdding] = useState(dishes.length === 0)
@@ -81,7 +83,7 @@ export function AskScreen({ answers, onChange, onSubmit, onBrowse, freeText }: A
 
         {asking && !group && (
           <motion.ul key="groups" variants={wordListVariants} initial="hidden" animate="visible" className="font-display text-[2.4rem] leading-[1.15]">
-            {DISH_GROUPS.map((option) => (
+            {kitchen.map((option) => (
               <motion.li key={option.id} variants={wordVariants}>
                 <button type="button" onClick={() => setGroup(option)} className={WORD}>
                   {option.label}

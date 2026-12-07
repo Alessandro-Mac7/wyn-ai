@@ -108,10 +108,17 @@ export const DISH_GROUPS: DishGroup[] = [
   },
 ]
 
-export const DISHES: DishChoice[] = DISH_GROUPS.flatMap((group) => group.dishes)
+/** The groups a venue offers until it says otherwise: pizza is for venues that make it. */
+export const DEFAULT_GROUP_IDS = ['meat', 'fish', 'pasta', 'cheese', 'vegetables', 'dessert']
 
-export function findDish(id: string): DishChoice | undefined {
-  return DISHES.find((choice) => choice.id === id)
+/**
+ * The groups one venue's guests choose from: its own dishes first, then the
+ * standard groups it keeps (`enabled` null means the default set).
+ */
+export function kitchenGroups(enabled: string[] | null, house: DishChoice[]): DishGroup[] {
+  const ids = enabled ?? DEFAULT_GROUP_IDS
+  const standard = DISH_GROUPS.filter((group) => ids.includes(group.id))
+  return house.length > 0 ? [{ id: 'house', label: 'Della casa', ask: 'Quale?', dishes: house }, ...standard] : standard
 }
 
 export interface Budget {

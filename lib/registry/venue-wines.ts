@@ -7,7 +7,7 @@
 import { supabase } from '@/lib/supabase'
 import { supabaseAdmin } from '@/lib/supabase-auth-server'
 import { evolutionState, goesWith } from '@/lib/pairing'
-import { DISHES } from '@/lib/pairing/questions'
+import type { DishChoice } from '@/lib/pairing/questions'
 import { placeOf } from '@/lib/geo/place'
 import { PALATE_SCALES, type Effervescence, type GrapeShare, type PairingWine, type PalateScale, type Scale5, type StoryChapter, type StoryText, type TableWine, type WineStory, type WineType } from '@/types'
 import { matchLabel, type LabelCandidate } from './match'
@@ -93,7 +93,7 @@ function toAwards(rows: AwardRow[]): string[] {
 }
 
 /** What the registry can tell about the bottle; null for a wine it does not know. */
-function toStory(row: ListRow, pairing: PairingWine | null): WineStory | null {
+function toStory(row: ListRow, pairing: PairingWine | null, dishes: DishChoice[]): WineStory | null {
   const label = one(row.label)
   if (!label) return null
   const profile = one(label.profile)
@@ -115,7 +115,7 @@ function toStory(row: ListRow, pairing: PairingWine | null): WineStory | null {
     servingTemp: low && high ? `${low}–${high} °C` : null,
     openingMinutes: profile?.opening_minutes ?? null,
     producerHistory: producer?.history ?? null,
-    pairsWith: pairing ? goesWith(pairing, DISHES) : [],
+    pairsWith: pairing ? goesWith(pairing, dishes) : [],
     narrative: profile?.narrative ?? {},
   }
 }
@@ -150,8 +150,11 @@ function toPairingWine(row: ListRow, year: number): PairingWine | null {
   }
 }
 
-/** The wines a venue has on its list tonight, each with its profile when the registry has one. */
-export async function getVenueList(venueId: string): Promise<ListedWine[]> {
+/**
+ * The wines a venue has on its list tonight, each with its profile when the registry has one.
+ * `dishes` are what the venue cooks: each wine's story names the ones it goes well with.
+ */
+export async function getVenueList(venueId: string, dishes: DishChoice[] = []): Promise<ListedWine[]> {
   const { data, error } = await supabase
     .from('wines')
     .select(LIST_COLUMNS)
@@ -179,7 +182,7 @@ export async function getVenueList(venueId: string): Promise<ListedWine[]> {
         body: pairing?.body ?? null,
         tannin: pairing?.tannin ?? null,
         awards: toAwards(one(row.label)?.awards ?? []),
-        story: toStory(row, pairing),
+        story: toStory(row, pairing, dishes),
       },
       pairing,
     }

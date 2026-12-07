@@ -22,6 +22,8 @@ export interface Venue {
   longitude: number | null
   address: string | null
   city: string | null
+  /** Ids of the standard dish groups the venue offers; null for the default set. */
+  dish_groups: string[] | null
   created_at: string
   updated_at: string
 }

@@ -3,7 +3,8 @@ import { getVenueBySlug } from '@/lib/supabase'
 import { explain, recommend } from '@/lib/pairing'
 import { canDescribeDishes, describeDishes } from '@/lib/pairing/describe-dish'
 import { MAX_DISHES, MAX_TEXT } from '@/lib/pairing/limits'
-import { BUDGETS, findDish } from '@/lib/pairing/questions'
+import { getKitchen } from '@/lib/pairing/kitchen'
+import { BUDGETS } from '@/lib/pairing/questions'
 import { getVenueList } from '@/lib/registry/venue-wines'
 import { RATE_LIMITS, withRateLimit } from '@/lib/rate-limit'
 import type { DishProfile, PairingPick, PairingWine, TablePick } from '@/types'
@@ -37,17 +38,19 @@ export async function POST(request: NextRequest, { params }: RouteParams) {
     const text = typeof body.text === 'string' ? body.text.trim().slice(0, MAX_TEXT) : ''
     const budget = BUDGETS.find((b) => b.id === body.budget) ?? BUDGETS[0]
 
-    const profiles: DishProfile[] = []
-    for (const id of ids) {
-      const choice = typeof id === 'string' ? findDish(id) : undefined
-      if (!choice) return NextResponse.json({ error: 'Piatto non riconosciuto' }, { status: 400 })
-      profiles.push(choice.profile)
-    }
-
     // The venue and its list are read first: the model is never called for a venue
     // that does not exist or has no wine the engine could propose.
     const venue = await getVenueBySlug(slug)
     if (!venue) return NextResponse.json({ error: 'Locale non trovato' }, { status: 404 })
+
+    // Only dishes this venue cooks are accepted.
+    const dishes = (await getKitchen(venue)).flatMap((group) => group.dishes)
+    const profiles: DishProfile[] = []
+    for (const id of ids) {
+      const choice = dishes.find((dish) => dish.id === id)
+      if (!choice) return NextResponse.json({ error: 'Piatto non riconosciuto' }, { status: 400 })
+      profiles.push(choice.profile)
+    }
 
     const list = await getVenueList(venue.id)
     const wines = list.map((entry) => entry.pairing).filter((wine): wine is PairingWine => wine !== null)

@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowLeft } from 'lucide-react'
 import { WynLogo, WynRing } from '@/components/brand'
 import { Button } from '@/components/ui/button'
-import { BUDGETS } from '@/lib/pairing/questions'
+import { BUDGETS, type DishGroup } from '@/lib/pairing/questions'
 import { screenVariants } from '@/lib/motion'
 import type { TablePick, TableWine } from '@/types'
 import { AskScreen, type Answers } from './AskScreen'
@@ -17,6 +17,8 @@ interface TableFlowProps {
   slug: string
   venueName: string
   wines: TableWine[]
+  /** The groups of dishes this venue cooks. */
+  kitchen: DishGroup[]
   /** Whether dishes can also be written in free text. */
   freeText: boolean
 }
@@ -36,7 +38,7 @@ function emptyMessage(profiled: number, limited: boolean): string {
 }
 
 /** The guest's path at the table: the questions, the ring that chooses, the list with the three bottles circled. */
-export function TableFlow({ slug, venueName, wines, freeText }: TableFlowProps) {
+export function TableFlow({ slug, venueName, wines, kitchen, freeText }: TableFlowProps) {
   const [phase, setPhase] = useState<Phase>('ask')
   const [answers, setAnswers] = useState<Answers>(NO_ANSWERS)
   const [picks, setPicks] = useState<TablePick[]>([])
@@ -147,7 +149,7 @@ export function TableFlow({ slug, venueName, wines, freeText }: TableFlowProps) 
                   {message}
                 </p>
               )}
-              <AskScreen answers={answers} onChange={setAnswers} onSubmit={submit} onBrowse={() => setPhase('browse')} freeText={freeText} />
+              <AskScreen answers={answers} onChange={setAnswers} onSubmit={submit} onBrowse={() => setPhase('browse')} kitchen={kitchen} freeText={freeText} />
             </>
           ) : (
             <p role="status" className="relative z-10 mt-auto max-w-[14rem] font-display text-4xl leading-none">

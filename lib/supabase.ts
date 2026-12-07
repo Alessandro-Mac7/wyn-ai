@@ -13,7 +13,7 @@ export const supabase = createClient(supabaseUrl, supabaseAnonKey)
 export async function getVenueBySlug(slug: string): Promise<Venue | null> {
   const { data, error } = await supabase
     .from('venues')
-    .select('id, slug, name, description, email, latitude, longitude, address, city, created_at, updated_at')
+    .select('id, slug, name, description, email, latitude, longitude, address, city, dish_groups, created_at, updated_at')
     .eq('slug', slug)
     .single()
 
