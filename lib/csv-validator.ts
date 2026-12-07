@@ -166,16 +166,3 @@ export function getRequiredHeaders(): string[] {
   return ['name', 'wine_type', 'price', 'producer']
 }
 
-/**
- * Get the list of optional CSV headers
- */
-export function getOptionalHeaders(): string[] {
-  return ['year', 'region', 'denomination', 'grape_varieties', 'description', 'price_glass']
-}
-
-/**
- * Get all valid CSV headers
- */
-export function getAllHeaders(): string[] {
-  return [...getRequiredHeaders(), ...getOptionalHeaders()]
-}

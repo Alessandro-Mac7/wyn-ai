@@ -6,7 +6,6 @@
  */
 
 import { WineWithRatings, WineKnowledge } from '@/types'
-import { MIN_RATING_CONFIDENCE } from '@/config/constants'
 
 // ============================================
 // WINE TYPE MAPPING

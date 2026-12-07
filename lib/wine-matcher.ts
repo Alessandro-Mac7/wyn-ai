@@ -140,51 +140,6 @@ export function findSimilarWines<T extends Wine | WineWithRatings>(
   }))
 }
 
-/**
- * Find wines by specific criteria
- * Useful for targeted searches
- */
-export function findWinesByCriteria<T extends Wine | WineWithRatings>(
-  venueWines: T[],
-  criteria: {
-    wineType?: string
-    region?: string
-    priceRange?: { min?: number; max?: number }
-    producer?: string
-  }
-): T[] {
-  let results = venueWines
-
-  if (criteria.wineType) {
-    results = results.filter(w => w.wine_type === criteria.wineType)
-  }
-
-  if (criteria.region) {
-    const regionLower = criteria.region.toLowerCase()
-    results = results.filter(w =>
-      w.region?.toLowerCase().includes(regionLower)
-    )
-  }
-
-  if (criteria.producer) {
-    const producerLower = criteria.producer.toLowerCase()
-    results = results.filter(w =>
-      w.producer?.toLowerCase().includes(producerLower)
-    )
-  }
-
-  if (criteria.priceRange) {
-    const { min, max } = criteria.priceRange
-    results = results.filter(w => {
-      if (min !== undefined && w.price < min) return false
-      if (max !== undefined && w.price > max) return false
-      return true
-    })
-  }
-
-  return results
-}
-
 // ============================================
 // HELPERS
 // ============================================
@@ -224,22 +179,3 @@ function buildAlternativeQuery(scannedWine: ScanResult): string {
   return parts.join(' ')
 }
 
-/**
- * Calculate similarity between two strings (0-1)
- */
-export function stringSimilarity(a: string, b: string): number {
-  if (!a || !b) return 0
-
-  const aLower = a.toLowerCase()
-  const bLower = b.toLowerCase()
-
-  if (aLower === bLower) return 1
-
-  // Simple containment check
-  if (aLower.includes(bLower) || bLower.includes(aLower)) {
-    return 0.8
-  }
-
-  // Levenshtein-based similarity would be better but Fuse handles this
-  return 0
-}

@@ -61,13 +61,6 @@ export function formatDistance(distanceKm: number): string {
   return `${distanceKm.toFixed(1)} km`
 }
 
-// Check if venue is within allowed distance
-export function isVenueWithinRange(distanceKm: number, maxDistanceKm: number = DEFAULT_MAX_VENUE_DISTANCE_KM): boolean {
-  // If maxDistanceKm is 0, distance check is disabled
-  if (maxDistanceKm === 0) return true
-  return distanceKm <= maxDistanceKm
-}
-
 // Get user's current position
 export function getCurrentPosition(): Promise<GeolocationPosition> {
   return new Promise((resolve, reject) => {
@@ -82,20 +75,6 @@ export function getCurrentPosition(): Promise<GeolocationPosition> {
       maximumAge: 60000, // Cache position for 1 minute
     })
   })
-}
-
-// Get position error message in Italian
-export function getPositionErrorMessage(error: GeolocationPositionError): string {
-  switch (error.code) {
-    case error.PERMISSION_DENIED:
-      return 'Permesso di geolocalizzazione negato'
-    case error.POSITION_UNAVAILABLE:
-      return 'Posizione non disponibile'
-    case error.TIMEOUT:
-      return 'Richiesta posizione scaduta'
-    default:
-      return 'Errore di geolocalizzazione'
-  }
 }
 
 // Fetch nearby venues from API

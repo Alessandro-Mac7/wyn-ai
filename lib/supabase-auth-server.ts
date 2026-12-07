@@ -103,22 +103,6 @@ export async function isVenueOwner(userId: string, venueId: string): Promise<boo
   return !!data
 }
 
-// Get venue owned by user
-export async function getVenueByOwner(userId: string) {
-  const { data, error } = await supabaseAdmin
-    .from('venues')
-    .select('id, slug, name, description, email')
-    .eq('owner_id', userId)
-    .single()
-
-  if (error) {
-    console.error('Error getting venue by owner:', error)
-    return null
-  }
-
-  return data
-}
-
 // ============================================
 // USER MANAGEMENT (Admin functions)
 // ============================================

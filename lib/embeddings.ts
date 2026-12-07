@@ -6,7 +6,6 @@
 import { createHash } from 'crypto'
 import {
   EMBEDDING_MODEL,
-  EMBEDDING_BATCH_SIZE,
   EMBEDDING_MAX_RETRIES,
   EMBEDDING_RETRY_DELAY_MS,
 } from '@/config/constants'
@@ -134,65 +133,6 @@ export async function embedText(text: string): Promise<number[]> {
 }
 
 /**
- * Embeds multiple texts in batches using OpenAI text-embedding-3-small
- * OpenAI supports up to 2048 texts per call - this function automatically batches
- *
- * @param texts - Array of texts to embed
- * @returns Array of 1536-dimensional embedding vectors (same order as input)
- * @throws Error if API call fails after retries
- */
-export async function embedTexts(texts: string[]): Promise<number[][]> {
-  if (!texts || texts.length === 0) {
-    return []
-  }
-
-  // Filter out empty texts and track indices
-  const nonEmptyTexts: string[] = []
-  const nonEmptyIndices: number[] = []
-
-  texts.forEach((text, index) => {
-    if (text && text.trim().length > 0) {
-      nonEmptyTexts.push(text)
-      nonEmptyIndices.push(index)
-    }
-  })
-
-  if (nonEmptyTexts.length === 0) {
-    throw new Error('Cannot embed all empty texts')
-  }
-
-  // Split into batches of EMBEDDING_BATCH_SIZE (2048)
-  const batches: string[][] = []
-  for (let i = 0; i < nonEmptyTexts.length; i += EMBEDDING_BATCH_SIZE) {
-    batches.push(nonEmptyTexts.slice(i, i + EMBEDDING_BATCH_SIZE))
-  }
-
-  console.log(
-    `[EMBEDDINGS] Processing ${nonEmptyTexts.length} texts in ${batches.length} batch(es)`
-  )
-
-  // Process all batches
-  const batchResults: number[][][] = []
-  for (let i = 0; i < batches.length; i++) {
-    const batch = batches[i]
-    console.log(`[EMBEDDINGS] Processing batch ${i + 1}/${batches.length} (${batch.length} texts)`)
-    const embeddings = await callEmbeddingsAPI(batch)
-    batchResults.push(embeddings)
-  }
-
-  // Flatten results back into single array
-  const allEmbeddings = batchResults.flat()
-
-  // Create result array with same length as input, using null for empty texts
-  const result: number[][] = new Array(texts.length)
-  nonEmptyIndices.forEach((originalIndex, resultIndex) => {
-    result[originalIndex] = allEmbeddings[resultIndex]
-  })
-
-  return result
-}
-
-/**
  * Generates a SHA-256 hash of text content for change detection
  * Use this to detect if content has changed and needs re-embedding
  *
@@ -206,39 +146,6 @@ export function generateContentHash(text: string): string {
 // ============================================
 // UTILITY FUNCTIONS
 // ============================================
-
-/**
- * Calculates cosine similarity between two embedding vectors
- * Returns a value between -1 (opposite) and 1 (identical)
- *
- * @param a - First embedding vector
- * @param b - Second embedding vector
- * @returns Cosine similarity score
- */
-export function cosineSimilarity(a: number[], b: number[]): number {
-  if (a.length !== b.length) {
-    throw new Error('Vectors must have same dimensions')
-  }
-
-  let dotProduct = 0
-  let magnitudeA = 0
-  let magnitudeB = 0
-
-  for (let i = 0; i < a.length; i++) {
-    dotProduct += a[i] * b[i]
-    magnitudeA += a[i] * a[i]
-    magnitudeB += b[i] * b[i]
-  }
-
-  magnitudeA = Math.sqrt(magnitudeA)
-  magnitudeB = Math.sqrt(magnitudeB)
-
-  if (magnitudeA === 0 || magnitudeB === 0) {
-    return 0
-  }
-
-  return dotProduct / (magnitudeA * magnitudeB)
-}
 
 /**
  * Checks if OpenAI API key is configured

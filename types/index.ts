@@ -7,6 +7,10 @@ export type WineType = 'red' | 'white' | 'rose' | 'sparkling' | 'dessert'
 // Re-export user types
 export * from './user'
 
+// Re-export wine registry types
+export * from './registry'
+export * from './pairing'
+
 // ============================================
 // DATABASE ENTITIES
 // ============================================
@@ -44,6 +48,9 @@ export interface Wine {
   description: string | null
   available: boolean
   recommended: boolean
+  /** Registry link, set once the list row is matched to a label (migration 010). */
+  label_id?: string | null
+  vintage_id?: string | null
   created_at: string
   updated_at: string
 }
@@ -102,19 +109,6 @@ export interface FoodPairingDetailed {
   notes?: string
 }
 
-export interface WineWithKnowledge extends WineWithRatings {
-  knowledge?: WineKnowledge | null
-}
-
-export interface EnrichmentJob {
-  id: string
-  wine_id: string
-  status: 'pending' | 'processing' | 'completed' | 'failed'
-  error_message: string | null
-  created_at: string
-  completed_at: string | null
-}
-
 // ============================================
 // API REQUEST/RESPONSE TYPES
 // ============================================
@@ -128,69 +122,6 @@ export interface ChatRequest {
   message: string
   venue_slug: string
   history?: ChatMessage[]
-}
-
-export interface ChatResponse {
-  message: string
-  venue_name: string
-}
-
-export interface AdminLoginRequest {
-  email: string
-  password: string
-}
-
-export interface AdminLoginResponse {
-  token: string
-  venue: {
-    id: string
-    slug: string
-    name: string
-  }
-}
-
-export interface WinesResponse {
-  wines: WineWithRatings[]
-  venue: {
-    id: string
-    name: string
-  }
-}
-
-// ============================================
-// VENUE INPUT TYPES
-// ============================================
-
-export interface VenueCreateInput {
-  slug: string
-  name: string
-  description?: string
-  email?: string
-  latitude?: number
-  longitude?: number
-  address?: string
-  city?: string
-}
-
-export interface VenueUpdateInput extends Partial<VenueCreateInput> {}
-
-// ============================================
-// NEARBY VENUES TYPES
-// ============================================
-
-export interface NearbyVenuesRequest {
-  latitude: number
-  longitude: number
-  radius?: number // Default 10km
-  limit?: number // Default 10
-}
-
-export interface NearbyVenuesResponse {
-  venues: VenueWithDistance[]
-  userLocation: {
-    latitude: number
-    longitude: number
-  }
 }
 
 export interface WineCreateInput {
@@ -296,32 +227,6 @@ export interface BulkImportResponse {
     error: string
   }>
 }
-
-// ============================================
-// PAGINATION TYPES
-// ============================================
-
-export interface PaginationParams {
-  limit?: number
-  cursor?: string
-  search?: string
-  wine_type?: WineType | 'all'
-  sortBy?: 'name' | 'price' | 'created_at' | 'wine_type'
-  sortOrder?: 'asc' | 'desc'
-}
-
-export interface PaginationInfo {
-  nextCursor: string | null
-  hasMore: boolean
-  total: number
-}
-
-export interface PaginatedResponse<T> {
-  data: T[]
-  pagination: PaginationInfo
-}
-
-export type WinesPaginatedResponse = PaginatedResponse<WineWithRatings>
 
 // ============================================
 // LABEL SCAN TYPES

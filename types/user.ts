@@ -22,11 +22,6 @@ export interface UserProfile {
   updated_at: string
 }
 
-export interface UserProfileUpdate {
-  display_name?: string | null
-  avatar_url?: string | null
-}
-
 // ============================================
 // GDPR CONSENTS
 // ============================================
@@ -35,12 +30,6 @@ export interface ConsentUpdate {
   gdpr_consent?: boolean // When true, sets gdpr_consent_at to NOW()
   profiling_consent?: boolean
   marketing_consent?: boolean
-}
-
-export interface ConsentStatus {
-  gdpr_consent_at: string | null
-  profiling_consent: boolean
-  marketing_consent: boolean
 }
 
 // ============================================
@@ -72,13 +61,6 @@ export interface ChatSessionCreate {
   summary?: ChatSessionSummary
   message_count?: number
   wines_mentioned?: string[]
-}
-
-export interface ChatSessionUpdate {
-  summary?: ChatSessionSummary
-  message_count?: number
-  wines_mentioned?: string[]
-  ended_at?: string
 }
 
 // ============================================
@@ -201,15 +183,6 @@ export interface UserDataExport {
   preferences: InferredPreferences | Record<string, never>
   wine_scans: WineScan[]
   memories: MemoryFragment[]
-}
-
-// ============================================
-// API TYPES
-// ============================================
-
-export interface UserProfileResponse {
-  profile: UserProfile | null
-  preferences: InferredPreferences | null
 }
 
 export interface AuthState {

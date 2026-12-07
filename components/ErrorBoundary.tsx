@@ -81,22 +81,6 @@ export class ErrorBoundary extends Component<Props, State> {
 }
 
 /**
- * Higher-order component to wrap a component with error boundary
- */
-export function withErrorBoundary<P extends object>(
-  WrappedComponent: React.ComponentType<P>,
-  fallback?: ReactNode
-) {
-  return function WithErrorBoundaryWrapper(props: P) {
-    return (
-      <ErrorBoundary fallback={fallback}>
-        <WrappedComponent {...props} />
-      </ErrorBoundary>
-    )
-  }
-}
-
-/**
  * Lightweight error boundary specifically for scan functionality.
  * Shows a minimal error UI that doesn't disrupt the chat flow.
  */

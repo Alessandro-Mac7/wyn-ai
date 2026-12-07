@@ -108,21 +108,6 @@ export async function signOut(): Promise<{ success: boolean; error?: string }> {
 }
 
 /**
- * Get current user session
- */
-export async function getCurrentUser() {
-  const supabase = createSupabaseBrowserClient()
-
-  const { data: { user }, error } = await supabase.auth.getUser()
-
-  if (error || !user) {
-    return null
-  }
-
-  return user
-}
-
-/**
  * Subscribe to auth state changes
  */
 export function onAuthStateChange(callback: (user: { id: string; email?: string } | null) => void) {

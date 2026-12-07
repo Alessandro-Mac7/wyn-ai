@@ -306,27 +306,3 @@ export async function chat(messages: ChatMessage[]): Promise<LLMResponse> {
 // UTILITY FUNCTIONS
 // ============================================
 
-/**
- * Returns current provider info for debugging
- */
-export function getProviderInfo(): { provider: string; model: string } {
-  try {
-    const config = getConfig()
-    return { provider: config.provider, model: config.model }
-  } catch {
-    return { provider: 'none', model: 'none' }
-  }
-}
-
-/**
- * Returns all available providers based on configured API keys
- */
-export function getAvailableProviders(): LLMProvider[] {
-  const providers: LLMProvider[] = []
-
-  if (process.env.GROQ_API_KEY) providers.push('groq')
-  if (process.env.OPENAI_API_KEY) providers.push('openai')
-  if (process.env.ANTHROPIC_API_KEY) providers.push('anthropic')
-
-  return providers
-}

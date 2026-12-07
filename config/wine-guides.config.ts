@@ -71,6 +71,3 @@ export const WINE_GUIDES: WineGuide[] = [
   },
 ]
 
-export function getGuideById(id: string): WineGuide | undefined {
-  return WINE_GUIDES.find(guide => guide.id === id)
-}

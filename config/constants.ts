@@ -33,12 +33,6 @@ export const ENRICHMENT_RETRY_DELAY_MS = 1000
 /** OpenAI embedding model */
 export const EMBEDDING_MODEL = 'text-embedding-3-small'
 
-/** Dimensions of the embedding vector */
-export const EMBEDDING_DIMENSIONS = 1536
-
-/** Maximum texts per OpenAI embeddings API call */
-export const EMBEDDING_BATCH_SIZE = 2048
-
 /** Maximum retry attempts for embedding API calls */
 export const EMBEDDING_MAX_RETRIES = 3
 
@@ -58,9 +52,6 @@ export const SEARCH_DEBOUNCE_MS = 300
 // ============================================
 // FILE UPLOADS
 // ============================================
-
-/** Maximum CSV file size (5MB) */
-export const CSV_MAX_FILE_SIZE = 5 * 1024 * 1024
 
 // ============================================
 // RAG (Retrieval Augmented Generation)
@@ -143,5 +134,3 @@ export const MEMORY_DEDUP_THRESHOLD = 0.9
 /** Number of memories to retrieve by default */
 export const MEMORY_TOP_K = 5
 
-/** Maximum fragments to extract per session */
-export const MEMORY_MAX_FRAGMENTS_PER_SESSION = 5

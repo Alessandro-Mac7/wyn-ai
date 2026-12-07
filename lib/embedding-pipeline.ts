@@ -7,7 +7,7 @@
 
 import { WineWithRatings } from '@/types'
 import { embedText, generateContentHash } from './embeddings'
-import { wineToChunkText, wineToChunkTextWithKnowledge } from './wine-chunks'
+import { wineToChunkTextWithKnowledge } from './wine-chunks'
 import { getWineKnowledge } from './wine-knowledge'
 import { supabaseAdmin } from './supabase-auth-server'
 
@@ -38,88 +38,6 @@ interface VenueEmbeddingStats {
 // ============================================
 // SINGLE WINE EMBEDDING
 // ============================================
-
-/**
- * Embeds a single wine.
- * Generates chunk text, checks for changes via hash, and upserts embedding.
- *
- * @param wineId - Wine ID to embed
- * @returns true on success, false on failure
- */
-export async function embedWine(wineId: string): Promise<boolean> {
-  try {
-    console.log(`[EMBEDDING] Processing wine ${wineId}`)
-
-    // 1. Fetch wine with ratings
-    const { data: wine, error: wineError } = await supabaseAdmin
-      .from('wines')
-      .select(`
-        *,
-        ratings:wine_ratings(*)
-      `)
-      .eq('id', wineId)
-      .single()
-
-    if (wineError || !wine) {
-      console.error(`[EMBEDDING] Failed to fetch wine ${wineId}:`, wineError)
-      return false
-    }
-
-    const wineWithRatings = wine as unknown as WineWithRatings
-
-    // 2. Fetch wine knowledge if available
-    const knowledge = await getWineKnowledge(wineId)
-
-    // 3. Generate chunk text with knowledge and hash
-    const chunkText = wineToChunkTextWithKnowledge(wineWithRatings, knowledge)
-    const contentHash = generateContentHash(chunkText)
-
-    // 4. Check if embedding exists with same hash (skip if unchanged)
-    const { data: existingEmbedding } = await supabaseAdmin
-      .from('wine_embeddings')
-      .select('content_hash')
-      .eq('wine_id', wineId)
-      .single()
-
-    if (existingEmbedding && existingEmbedding.content_hash === contentHash) {
-      console.log(`[EMBEDDING] Wine ${wineId} unchanged, skipping`)
-      return true
-    }
-
-    // 5. Generate embedding
-    console.log(`[EMBEDDING] Generating embedding for wine ${wineId}`)
-    const embedding = await embedText(chunkText)
-
-    // 6. Upsert into wine_embeddings
-    const { error: upsertError } = await supabaseAdmin
-      .from('wine_embeddings')
-      .upsert({
-        wine_id: wineId,
-        venue_id: wine.venue_id,
-        embedding: embedding,
-        content_text: chunkText,
-        content_hash: contentHash,
-        wine_type: wine.wine_type,
-        price: wine.price,
-        available: wine.available,
-        updated_at: new Date().toISOString(),
-      }, {
-        onConflict: 'wine_id',
-      })
-
-    if (upsertError) {
-      console.error(`[EMBEDDING] Failed to upsert embedding for wine ${wineId}:`, upsertError)
-      return false
-    }
-
-    console.log(`[EMBEDDING] Successfully embedded wine ${wineId}`)
-    return true
-
-  } catch (error) {
-    console.error(`[EMBEDDING] Error embedding wine ${wineId}:`, error)
-    return false
-  }
-}
 
 // ============================================
 // VENUE BATCH EMBEDDING
@@ -339,72 +257,7 @@ export async function syncEmbedding(wineId: string): Promise<boolean> {
 // AVAILABILITY UPDATE (FAST PATH)
 // ============================================
 
-/**
- * Fast update for wine availability without re-embedding.
- * Used when toggling wine availability (no content change).
- *
- * @param wineId - Wine ID
- * @param available - New availability status
- * @returns true on success, false on failure
- */
-export async function updateEmbeddingAvailability(
-  wineId: string,
-  available: boolean
-): Promise<boolean> {
-  try {
-    console.log(`[EMBEDDING] Updating availability for wine ${wineId} to ${available}`)
-
-    const { error } = await supabaseAdmin
-      .from('wine_embeddings')
-      .update({
-        available,
-        updated_at: new Date().toISOString(),
-      })
-      .eq('wine_id', wineId)
-
-    if (error) {
-      console.error(`[EMBEDDING] Failed to update availability for wine ${wineId}:`, error)
-      return false
-    }
-
-    console.log(`[EMBEDDING] Successfully updated availability for wine ${wineId}`)
-    return true
-
-  } catch (error) {
-    console.error(`[EMBEDDING] Error updating availability for wine ${wineId}:`, error)
-    return false
-  }
-}
-
 // ============================================
 // DELETE EMBEDDING
 // ============================================
 
-/**
- * Deletes embedding when wine is deleted.
- *
- * @param wineId - Wine ID
- * @returns true on success, false on failure
- */
-export async function deleteEmbedding(wineId: string): Promise<boolean> {
-  try {
-    console.log(`[EMBEDDING] Deleting embedding for wine ${wineId}`)
-
-    const { error } = await supabaseAdmin
-      .from('wine_embeddings')
-      .delete()
-      .eq('wine_id', wineId)
-
-    if (error) {
-      console.error(`[EMBEDDING] Failed to delete embedding for wine ${wineId}:`, error)
-      return false
-    }
-
-    console.log(`[EMBEDDING] Successfully deleted embedding for wine ${wineId}`)
-    return true
-
-  } catch (error) {
-    console.error(`[EMBEDDING] Error deleting embedding for wine ${wineId}:`, error)
-    return false
-  }
-}

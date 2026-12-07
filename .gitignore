@@ -36,8 +36,3 @@ next-env.d.ts
 # IDE
 .idea/
 .vscode/
-
-# Capacitor native projects
-/ios/
-/android/
-

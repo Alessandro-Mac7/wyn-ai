@@ -132,30 +132,3 @@ export function isAppInstalled(): boolean {
   return false
 }
 
-/**
- * Check if PWA features are supported in current browser
- * @returns boolean - true if service workers are supported
- */
-export function isPWASupported(): boolean {
-  if (typeof window === 'undefined') {
-    return false
-  }
-
-  return 'serviceWorker' in navigator
-}
-
-/**
- * Get install prompt availability status
- * Useful for debugging
- */
-export function getInstallPromptStatus(): {
-  isAvailable: boolean
-  isInstalled: boolean
-  isSupported: boolean
-} {
-  return {
-    isAvailable: deferredPrompt !== null,
-    isInstalled: isAppInstalled(),
-    isSupported: isPWASupported()
-  }
-}

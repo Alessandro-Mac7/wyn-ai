@@ -152,15 +152,3 @@ export function withRateLimit(
   return null
 }
 
-/**
- * Add rate limit headers to a response
- */
-export function addRateLimitHeaders(
-  response: NextResponse,
-  result: RateLimitResult
-): NextResponse {
-  response.headers.set('X-RateLimit-Limit', String(result.limit))
-  response.headers.set('X-RateLimit-Remaining', String(result.remaining))
-  response.headers.set('X-RateLimit-Reset', String(result.resetIn))
-  return response
-}

@@ -1,5 +1,5 @@
 import type { ChatMessage } from '@/types'
-import type { ChatSession, ChatSessionCreate, ChatSessionSummary } from '@/types/user'
+import type { ChatSessionCreate, ChatSessionSummary } from '@/types/user'
 
 // ============================================
 // SESSION SYNC UTILITIES
@@ -186,19 +186,3 @@ export async function forceSyncSession(params: {
   return syncSessionToServer({ ...params, sessionId: pendingSessionId || params.sessionId })
 }
 
-/**
- * Fetch user's recent chat sessions
- */
-export async function fetchUserSessions(limit = 10): Promise<ChatSession[]> {
-  try {
-    const response = await fetch(`/api/chat-session?limit=${limit}`)
-    if (!response.ok) {
-      return []
-    }
-    const data = await response.json()
-    return data.sessions || []
-  } catch (error) {
-    console.error('Failed to fetch sessions:', error)
-    return []
-  }
-}

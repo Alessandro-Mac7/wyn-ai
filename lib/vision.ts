@@ -435,10 +435,3 @@ export function validateImageData(dataUrl: string): {
   }
 }
 
-/**
- * Returns the current vision provider being used
- * Useful for debugging and logging
- */
-export function getCurrentVisionProvider(): VisionProvider {
-  return getVisionProvider().provider
-}

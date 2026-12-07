@@ -5,10 +5,6 @@
 
 import type { ScanResult } from '@/types'
 
-// Known wine image sources
-const VIVINO_SEARCH_URL = 'https://www.vivino.com/search/wines'
-const WINE_SEARCHER_URL = 'https://www.wine-searcher.com/find'
-
 /**
  * Build a search query from scan result
  */
@@ -20,27 +16,6 @@ function buildSearchQuery(scan: ScanResult): string {
   if (scan.year) parts.push(String(scan.year))
 
   return parts.join(' ').trim()
-}
-
-/**
- * Build Vivino search URL for a wine
- * Users can click through to see the wine on Vivino
- */
-export function buildVivinoSearchUrl(scan: ScanResult): string {
-  const query = buildSearchQuery(scan)
-  if (!query) return ''
-
-  return `${VIVINO_SEARCH_URL}?q=${encodeURIComponent(query)}`
-}
-
-/**
- * Build Wine-Searcher search URL for a wine
- */
-export function buildWineSearcherUrl(scan: ScanResult): string {
-  const query = buildSearchQuery(scan)
-  if (!query) return ''
-
-  return `${WINE_SEARCHER_URL}/${encodeURIComponent(query.replace(/\s+/g, '+'))}`
 }
 
 /**
@@ -107,18 +82,3 @@ export async function searchWineImage(scan: ScanResult): Promise<string | null> 
   return null
 }
 
-/**
- * Get a placeholder wine image based on wine type
- */
-export function getWineTypePlaceholder(wineType?: string | null): string {
-  // Using Unsplash source for consistent wine images
-  const typeImages: Record<string, string> = {
-    red: 'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&h=280&fit=crop',
-    white: 'https://images.unsplash.com/photo-1558001731-c9def89e98cc?w=200&h=280&fit=crop',
-    rose: 'https://images.unsplash.com/photo-1558001731-c9def89e98cc?w=200&h=280&fit=crop',
-    sparkling: 'https://images.unsplash.com/photo-1594787318286-3d835c1d207f?w=200&h=280&fit=crop',
-    dessert: 'https://images.unsplash.com/photo-1474722883778-792e7990302f?w=200&h=280&fit=crop',
-  }
-
-  return typeImages[wineType || 'red'] || typeImages.red
-}
