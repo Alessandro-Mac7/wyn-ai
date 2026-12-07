@@ -17,6 +17,13 @@ const config: Config = {
       },
     },
     extend: {
+      // Full height means the visible page inside the safe areas (see globals.css).
+      minHeight: { screen: 'var(--app-height)' },
+      height: { screen: 'var(--app-height)' },
+      fontFamily: {
+        sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],
+        display: ['var(--font-display)', 'Georgia', 'serif'],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",

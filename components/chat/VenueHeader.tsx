@@ -58,7 +58,7 @@ export function VenueHeader({
         {/* Venue name — centered */}
         <div className="flex items-center justify-center gap-2 mb-2">
           <MapPin className="h-3.5 w-3.5 text-wine shrink-0" />
-          <h1 className="mina-regular text-base sm:text-lg uppercase truncate text-center">
+          <h1 className="font-display text-base sm:text-lg uppercase truncate text-center">
             {venue.name}
           </h1>
           <AnimatePresence>

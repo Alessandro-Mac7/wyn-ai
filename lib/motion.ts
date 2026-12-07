@@ -3,21 +3,9 @@
 
 import { Variants, Transition } from 'framer-motion'
 
-// Standard transitions
-export const springTransition: Transition = {
-  type: 'spring',
-  stiffness: 300,
-  damping: 30,
-}
-
 export const easeOutTransition: Transition = {
   duration: 0.2,
   ease: [0, 0, 0.2, 1],
-}
-
-export const easeInTransition: Transition = {
-  duration: 0.15,
-  ease: [0.4, 0, 1, 1],
 }
 
 // Message animations
@@ -48,18 +36,6 @@ export const typingContainerVariants: Variants = {
   },
 }
 
-export const typingDotVariants: Variants = {
-  bounce: (i: number) => ({
-    y: [0, -6, 0],
-    transition: {
-      duration: 0.6,
-      repeat: Infinity,
-      delay: i * 0.1,
-      ease: 'easeInOut',
-    },
-  }),
-}
-
 // Quick suggestion pills
 export const suggestionContainerVariants: Variants = {
   hidden: { opacity: 0 },
@@ -78,12 +54,6 @@ export const suggestionItemVariants: Variants = {
     y: 0,
     transition: easeOutTransition,
   },
-}
-
-// Mode toggle sliding pill
-export const togglePillVariants: Variants = {
-  chat: { x: 0 },
-  venue: { x: '100%' },
 }
 
 // Input states
@@ -136,42 +106,6 @@ export const modalVariants: Variants = {
       duration: 0.15,
       ease: [0.4, 0, 1, 1],
     },
-  },
-}
-
-// Card interactions
-export const cardVariants: Variants = {
-  idle: {
-    scale: 1,
-    boxShadow: '0 4px 12px rgba(0, 0, 0, 0.15)',
-  },
-  hover: {
-    scale: 1.02,
-    y: -2,
-    boxShadow: '0 8px 24px rgba(0, 0, 0, 0.2)',
-    transition: { duration: 0.2 },
-  },
-  tap: {
-    scale: 0.98,
-    boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)',
-  },
-}
-
-// Glass card with hover glow
-export const glassCardVariants: Variants = {
-  idle: {
-    scale: 1,
-    boxShadow: '0 4px 24px rgba(0, 0, 0, 0.2), inset 0 0.5px 0 rgba(255, 255, 255, 0.10)',
-  },
-  hover: {
-    scale: 1.01,
-    y: -1,
-    boxShadow: '0 8px 32px rgba(0, 0, 0, 0.25), 0 0 24px rgba(143, 36, 54, 0.2), inset 0 0.5px 0 rgba(255, 255, 255, 0.10)',
-    transition: { duration: 0.2 },
-  },
-  tap: {
-    scale: 0.99,
-    boxShadow: '0 2px 16px rgba(0, 0, 0, 0.15), inset 0 0.5px 0 rgba(255, 255, 255, 0.10)',
   },
 }
 
@@ -269,4 +203,15 @@ export const listItemVariants: Variants = {
     y: 0,
     transition: easeOutTransition,
   },
+}
+
+// Home page: content that waits for the logo's opening sequence.
+// `custom` is the delay in seconds.
+export const homeRevealVariants: Variants = {
+  hidden: { opacity: 0, y: 10 },
+  visible: (delay: number = 0) => ({
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.4, delay, ease: [0, 0, 0.2, 1] },
+  }),
 }

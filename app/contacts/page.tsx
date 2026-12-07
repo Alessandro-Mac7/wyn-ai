@@ -91,7 +91,7 @@ export default function ContactsPage() {
                 />
               </div>
             </div>
-            <h1 className="mina-bold text-3xl sm:text-4xl mb-3">
+            <h1 className="font-display text-3xl sm:text-4xl mb-3">
               Porta WYN nel Tuo Ristorante
             </h1>
             <p className="text-lg text-muted-foreground max-w-xl mx-auto">

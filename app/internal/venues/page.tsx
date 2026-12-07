@@ -387,7 +387,7 @@ export default function VenueManagementPage() {
               height={36}
               className="w-9 h-9"
             />
-            <span className="mina-regular text-lg">SUPER ADMIN</span>
+            <span className="font-display text-lg">SUPER ADMIN</span>
           </div>
           <div className="flex items-center gap-4">
             {userEmail && (
@@ -490,7 +490,7 @@ export default function VenueManagementPage() {
         {/* Title and Action buttons */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
           <div>
-            <h1 className="mina-regular text-3xl">GESTIONE LOCALI</h1>
+            <h1 className="font-display text-3xl">GESTIONE LOCALI</h1>
             <p className="text-muted-foreground">
               {venues.length} locali registrati
             </p>

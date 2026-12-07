@@ -1,31 +1,24 @@
 import { cn } from '@/lib/utils'
+import { WINE_TYPES } from '@/lib/wine-types'
+import type { WineType } from '@/types'
 
 interface WineTypeBadgeProps {
-  type: 'red' | 'white' | 'rose' | 'sparkling' | 'dessert'
+  type: WineType
   size?: 'sm' | 'md'
   className?: string
 }
 
-const typeConfig = {
-  red: { label: 'Rosso', colorClass: 'bg-wine-type-red/20 text-wine-type-red border-wine-type-red/20' },
-  white: { label: 'Bianco', colorClass: 'bg-wine-type-white/20 text-wine-type-white border-wine-type-white/20' },
-  rose: { label: 'Rosé', colorClass: 'bg-wine-type-rose/20 text-wine-type-rose border-wine-type-rose/20' },
-  sparkling: { label: 'Spumante', colorClass: 'bg-wine-type-sparkling/20 text-wine-type-sparkling border-wine-type-sparkling/20' },
-  dessert: { label: 'Dessert', colorClass: 'bg-wine-type-dessert/20 text-wine-type-dessert border-wine-type-dessert/20' },
-} as const
-
 export function WineTypeBadge({ type, size = 'sm', className }: WineTypeBadgeProps) {
-  const config = typeConfig[type] || typeConfig.red
-
+  const config = WINE_TYPES[type] ?? WINE_TYPES.red
   return (
     <span
       className={cn(
-        'glass-badge inline-flex items-center font-medium rounded-full',
-        config.colorClass,
+        'inline-flex items-center gap-1.5 rounded-full border font-medium text-foreground',
         size === 'sm' ? 'px-2 py-0.5 text-[10px]' : 'px-2.5 py-1 text-xs',
         className
       )}
     >
+      <span className={cn('h-2 w-2 shrink-0 rounded-full', config.bg)} aria-hidden />
       {config.label}
     </span>
   )

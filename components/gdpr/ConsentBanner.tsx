@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Button } from '@/components/ui/button'
-import { Cookie, X, Settings2 } from 'lucide-react'
+import { Cookie, Settings2 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 // Consent preferences stored in localStorage
@@ -107,9 +107,9 @@ export function ConsentBanner({ onConsentChange }: ConsentBannerProps) {
         animate={{ y: 0, opacity: 1 }}
         exit={{ y: 100, opacity: 0 }}
         transition={{ type: 'spring', stiffness: 300, damping: 30 }}
-        className="fixed bottom-0 left-0 right-0 z-50 p-4"
+        className="fixed bottom-0 left-0 right-0 z-50 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]"
       >
-        <div className="max-w-2xl mx-auto glass-card rounded-xl overflow-hidden">
+        <div className="max-w-2xl mx-auto rounded-xl overflow-hidden border bg-card text-card-foreground shadow-lg">
           {/* Main banner content */}
           <div className="p-4 sm:p-6">
             <div className="flex items-start gap-3">

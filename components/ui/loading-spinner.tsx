@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import { WynRing } from '@/components/brand'
 import { cn } from '@/lib/utils'
 
 interface LoadingSpinnerProps {
@@ -25,14 +25,7 @@ export function LoadingSpinner({
   return (
     <div className={cn('flex flex-col items-center justify-center gap-4', className)}>
       <div className="relative">
-        <Image
-          src="/wyn-icon.ico"
-          alt="WYN"
-          width={size === 'sm' ? 32 : size === 'md' ? 48 : 64}
-          height={size === 'sm' ? 32 : size === 'md' ? 48 : 64}
-          className={cn(sizeClasses[size], 'animate-toast')}
-          priority
-        />
+<WynRing state="thinking" size={size === 'sm' ? 32 : size === 'md' ? 48 : 64} className={sizeClasses[size]} />
       </div>
       {message && (
         <div className="text-center">
