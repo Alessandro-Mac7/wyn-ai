@@ -8,8 +8,8 @@
   "display": "standalone",
   "orientation": "portrait",
   "lang": "it",
-  "background_color": "#171312",
-  "theme_color": "#171312",
+  "background_color": "#190B12",
+  "theme_color": "#190B12",
   "categories": ["food", "lifestyle"],
   "icons": [
     {
