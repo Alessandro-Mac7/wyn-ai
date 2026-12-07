@@ -80,6 +80,11 @@ export function useChat(): UseChatReturn {
     async (content: string) => {
       if (!content.trim() || isLoading) return
 
+      if (!venueSlug) {
+        setError('Seleziona un locale per iniziare.')
+        return
+      }
+
       // Add user message to session
       const userMessage: ChatMessage = { role: 'user', content }
       addMessage(userMessage)

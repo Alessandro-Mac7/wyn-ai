@@ -10,7 +10,6 @@ import { useChat } from '@/hooks/useChat'
 import { useVenue, useRecentVenues } from '@/hooks/useVenue'
 import {
   ChatMessages,
-  ModeToggle,
   VenueHeader,
   VenueInfoCard,
   VenueSelector,
@@ -23,10 +22,10 @@ import { cn } from '@/lib/utils'
 import { inputVariants } from '@/lib/motion'
 import type { ChatMessage, ScanLabelResponse, ScanResult, WineWithRatings } from '@/types'
 
-// Initial AI welcome message for general chat
-const INITIAL_MESSAGE: ChatMessage = {
+// Shown when no venue is selected: the sommelier only works on a venue's wine list
+const NO_VENUE_MESSAGE: ChatMessage = {
   role: 'assistant',
-  content: 'Buonasera! Sono WYN, il tuo sommelier AI. Sono qui per aiutarti a scoprire il vino perfetto per la tua serata. Cosa ti va stasera?',
+  content: 'Buonasera! Sono WYN, il tuo sommelier AI. Seleziona il locale in cui ti trovi e ti consiglio dalla sua carta dei vini.',
 }
 
 // Initial AI welcome message for venue chat (dynamic)
@@ -70,7 +69,7 @@ function ChatPageContent() {
   const searchParams = useSearchParams()
 
   // Session state (persisted)
-  const { mode, venueData, filters, setFilters, setMode, clearConversation } = useSession()
+  const { venueData, filters, setFilters, clearConversation } = useSession()
 
   // Chat and venue hooks
   const { messages, isLoading, error, sendMessage } = useChat()
@@ -245,7 +244,7 @@ function ChatPageContent() {
     setImagePreview(null)
   }, [sendMessage])
 
-  // Handle asking about a scanned wine (general mode)
+  // Handle asking about a scanned wine that is not on the venue's list
   const handleAskAboutScannedWine = useCallback((scanned: ScanResult) => {
     const parts = [scanned.name || 'questo vino']
     if (scanned.producer) parts.push(`di ${scanned.producer}`)
@@ -257,8 +256,7 @@ function ChatPageContent() {
     setImagePreview(null)
   }, [sendMessage])
 
-  // Determine if we're in venue mode
-  const isVenueMode = mode === 'venue'
+  const isVenueMode = !!venue
 
   // Handle venue selection from the bar
   const handleOpenVenueSelector = useCallback(() => {
@@ -271,28 +269,13 @@ function ChatPageContent() {
     await loadVenue(slug)
   }, [loadVenue])
 
-  // Switch to general chat — keeps venue in memory
-  const handleSwitchToChat = useCallback(() => {
-    setMode('general')
-    setShowVenueInfo(false)
-    setShowWinePanel(false)
-  }, [setMode])
-
-  // Switch back to venue mode (venue still loaded)
-  const handleSwitchToVenue = useCallback(() => {
-    if (venue) {
-      setMode('venue')
-    } else {
-      setShowVenueSelector(true)
-    }
-  }, [venue, setMode])
-
-  // Clear venue entirely (X button) — clears venue and opens selector
+  // Change venue: clears current venue and conversation, then opens the selector
   const handleClearVenue = useCallback(() => {
     clearVenue()
     clearConversation()
     setShowVenueInfo(false)
     setShowWinePanel(false)
+    setShowVenueSelector(true)
   }, [clearVenue, clearConversation])
 
   // Toggle venue info card
@@ -303,12 +286,6 @@ function ChatPageContent() {
   // Toggle wine menu panel
   const handleWineMenuToggle = useCallback(() => {
     setShowWinePanel(prev => !prev)
-  }, [])
-
-  // Handle CTA actions (scan QR or discover venues)
-  const handleCtaAction = useCallback((action: 'scan-qr' | 'discover-venues') => {
-    // Both actions should open the venue selector
-    setShowVenueSelector(true)
   }, [])
 
   // Handle send message
@@ -336,14 +313,14 @@ function ChatPageContent() {
   const canSend = input.trim() && !isLoading
   const placeholder = venue
     ? 'Chiedi dei vini del locale...'
-    : 'Chiedimi del vino, abbinamenti, regioni...'
+    : 'Seleziona un locale per iniziare'
 
-  // Show initial message for both chat modes when no messages
+  // Show a welcome message when there are no messages yet
   const displayMessages = messages.length > 0
     ? messages
     : isVenueMode && venue
       ? [getVenueWelcomeMessage(venue.name)]
-      : [INITIAL_MESSAGE]
+      : [NO_VENUE_MESSAGE]
 
   // Calculate user message count for install prompt
   const userMessageCount = messages.filter(m => m.role === 'user').length
@@ -352,16 +329,16 @@ function ChatPageContent() {
     <div className="fixed inset-0 flex flex-col overflow-hidden">
       {/* Main content - no padding on mobile since sidebar is hidden */}
       <main id="main-content" className="pl-0 sm:pl-20 flex-1 flex flex-col min-h-0">
-          {/* Top bar: ModeToggle + VenueHeader */}
+        {/* Top bar: select or change venue */}
         {!venueLoading && (
           <div className="shrink-0 z-20 flex items-center justify-center px-4 py-2">
-            <ModeToggle
-              isVenueMode={isVenueMode}
-              venueName={venue?.name}
-              onSelectVenue={handleSwitchToVenue}
-              onCloseVenue={handleSwitchToChat}
-              onClearVenue={handleClearVenue}
-            />
+            <button
+              type="button"
+              onClick={venue ? handleClearVenue : handleOpenVenueSelector}
+              className="glass-badge rounded-full px-4 py-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors"
+            >
+              {venue ? 'Cambia locale' : 'Seleziona locale'}
+            </button>
           </div>
         )}
         <AnimatePresence mode="wait">
@@ -409,7 +386,7 @@ function ChatPageContent() {
                     <h3 className="font-semibold text-status-warning">Locale non trovato</h3>
                     <p className="text-sm text-muted-foreground mt-1">
                       Il codice del locale non è valido o il locale non esiste più.
-                      Puoi continuare in modalità generale o cercare un altro locale.
+                      Cerca un altro locale per continuare.
                     </p>
                     <div className="flex gap-3 mt-3">
                       <button
@@ -420,12 +397,6 @@ function ChatPageContent() {
                         className="text-sm font-medium text-wine hover:text-wine-light transition-colors"
                       >
                         Cerca locale
-                      </button>
-                      <button
-                        onClick={() => setVenueErrorDismissed(true)}
-                        className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-                      >
-                        Continua in generale
                       </button>
                     </div>
                   </div>
@@ -496,8 +467,6 @@ function ChatPageContent() {
                 <ChatMessages
                   messages={displayMessages}
                   isLoading={isLoading}
-                  mode={mode}
-                  onCtaAction={handleCtaAction}
                 />
               </div>
             </div>
@@ -590,7 +559,7 @@ function ChatPageContent() {
                     onFocus={handleInputFocus}
                     onBlur={() => setIsFocused(false)}
                     placeholder={placeholder}
-                    disabled={isLoading}
+                    disabled={isLoading || !venue}
                     rows={1}
                     aria-label="Scrivi un messaggio"
                     aria-multiline="true"

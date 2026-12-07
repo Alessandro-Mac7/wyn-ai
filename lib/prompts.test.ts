@@ -5,13 +5,11 @@
 import { describe, it, expect } from 'vitest'
 import type { Wine, WineWithRatings, WineRating, ChatMessage } from '@/types'
 import {
-  SYSTEM_PROMPT_GENERAL,
   getVenueSystemPrompt,
   getVenueSystemPromptRAG,
   formatWineListForPrompt,
   formatWineListWithRatings,
   buildChatMessages,
-  GENERAL_SUGGESTIONS,
   VENUE_SUGGESTIONS,
 } from './prompts'
 
@@ -65,39 +63,6 @@ function makeWineWithRatings(
     ratings,
   }
 }
-
-// ============================================
-// SYSTEM_PROMPT_GENERAL
-// ============================================
-
-describe('SYSTEM_PROMPT_GENERAL', () => {
-  it('should contain NO PRICE rule (RULE-004)', () => {
-    expect(SYSTEM_PROMPT_GENERAL).toContain('VINI REALI, NIENTE PREZZI')
-    expect(SYSTEM_PROMPT_GENERAL.toLowerCase()).toContain('mai inventare')
-  })
-
-  it('should mention general mode behavior', () => {
-    expect(SYSTEM_PROMPT_GENERAL).toContain('Non sei in un locale')
-    expect(SYSTEM_PROMPT_GENERAL.toLowerCase()).toContain('tipologie')
-    expect(SYSTEM_PROMPT_GENERAL.toLowerCase()).toContain('regioni')
-  })
-
-  it('should enforce ONE recommendation rule', () => {
-    expect(SYSTEM_PROMPT_GENERAL).toContain('UN SOLO CONSIGLIO')
-    expect(SYSTEM_PROMPT_GENERAL).toContain('ESATTAMENTE UNA raccomandazione')
-  })
-
-  it('should include food pairing logic', () => {
-    expect(SYSTEM_PROMPT_GENERAL.toLowerCase()).toContain('pesce')
-    expect(SYSTEM_PROMPT_GENERAL.toLowerCase()).toContain('carne rossa')
-    expect(SYSTEM_PROMPT_GENERAL.toLowerCase()).toContain('abbinamento')
-  })
-
-  it('should be in Italian', () => {
-    expect(SYSTEM_PROMPT_GENERAL).toContain('Sei WYN')
-    expect(SYSTEM_PROMPT_GENERAL).toContain('Rispondi in italiano')
-  })
-})
 
 // ============================================
 // getVenueSystemPrompt
@@ -521,23 +486,6 @@ describe('buildChatMessages', () => {
 // ============================================
 // SUGGESTIONS CONSTANTS
 // ============================================
-
-describe('GENERAL_SUGGESTIONS', () => {
-  it('should have 3 suggestions', () => {
-    expect(GENERAL_SUGGESTIONS).toHaveLength(3)
-  })
-
-  it('should be in Italian', () => {
-    expect(GENERAL_SUGGESTIONS.join(' ').toLowerCase()).toContain('rosso')
-    expect(GENERAL_SUGGESTIONS.join(' ').toLowerCase()).toMatch(/vini|bollicine/)
-  })
-
-  it('should be helpful suggestions for general mode', () => {
-    const combined = GENERAL_SUGGESTIONS.join(' ')
-    // General mode can mention price ranges (like "sotto 30€") but not specific wine prices
-    expect(combined.toLowerCase()).toMatch(/vini|rosso|bollicine/)
-  })
-})
 
 describe('VENUE_SUGGESTIONS', () => {
   it('should have 3 suggestions', () => {

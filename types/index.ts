@@ -126,14 +126,13 @@ export interface ChatMessage {
 
 export interface ChatRequest {
   message: string
-  venue_slug?: string
+  venue_slug: string
   history?: ChatMessage[]
 }
 
 export interface ChatResponse {
   message: string
-  mode: 'general' | 'venue'
-  venue_name?: string
+  venue_name: string
 }
 
 export interface AdminLoginRequest {

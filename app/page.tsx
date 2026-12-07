@@ -1,19 +1,13 @@
 'use client'
 
-import { useState, useRef, KeyboardEvent, useCallback } from 'react'
+import { useState, useCallback } from 'react'
 import Image from 'next/image'
 import { useRouter } from 'next/navigation'
 import { motion } from 'framer-motion'
-import { Send, MapPin, ChevronRight } from 'lucide-react'
-// Session context not needed - we pass query via URL params
+import { MapPin, ChevronRight } from 'lucide-react'
 import { useVenue, useRecentVenues } from '@/hooks/useVenue'
-import {
-  QuickSuggestions,
-  VenueSelector,
-} from '@/components/chat'
-import { GENERAL_SUGGESTIONS } from '@/lib/prompts'
+import { VenueSelector } from '@/components/chat'
 import { cn } from '@/lib/utils'
-import { inputVariants } from '@/lib/motion'
 
 export default function HomePage() {
   const router = useRouter()
@@ -22,9 +16,6 @@ export default function HomePage() {
 
   // UI state
   const [showVenueSelector, setShowVenueSelector] = useState(false)
-  const [input, setInput] = useState('')
-  const [isFocused, setIsFocused] = useState(false)
-  const textareaRef = useRef<HTMLTextAreaElement>(null)
 
   // Handle venue selection - load venue to session then navigate
   const handleVenueSelect = useCallback(async (slug: string) => {
@@ -34,28 +25,6 @@ export default function HomePage() {
     // Navigate to chat
     router.push('/chat')
   }, [loadVenue, router])
-
-  // Handle send - navigate to chat with query param
-  const handleSend = useCallback(() => {
-    if (input.trim()) {
-      // Navigate to chat page with query param (chat page will send the message)
-      router.push(`/chat?q=${encodeURIComponent(input.trim())}`)
-    }
-  }, [input, router])
-
-  const handleKeyDown = (e: KeyboardEvent<HTMLTextAreaElement>) => {
-    if (e.key === 'Enter' && !e.shiftKey) {
-      e.preventDefault()
-      handleSend()
-    }
-  }
-
-  // Handle quick suggestion - navigate to chat with query param
-  const handleSuggestionSelect = useCallback((suggestion: string) => {
-    router.push(`/chat?q=${encodeURIComponent(suggestion)}`)
-  }, [router])
-
-  const canSend = input.trim().length > 0
 
   return (
     <div className="fixed-safe overflow-hidden">
@@ -150,83 +119,6 @@ export default function HomePage() {
             </p>
           </motion.div>
 
-          {/* Divider */}
-          <motion.div
-            className="flex items-center gap-4 w-full max-w-md mb-6"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.3, delay: 0.2 }}
-          >
-            <div className="flex-1 h-px bg-border" />
-            <span className="text-xs text-muted-foreground">oppure chat generale</span>
-            <div className="flex-1 h-px bg-border" />
-          </motion.div>
-
-          {/* SECONDARY - General chat input (iOS glass style) */}
-          <motion.div
-            className="w-full max-w-2xl"
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.3, delay: 0.25 }}
-          >
-            <motion.div
-              className={cn(
-                'relative flex items-end gap-2 rounded-2xl',
-                'glass-ios'
-              )}
-              variants={inputVariants}
-              animate={isFocused ? 'focused' : 'idle'}
-            >
-              <textarea
-                ref={textareaRef}
-                value={input}
-                onChange={(e) => setInput(e.target.value)}
-                onKeyDown={handleKeyDown}
-                onFocus={() => setIsFocused(true)}
-                onBlur={() => setIsFocused(false)}
-                placeholder="Chiedimi qualsiasi cosa sul vino..."
-                rows={1}
-                aria-label="Scrivi un messaggio"
-                className={cn(
-                  'flex-1 resize-none bg-transparent rounded-2xl px-4 py-2.5 pr-12',
-                  'text-[15px] leading-tight focus:outline-none',
-                  'min-h-[40px] max-h-[40px]', // Fixed single line height
-                  'placeholder:text-muted-foreground/70 placeholder:truncate'
-                )}
-              />
-              <button
-                onClick={handleSend}
-                disabled={!canSend}
-                aria-label="Invia messaggio"
-                className={cn(
-                  'absolute right-2 top-1/2 -translate-y-1/2 p-2 rounded-full',
-                  'transition-all duration-150',
-                  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-wine',
-                  canSend
-                    ? 'bg-wine text-white hover:bg-wine-dark cursor-pointer btn-press'
-                    : 'bg-muted/30 text-muted-foreground/50 cursor-not-allowed'
-                )}
-              >
-                <Send className="h-4 w-4" />
-              </button>
-            </motion.div>
-            <p className="hidden sm:block text-xs text-muted-foreground text-center mt-2">
-              Premi Invio per inviare
-            </p>
-          </motion.div>
-
-          {/* Quick Suggestions */}
-          <motion.div
-            className="mt-6"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.3, delay: 0.35 }}
-          >
-            <QuickSuggestions
-              suggestions={GENERAL_SUGGESTIONS}
-              onSelect={handleSuggestionSelect}
-            />
-          </motion.div>
         </div>
       </main>
 

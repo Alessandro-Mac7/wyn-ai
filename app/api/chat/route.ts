@@ -2,7 +2,6 @@ import { NextRequest, NextResponse } from 'next/server'
 import { chat } from '@/lib/llm'
 import { getVenueBySlug, getWinesWithRatings } from '@/lib/supabase'
 import {
-  SYSTEM_PROMPT_GENERAL,
   getVenueSystemPrompt,
   getVenueSystemPromptRAG,
   buildChatMessages,
@@ -23,7 +22,7 @@ const VALID_ROLES = ['user', 'assistant'] as const
 
 interface ChatRequest {
   message: string
-  venue_slug?: string
+  venue_slug: string
   history?: ChatMessage[]
 }
 
@@ -97,56 +96,54 @@ export async function POST(request: NextRequest) {
       )
     }
 
+    // The sommelier only works on a venue's wine list
+    if (!body.venue_slug) {
+      return NextResponse.json(
+        { error: 'Seleziona un locale per iniziare.' },
+        { status: 400 }
+      )
+    }
+
+    const venue = await getVenueBySlug(body.venue_slug)
+    if (!venue) {
+      return NextResponse.json(
+        { error: 'Venue not found' },
+        { status: 404 }
+      )
+    }
+
     let systemPrompt: string
-    let venueName: string | undefined
-    let mode: 'general' | 'venue' = 'general'
 
-    // Determine mode: venue-specific or general
-    if (body.venue_slug) {
-      const venue = await getVenueBySlug(body.venue_slug)
-      if (!venue) {
-        return NextResponse.json(
-          { error: 'Venue not found' },
-          { status: 404 }
-        )
-      }
+    // Get only available wines with ratings for venue mode (RULE-001)
+    const wines = await getWinesWithRatings(venue.id, true)
 
-      // Get only available wines with ratings for venue mode (RULE-001)
-      const wines = await getWinesWithRatings(venue.id, true)
+    // Decision: RAG path for large catalogs, full context for small ones (RULE-008)
+    if (wines.length > RAG_THRESHOLD && isEmbeddingAvailable()) {
+      // RAG path: parse query → semantic search → build compact prompt
+      const intent = parseQueryIntent(body.message)
+      const ragResult = await searchWinesRAG({
+        venueId: venue.id,
+        query: body.message,
+        topK: RAG_TOP_K,
+        threshold: RAG_SIMILARITY_THRESHOLD,
+        onlyAvailable: true,
+        wineType: intent.wineType,
+        maxPrice: intent.maxPrice,
+        minPrice: intent.minPrice,
+      })
 
-      // Decision: RAG path for large catalogs, full context for small ones (RULE-008)
-      if (wines.length > RAG_THRESHOLD && isEmbeddingAvailable()) {
-        // RAG path: parse query → semantic search → build compact prompt
-        const intent = parseQueryIntent(body.message)
-        const ragResult = await searchWinesRAG({
-          venueId: venue.id,
-          query: body.message,
-          topK: RAG_TOP_K,
-          threshold: RAG_SIMILARITY_THRESHOLD,
-          onlyAvailable: true,
-          wineType: intent.wineType,
-          maxPrice: intent.maxPrice,
-          minPrice: intent.minPrice,
-        })
+      console.log(`[CHAT] RAG path: ${wines.length} total wines, ${ragResult.totalMatched} matched in ${ragResult.searchTimeMs}ms`)
 
-        console.log(`[CHAT] RAG path: ${wines.length} total wines, ${ragResult.totalMatched} matched in ${ragResult.searchTimeMs}ms`)
-
-        // Fallback to full context if RAG returns 0 results (e.g. embeddings not generated yet)
-        if (ragResult.totalMatched === 0) {
-          console.log('[CHAT] RAG returned 0 results, falling back to full context')
-          systemPrompt = getVenueSystemPrompt(venue.name, wines)
-        } else {
-          systemPrompt = getVenueSystemPromptRAG(venue.name, ragResult.ragContext, wines.length)
-        }
-      } else {
-        // Full context path: all wines fit in prompt
+      // Fallback to full context if RAG returns 0 results (e.g. embeddings not generated yet)
+      if (ragResult.totalMatched === 0) {
+        console.log('[CHAT] RAG returned 0 results, falling back to full context')
         systemPrompt = getVenueSystemPrompt(venue.name, wines)
+      } else {
+        systemPrompt = getVenueSystemPromptRAG(venue.name, ragResult.ragContext, wines.length)
       }
-
-      venueName = venue.name
-      mode = 'venue'
     } else {
-      systemPrompt = SYSTEM_PROMPT_GENERAL
+      // Full context path: all wines fit in prompt
+      systemPrompt = getVenueSystemPrompt(venue.name, wines)
     }
 
     // Inject user memories if authenticated + consented (RULE-009)
@@ -192,8 +189,7 @@ export async function POST(request: NextRequest) {
 
     return NextResponse.json({
       message: response.content,
-      mode,
-      venue_name: venueName,
+      venue_name: venue.name,
     })
   } catch (error) {
     console.error('Chat API Error:', error)
