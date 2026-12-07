@@ -139,17 +139,17 @@
    the guest passes through it. The inner ring keeps its own states. */
 .wyn-giant {
   position: absolute;
-  /* It stands high at lunch and comes down with the evening. */
-  top: calc(-1.5rem + var(--sky, 1) * 2.5rem);
-  right: -38vw;
-  width: min(92vw, 30rem);
+  /* Between the header and the greeting, never over either: it stands high at lunch and comes down with the evening. */
+  top: calc(4rem + var(--sky, 1) * 1.25rem);
+  right: -20vw;
+  width: min(68vw, calc(100vh - 28.5rem), 22rem);
   aspect-ratio: 1;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
   animation: wyn-roll-in 1.3s cubic-bezier(.2, .8, .25, 1) both, wyn-float 6s ease-in-out 1.3s infinite;
 }
 @media (min-width: 640px) {
-  .wyn-giant { right: -8rem; }
+  .wyn-giant { right: 2rem; }
 }
 .wyn-giant--leave {
   animation: wyn-pass-through .65s cubic-bezier(.6, 0, .9, .4) forwards;
@@ -255,17 +255,51 @@
   position: absolute;
   top: 0;
   bottom: 0;
-  left: 50%;
-  width: 6px;
-  margin-left: -3px;
-  background: hsl(var(--wyn-rosso));
-  transform-origin: top;
-  animation: wyn-stream 2.3s cubic-bezier(.4, 0, .6, 1) .2s both;
+  left: 44%;
+  width: 28px;
+  margin-left: -14px;
+  overflow: hidden;
+  /* It falls faster and faster, runs, then lets go from the top. */
+  animation: wyn-stream-fall 2.5s linear .2s both, wyn-stream-thin 2.5s ease-in .2s both;
 }
-@keyframes wyn-stream {
-  from { transform: scaleY(0); }
-  18%, 72% { transform: scaleY(1); }
-  to { transform: translateY(100%); }
+.wyn-stream__flow {
+  display: block;
+  width: 100%;
+  height: 200%;
+  animation: wyn-stream-run .55s linear infinite;
+}
+.wyn-stream__flow path { fill: hsl(var(--wyn-rosso)); }
+@keyframes wyn-stream-fall {
+  from { clip-path: inset(0 0 100% 0); animation-timing-function: cubic-bezier(.6, 0, 1, .5); }
+  16% { clip-path: inset(0 0 0 0); }
+  70% { clip-path: inset(0 0 0 0); animation-timing-function: cubic-bezier(.6, 0, 1, .5); }
+  92%, to { clip-path: inset(100% 0 0 0); }
+}
+@keyframes wyn-stream-thin {
+  from, 50% { transform: scaleX(1); }
+  70%, to { transform: scaleX(.4); }
+}
+@keyframes wyn-stream-run {
+  from { transform: translateY(-50%); }
+  to { transform: translateY(0); }
+}
+/* The last drops, after the thread has broken. */
+.wyn-stream__drop {
+  position: absolute;
+  top: 0;
+  left: 44%;
+  width: 5px;
+  height: 9px;
+  margin-left: -2.5px;
+  border-radius: 50% 50% 50% 50% / 35% 35% 65% 65%;
+  background: hsl(var(--wyn-rosso));
+  opacity: 0;
+  animation: wyn-drip .55s cubic-bezier(.6, 0, 1, .5) 2.75s both;
+}
+.wyn-stream__drop--late { width: 4px; height: 7px; margin-left: 0; animation-delay: 3.2s; }
+@keyframes wyn-drip {
+  from { opacity: 1; transform: translateY(-10px) scaleY(.8); }
+  to { opacity: 1; transform: translateY(62vh) scaleY(1.5); }
 }
 .wyn-rise { animation: wyn-rise 1.6s cubic-bezier(.3, .6, .3, 1) .5s both; }
 @keyframes wyn-rise {
@@ -337,21 +371,42 @@
   to { opacity: 0; transform: scale(5); }
 }
 
-/* ---------- The list: the page takes the colour of the wines being read ---------- */
-.wyn-carta,
-.wyn-carta__title { transition: background-color .9s ease, color .9s ease; }
-.wyn-carta--white { --background: 44 62% 86%; }
-.wyn-carta--rose { --background: 355 78% 90%; }
-.wyn-carta--sparkling { --background: 50 58% 91%; }
-.wyn-carta--dessert { --background: 33 62% 80%; }
-/* Reds turn the page over: dark paper, light ink. */
-.wyn-carta--red { --background: var(--wyn-bordeaux); --wine: var(--wyn-cerasuolo); }
-html:has(.wyn-carta--white) { background: hsl(44 62% 86%); }
-html:has(.wyn-carta--rose) { background: hsl(355 78% 90%); }
-html:has(.wyn-carta--sparkling) { background: hsl(50 58% 91%); }
-html:has(.wyn-carta--dessert) { background: hsl(33 62% 80%); }
-html:has(.wyn-carta--red) { background: hsl(var(--wyn-bordeaux)); }
-html:has(.wyn-carta) { transition: background-color .9s ease; }
+/* ---------- The list: each kind of wine is a band of its own colour, and the page passes from one to the next as it scrolls ---------- */
+:root {
+  --carta-red: var(--wyn-bordeaux);
+  --carta-white: 44 62% 86%;
+  --carta-rose: 355 78% 90%;
+  --carta-sparkling: 50 58% 91%;
+  --carta-dessert: 33 62% 80%;
+}
+.wyn-carta-band {
+  margin: 0 -1.5rem;
+  padding: 0 1.5rem 2.5rem;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+/* The colour before fades into this one above the title, where nothing is written. */
+.wyn-carta-band::before,
+.wyn-carta-end {
+  content: '';
+  display: block;
+  height: 6rem;
+  margin: 0 -1.5rem;
+  background: linear-gradient(hsl(var(--from)), hsl(var(--background)));
+}
+.wyn-carta-end { --background: var(--wyn-carta); }
+.wyn-carta-band--white { --background: var(--carta-white); }
+.wyn-carta-band--rose { --background: var(--carta-rose); }
+.wyn-carta-band--sparkling { --background: var(--carta-sparkling); }
+.wyn-carta-band--dessert { --background: var(--carta-dessert); }
+/* Reds turn the paper over: dark paper, light ink. */
+.wyn-carta-band--red {
+  --background: var(--carta-red);
+  --foreground: var(--wyn-carta);
+  --muted-foreground: 345 14% 76%;
+  --wine: var(--wyn-cerasuolo);
+  --wine-light: var(--wyn-cerasuolo);
+}
 
 /* ---------- The turn of a page: wine rises over the screen and leaves from the top ---------- */
 .wyn-turn {
@@ -492,12 +547,11 @@ html:has(.wyn-carta) { transition: background-color .9s ease; }
   .wyn-how__words { animation: none; background-size: 100% 1px; }
   .wyn-pour__wave { animation: none; }
   .wyn-pour__level { transition: none; }
-  .wyn-stream { display: none; }
+  .wyn-stream, .wyn-stream__drop { display: none; }
   .wyn-rise, .wyn-bob { animation: none; }
   .wyn-sign__name { animation: none; clip-path: none; }
   .wyn-sign__line path { animation: none; stroke-dashoffset: 0; }
   .wyn-drop, .wyn-splash { display: none; }
-  .wyn-carta, .wyn-carta__title, html:has(.wyn-carta) { transition: none; }
   .wyn-logo__look { transform: none; transition: none; }
   @keyframes wyn-pulse {
     50% { opacity: .4; }

@@ -7,7 +7,6 @@ import { ArrowLeft } from 'lucide-react'
 import { WynLogo, WynRing } from '@/components/brand'
 import { Button } from '@/components/ui/button'
 import { BUDGETS, dishWeight, type DishGroup } from '@/lib/pairing/questions'
-import { useCurrentSection } from '@/hooks/useCurrentSection'
 import { cn } from '@/lib/utils'
 import { screenVariants } from '@/lib/motion'
 import type { TablePick, TableWine } from '@/types'
@@ -58,8 +57,6 @@ export function TableFlow({ slug, venueName, wines, kitchen, freeText }: TableFl
   // The wine Wyn holds takes the weight of the first dish: pale and quick for a light one, dark and slow for a full one.
   const first = kitchen.flatMap((group) => group.dishes).find((dish) => dish.id === answers.dishes[0]?.id)
   const weight = first ? dishWeight(first.profile) : null
-  // The page takes the colour of the wines being read.
-  const reading = useCurrentSection(list, phase === 'result' || phase === 'browse')
 
   // Once the circles are drawn, bring the first chosen bottle into view.
   useEffect(() => {
@@ -178,7 +175,7 @@ export function TableFlow({ slug, venueName, wines, kitchen, freeText }: TableFl
           initial="hidden"
           animate="visible"
           exit="exit"
-          className={cn('wyn-carta flex min-h-screen flex-col bg-background px-6 pb-10 pt-5 text-foreground', reading === 'red' ? 'wyn-carta--red' : 'theme-light', reading && reading !== 'red' && `wyn-carta--${reading}`)}
+          className="theme-light flex min-h-screen flex-col bg-background px-6 pb-10 pt-5 text-foreground"
         >
           {header}
           <div className="mb-8 mt-8">
@@ -206,7 +203,7 @@ export function TableFlow({ slug, venueName, wines, kitchen, freeText }: TableFl
             )}
           </div>
 
-          <Button onClick={restart} className="mt-10 h-14 self-start rounded-full bg-foreground px-8 text-base text-background hover:bg-foreground/90">
+          <Button onClick={restart} className="mt-2 h-14 self-start rounded-full bg-foreground px-8 text-base text-background hover:bg-foreground/90">
             {phase === 'result' ? 'Cambia piatto' : 'Scegli tu per me'}
           </Button>
 

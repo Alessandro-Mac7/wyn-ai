@@ -44,14 +44,18 @@ export function CircledList({ wines, picks, onOpen }: CircledListProps) {
   const pickIndex = new Map(picks.map((pick, index) => [pick.wineId, index]))
   const chosen = picks.length > 0
 
+  const types = WINE_TYPE_ORDER.filter((type) => wines.some((wine) => wine.wine_type === type))
+  /** The paper's own colour, then each band's: what a band blends from is the one before it. */
+  const from = (index: number) => ({ '--from': index === 0 ? 'var(--wyn-carta)' : `var(--carta-${types[index - 1]})` }) as CSSProperties
+
   return (
-    <div className="flex flex-col gap-8">
-      {WINE_TYPE_ORDER.map((type) => {
+    <div>
+      {types.map((type, at) => {
         const ofType = wines.filter((wine) => wine.wine_type === type)
-        if (ofType.length === 0) return null
         return (
-          <section key={type} data-section={type}>
-            <h2 className="wyn-carta__title sticky top-0 z-10 -mx-6 mb-2 bg-background px-6 py-2 font-display text-4xl italic">{WINE_TYPES[type].plural}</h2>
+          // Each kind of wine is a band of its own colour: scrolling, the page passes from one to the next.
+          <section key={type} className={`wyn-carta-band wyn-carta-band--${type}`} style={from(at)}>
+            <h2 className="sticky top-0 z-10 -mx-6 mb-2 bg-background px-6 py-2 font-display text-4xl italic">{WINE_TYPES[type].plural}</h2>
             <ul>
               {ofType.map((wine) => {
                 const index = pickIndex.get(wine.id)
@@ -88,6 +92,7 @@ export function CircledList({ wines, picks, onOpen }: CircledListProps) {
           </section>
         )
       })}
+      <div aria-hidden className="wyn-carta-end" style={from(types.length)} />
     </div>
   )
 }
