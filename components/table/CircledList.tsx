@@ -13,7 +13,7 @@ interface CircledListProps {
 }
 
 /** A closed loop drawn by hand, stretched over the row it circles. */
-const PEN_LOOP = 'M12 22C10 6 80 3 130 4c40 1 62 6 60 18-2 13-60 16-110 15C40 36 8 34 12 20c2-8 30-13 60-14'
+export const PEN_LOOP = 'M12 22C10 6 80 3 130 4c40 1 62 6 60 18-2 13-60 16-110 15C40 36 8 34 12 20c2-8 30-13 60-14'
 
 function Row({ wine }: { wine: TableWine }) {
   return (

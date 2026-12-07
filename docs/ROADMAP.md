@@ -31,7 +31,7 @@ Order:
 3. Guest entry. Done: home, and the QR landing (`app/v/[slug]`) with the giant ring.
 4. Table flow, built together with the pairing engine (item 4 above). Done in a first version at `app/v/[slug]/table`: word questions, the circled list, the labels. Seen only with sample picks: the demo venue has no wine linked to the registry yet. The old chat, sidebar, history, label scanning, venue discovery, guest accounts with memory, and the install prompt are deleted, with the model, retrieval and enrichment code only they used.
 
-The guest enters from the QR code without signing in; accounts are for restaurateurs. The home says to scan the QR; `/find` searches a venue by name. The legal text is one page, `/privacy`, a draft the owner still has to have checked. The internal venues page is rebuilt on `AdminShell` and `SidePanel`, not yet seen signed in. No old screen is left.
+The guest enters from the QR code without signing in; accounts are for restaurateurs. The home searches a venue by name and links to `/come-funziona`, which explains the product and holds the link for restaurateurs. The legal text is one page, `/privacy`, a draft the owner still has to have checked. The internal venues page is rebuilt on `AdminShell` and `SidePanel`, not yet seen signed in. No old screen is left.
 
 ## Validation, not yet done
 

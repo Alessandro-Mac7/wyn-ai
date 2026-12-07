@@ -5,7 +5,9 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowLeft, X } from 'lucide-react'
 import { useKeyboardTrap } from '@/hooks/useKeyboardTrap'
 import { slotName } from '@/lib/pairing/questions'
-import { screenVariants, wordListVariants, wordVariants } from '@/lib/motion'
+import { Line } from '@/components/ui/Line'
+import { StepBars } from '@/components/ui/StepBars'
+import { screenVariants, wordListVariants } from '@/lib/motion'
 import { formatPrice } from '@/lib/utils'
 import type { StoryText, TablePick, TableWine, WineStory } from '@/types'
 import { OriginMap } from './OriginMap'
@@ -30,15 +32,6 @@ interface Chapter {
 }
 
 const capital = (text: string) => text.charAt(0).toUpperCase() + text.slice(1)
-
-/** A line that arrives with the others of its chapter. */
-function Line({ className, children }: { className?: string; children: ReactNode }) {
-  return (
-    <motion.div variants={wordVariants} className={className}>
-      {children}
-    </motion.div>
-  )
-}
 
 /** How a chapter's title is set: under the map it leaves room, the grape's name is shouted. */
 const TITLE_LOOKS = {
@@ -258,10 +251,8 @@ export function WineJourney({ wines, start, onClose }: WineJourneyProps) {
       exit="exit"
       className="fixed inset-0 z-40 flex flex-col bg-background pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-[max(1.25rem,env(safe-area-inset-top))] text-foreground"
     >
-      <div className="flex gap-1.5 px-6" aria-hidden>
-        {chapters.map((each, index) => (
-          <span key={each.id} className={`h-[3px] flex-1 rounded-full transition-colors ${index <= at.step ? 'bg-foreground' : 'bg-foreground/25'}`} />
-        ))}
+      <div className="px-6">
+        <StepBars count={chapters.length} at={at.step} />
       </div>
 
       <header className="flex items-start justify-between gap-4 px-6 pt-4">

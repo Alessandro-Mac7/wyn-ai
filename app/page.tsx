@@ -3,7 +3,8 @@
 import { useState, useCallback, useEffect, useRef } from 'react'
 import { motion } from 'framer-motion'
 import Link from 'next/link'
-import { WynLogo, type RingState } from '@/components/brand'
+import { WynLogo, WynRing, type RingState } from '@/components/brand'
+import { VenueSearch } from '@/components/home/VenueSearch'
 import { homeRevealVariants } from '@/lib/motion'
 
 const INTRO_SEEN_KEY = 'wyn-intro-seen'
@@ -24,6 +25,8 @@ export default function HomePage() {
   // True only while the sequence runs, so later state changes do not replay it.
   const [introPlaying, setIntroPlaying] = useState(false)
   const [ring, setRing] = useState<RingState>('idle')
+  /** While the guest writes the venue's name, the ring listens. */
+  const [typing, setTyping] = useState(false)
   const logoRef = useRef<HTMLButtonElement>(null)
   const gestureTimer = useRef<ReturnType<typeof setTimeout>>()
 
@@ -95,57 +98,57 @@ export default function HomePage() {
   const ctaDelay = intro ? INTRO_MS / 1000 - 0.1 : 0.15
 
   return (
-    <div className="fixed-safe overflow-hidden" onPointerMove={handlePointerMove}>
-      {/* Main content */}
-      <main id="main-content" className="h-full flex flex-col">
-        <div className="flex-1 flex flex-col items-center justify-center p-4 sm:p-8 overflow-hidden">
-          {/* Logo: the ring in the glass is the sommelier's alter ego */}
-          <div className="flex items-center justify-center mb-6 h-28 sm:h-36">
-            {intro !== null && (
-              <button
-                ref={logoRef}
-                type="button"
-                onClick={() => !introPlaying && gesture('hello')}
-                aria-label="WYN"
-                className="rounded-2xl p-2 text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-wine"
-              >
-                <WynLogo intro={introPlaying} state={introPlaying ? 'idle' : ring} label="" className="h-24 sm:h-32" />
-              </button>
-            )}
-          </div>
+    <div className="fixed-safe overflow-y-auto" onPointerMove={handlePointerMove}>
+      <main id="main-content" className="mx-auto flex min-h-full max-w-md flex-col px-6 pb-5 pt-8">
+        {/* Logo: the ring in the glass is the sommelier's alter ego */}
+        <div className="flex h-24 items-center justify-center sm:h-32">
           {intro !== null && (
-            <motion.div
-              className="text-center mb-8"
+            <button
+              ref={logoRef}
+              type="button"
+              onClick={() => !introPlaying && gesture('hello')}
+              aria-label="WYN"
+              className="rounded-2xl p-2 text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-wine"
+            >
+              <WynLogo intro={introPlaying} state={introPlaying ? 'idle' : typing && ring === 'idle' ? 'listening' : ring} label="" className="h-20 sm:h-28" />
+            </button>
+          )}
+        </div>
+
+        {intro !== null && (
+          <>
+            <motion.p
+              className="mx-auto mt-3 max-w-[22ch] text-center text-lg text-foreground/85"
               variants={homeRevealVariants}
               custom={textDelay}
               initial="hidden"
               animate="visible"
             >
-              <p className="mx-auto max-w-[22ch] text-lg text-foreground/85">
-                Il sommelier del locale dove siete seduti.
-              </p>
-            </motion.div>
-          )}
+              Il sommelier del locale dove siete seduti.
+            </motion.p>
 
-          {intro !== null && (
-            <motion.p
-              className="font-display text-4xl leading-none text-center"
+            <motion.div className="mt-auto pt-10" variants={homeRevealVariants} custom={ctaDelay} initial="hidden" animate="visible">
+              <VenueSearch onTyping={setTyping} />
+            </motion.div>
+
+            <motion.footer
+              className="mt-4 flex items-center justify-between"
               variants={homeRevealVariants}
-              custom={ctaDelay}
+              custom={ctaDelay + 0.2}
               initial="hidden"
               animate="visible"
             >
-              Inquadrate il QR sul tavolo
-            </motion.p>
-          )}
-        </div>
+              <Link href="/come-funziona" className="wyn-how flex min-h-12 items-center gap-3">
+                <WynRing state="thinking" tone="rose" size={32} />
+                <span className="wyn-how__words font-display text-2xl italic leading-none">Come funziona</span>
+              </Link>
+              <Link href="/privacy" className="flex min-h-12 items-center text-sm text-muted-foreground underline-offset-4 hover:underline">
+                Privacy
+              </Link>
+            </motion.footer>
+          </>
+        )}
       </main>
-
-      <footer className="absolute inset-x-0 bottom-4 flex justify-center gap-6 text-sm text-muted-foreground">
-        <Link href="/find" className="underline-offset-4 hover:underline">Cercate il locale</Link>
-        <Link href="/admin" className="underline-offset-4 hover:underline">Area ristoratori</Link>
-        <Link href="/privacy" className="underline-offset-4 hover:underline">Privacy</Link>
-      </footer>
     </div>
   )
 }

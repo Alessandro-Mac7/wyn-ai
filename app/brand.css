@@ -216,6 +216,19 @@
   to { stroke-dashoffset: 0; }
 }
 
+/* ---------- The link to "how it works": the ring keeps turning, the words get underlined ---------- */
+.wyn-how .wyn-ring--thinking { animation-duration: 4s; }
+.wyn-how:hover .wyn-ring--thinking,
+.wyn-how:focus-visible .wyn-ring--thinking { animation-duration: 1.2s; }
+.wyn-how__words {
+  background: linear-gradient(hsl(var(--wyn-cerasuolo)), hsl(var(--wyn-cerasuolo))) left bottom / 0 1px no-repeat;
+  padding-bottom: .3rem;
+  animation: wyn-underline 1.2s ease-out 3s forwards;
+}
+@keyframes wyn-underline {
+  to { background-size: 100% 1px; }
+}
+
 /* ---------- The map of where a wine comes from ---------- */
 /* The region draws itself, the zone lights up, then the view closes in. */
 .wyn-map { overflow: visible; }
@@ -324,6 +337,7 @@
   .wyn-map__view { animation: none; transform: translate(var(--x), var(--y)) scale(var(--zoom)); }
   .wyn-map__pulse { animation: none; opacity: .6; }
   .wyn-grow { animation: none; transform: none; }
+  .wyn-how__words { animation: none; background-size: 100% 1px; }
   .wyn-logo__look { transform: none; transition: none; }
   @keyframes wyn-pulse {
     50% { opacity: .4; }

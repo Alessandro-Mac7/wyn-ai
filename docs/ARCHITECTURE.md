@@ -13,7 +13,7 @@ One Next.js 14 app (App Router) serves pages and API routes. Supabase provides P
 
 ## User journeys
 
-**Guest.** QR code → `/v/[slug]` (the ring greets by the venue's name) → `/v/[slug]/table` → three bottles from that venue's list. No sign-in. Without the QR, `/find` searches the venue by name (`GET /api/venues/search`).
+**Guest.** QR code → `/v/[slug]` (the ring greets by the venue's name) → `/v/[slug]/table` → three bottles from that venue's list. No sign-in. Without the QR, the home searches the venue by name (`components/home/VenueSearch.tsx`, `GET /api/venues/search`); `/come-funziona` explains the product in four screens and holds the link for restaurateurs. In the guest's texts the alter ego is called Wyn.
 
 **Venue admin.** `/admin` (password login) → `/admin/dashboard` → add, edit, toggle wines; file import. Saving a wine links it to its registry label when one matches.
 
