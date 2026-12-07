@@ -17,7 +17,7 @@ The model configuration in `lib/llm.ts` is dated and is due to be replaced (see 
 
 ## User journeys
 
-**Guest.** QR code → `/v/[slug]` → venue wines loaded → `/chat` → recommendations from that venue's list. Without a venue the chat asks the guest to select one; `POST /api/chat` rejects requests with no `venue_slug`.
+**Guest.** QR code → `/v/[slug]` (the ring greets by the venue's name) → `/chat` → recommendations from that venue's list. Without a venue the chat asks the guest to select one; `POST /api/chat` rejects requests with no `venue_slug`.
 
 **Venue admin.** `/admin` (password login) → `/admin/dashboard` → add, edit, toggle wines; CSV import. Saving a wine triggers enrichment, then knowledge generation, then embedding, all asynchronously.
 
@@ -34,6 +34,16 @@ The model configuration in `lib/llm.ts` is dated and is due to be replaced (see 
 5. Sanitize history (user/assistant roles only, length limits) and call the LLM. The response is not streamed.
 
 Prompts live in `lib/prompts.ts`.
+
+## Pairing engine
+
+`lib/pairing/` chooses wines for a dish with rules, not with the model. It is written and tested but not yet called by any route.
+
+- `rules.ts`: the tables of `docs/WINE-METHOD.md` section 12 as data: contrast, concordance, exclusions, the known difficult cases, and one Italian sentence per rule.
+- `engine.ts`: `scoreWine` (0-100, with the rules that carried the score), `rankWines` (budget, availability and declared preferences filter first; exclusions next; ties broken by territory, award, discovery, venue recommendation, evolution), `recommend` (up to three picks: certainty, territory, discovery).
+- Input types are in `types/pairing.ts`: `DishProfile` (thirteen scales plus traits) and `PairingWine` (a list entry joined with its registry profile).
+
+Still missing around it: the step that turns the guest's words into a `DishProfile`, and real `PairingWine` rows, which need the registry to be filled.
 
 ## Enrichment today
 

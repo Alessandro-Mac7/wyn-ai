@@ -9,7 +9,7 @@ Stack: Next.js 14 (App Router) + TypeScript + Supabase (Postgres, pgvector, Auth
 The project is being refocused. Read `docs/ROADMAP.md` before starting feature work.
 
 - Current direction: a shared wine registry (one record per bottle, with a sensory profile and a source for every field), then a pairing engine, then a new guided table flow. Plan: `plans/PLAN-012-wine-registry.md`.
-- The visual identity is being redesigned. Do not invest in polishing the current UI.
+- The visual identity is being redesigned. Logo and ring are done (`components/brand/`); colours and type are app-wide. Screens are being rebuilt one at a time and the old ones deleted, in the order given in `docs/ROADMAP.md`; do not polish a screen that is about to be replaced.
 - Memory, venue discovery, and label scanning still exist in the code but are not being extended.
 
 ## Commands

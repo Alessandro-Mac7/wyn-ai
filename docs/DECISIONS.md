@@ -21,3 +21,21 @@ One line per durable decision. Newest at the bottom. When a decision is reversed
 | 15 | 2026-12 | No data copied from third-party wine databases; guide ratings never from model memory in new code. |
 | 16 | 2026-12 | No fine-tuning: specialization comes from structured data and the owner's pairing method. |
 | 17 | 2026-12 | Process: plan mode instead of role agents and per-feature plan files; roadmap and this log are the only planning documents kept in the repo. |
+| 18 | 2026-12 | Wine sheet follows international tasting standards on a five-level scale; Italian school terms accompany each level. Full method in `docs/WINE-METHOD.md`. |
+| 19 | 2026-12 | Aromas are recorded as primary, secondary or tertiary; oak counts as secondary (international convention) and is also a separate field. |
+| 20 | 2026-12 | A recommendation is three bottles: the safe choice, the territory, the discovery. Guide awards and sommelier discoveries are both shown, neither outranks the other. |
+| 21 | 2026-12 | Sommelier judgement is a 100-point score with a signed tasting note; only a person can set it or flag a "discovery". |
+| 22 | 2026-12 | For tables ordering different dishes, offer both a single wine for everyone and a by-the-glass progression. |
+| 23 | 2026-12 | The logo is drawn, not typeset: W, a glass in place of the Y, N. The ring in the glass is the product's alter ego and the main brand element. Geometry lives in `lib/brand/geometry.ts`; files in `public/brand/` are generated from it. |
+| 24 | 2026-12 | Brand colours come from wine: rosso, bordeaux, uva nera, cerasuolo, paglierino, carta. Green was tried and dropped. |
+| 25 | 2026-12 | The ring replaces loading dots and spinners and carries the app's states (listening, thinking, speaking, hello, doubt, nothing found, discovery). |
+| 26 | 2026-12 | Old screens are replaced and deleted, not migrated: nobody uses the app yet. Label scanning, nearby-venue discovery, guest accounts with memory and profile, chat history and the install prompt go with them. Guests enter from the QR code without signing in. |
+| 27 | 2026-12 | Two themes from one token set: dark for the guest, light for the restaurateur. Type is Instrument Sans and Instrument Serif. |
+| 28 | 2026-12 | Guest screens: the ring is the screen, not an icon. Entry is the giant ring with one sentence and one button; questions are large words to tap, no typing; the ring fills as the guest answers. |
+| 29 | 2026-12 | The three bottles are shown on the venue's own list, printed-menu style, with the ring circling the picks by pen; tapping a pick opens its full-colour label with the price large. Both views are kept. |
+| 30 | 2026-12 | Every wine has its own ring: colour is the type, band thickness is body, edge roughness is tannin (`wineRingPath`). First rule set, the owner may change what the shape encodes. Without a profile the plain ring is shown. |
+| 31 | 2026-12 | The restaurateur's side asks as little as possible: a wine needs name, type and price; availability and "recommended" are one tap on the row; delete lives inside the wine's sheet. One overlay component, `SidePanel`. |
+| 32 | 2026-12 | The pairing engine is plain code (`lib/pairing/`): rules as data tables mirroring `docs/WINE-METHOD.md` section 12, a 0-100 score, hard exclusions, then three slots. The numeric weights and thresholds are a first draft, to be tuned against the owner's test cases. |
+| 33 | 2026-12 | Evolution state from the drink window: before it immature, first third young, then ready, last quarter mature, after it old; windows under two years are ready throughout (`lib/pairing/evolution.ts`). Rule delegated by the owner, open to revision. |
+| 34 | 2026-12 | Pairing changes are checked against a bench of classic cases on archetypal wines (`lib/pairing/cases.test.ts`). First thirteen cases drafted from the method; the owner reviews and extends them. |
+| 35 | 2026-12 | iPhone Safari: pages draw edge to edge, the body pads the safe areas and the canvas keeps a solid colour, which is what Safari tints its bars with. No bars fixed to the top or bottom edge. Full height is `min-h-screen`, mapped to the visible page. |
