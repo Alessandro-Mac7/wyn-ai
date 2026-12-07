@@ -122,6 +122,16 @@ export interface GrapeShare {
   percent?: number
 }
 
+/** The told parts of a wine's story. */
+export const STORY_CHAPTERS = ['place', 'maker', 'land', 'grape', 'cellar'] as const
+export type StoryChapter = (typeof STORY_CHAPTERS)[number]
+
+/** A chapter as written for the guest: our own words over the registry's facts. */
+export interface StoryText {
+  title: string
+  text: string
+}
+
 export interface Denomination {
   id: string
   name: string
@@ -244,6 +254,8 @@ export interface WineProfile extends Record<PalateScale, Scale5 | null> {
   typicity: Scale3 | null
   aging_potential: AgingPotential | null
   tasting_notes: string | null
+  /** The wine's story as told to the guest, one short text per chapter. */
+  narrative: Partial<Record<StoryChapter, StoryText>> | null
 
   serving_temp_min: number | null
   serving_temp_max: number | null

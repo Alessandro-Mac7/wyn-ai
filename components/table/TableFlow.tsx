@@ -11,7 +11,7 @@ import { screenVariants } from '@/lib/motion'
 import type { TablePick, TableWine } from '@/types'
 import { AskScreen, type Answers } from './AskScreen'
 import { CircledList } from './CircledList'
-import { WineLabels } from './WineLabels'
+import { WineJourney, type JourneyWine } from './WineJourney'
 
 interface TableFlowProps {
   slug: string
@@ -43,7 +43,8 @@ export function TableFlow({ slug, venueName, wines, freeText }: TableFlowProps) 
   const [message, setMessage] = useState<string | null>(null)
   /** The dishes as read from the guest's own words. */
   const [understood, setUnderstood] = useState<string[]>([])
-  const [openLabel, setOpenLabel] = useState<number | null>(null)
+  /** The wine whose story is open. */
+  const [openWine, setOpenWine] = useState<string | null>(null)
   const list = useRef<HTMLDivElement>(null)
 
   const text = answers.text.trim()
@@ -117,12 +118,17 @@ export function TableFlow({ slug, venueName, wines, freeText }: TableFlowProps) 
     </header>
   )
 
-  const labelled = picks.flatMap((pick) => {
-    const wine = wines.find((entry) => entry.id === pick.wineId)
-    return wine ? [{ pick, wine }] : []
+  // A proposed bottle opens with the others to go through; any other wine opens alone.
+  const proposed: JourneyWine[] = picks.flatMap((pick) => {
+    const wine = wines.find((each) => each.id === pick.wineId)
+    return wine ? [{ wine, pick }] : []
   })
+  const openAt = proposed.findIndex((each) => each.wine.id === openWine)
+  const alone = wines.find((each) => each.id === openWine)
+  const journey = openAt >= 0 ? proposed : alone ? [{ wine: alone, pick: null }] : []
 
   return (
+    <>
     <AnimatePresence mode="wait">
       {asking ? (
         <motion.main
@@ -173,12 +179,16 @@ export function TableFlow({ slug, venueName, wines, freeText }: TableFlowProps) 
               {picks.length > 0 ? (picks.length === 1 ? 'Una bottiglia per voi' : `${picks.length === 2 ? 'Due' : 'Tre'} bottiglie per voi`) : 'La carta'}
             </h1>
             {message && <p className="mt-3 text-base">{message}</p>}
-            {picks.length > 0 && <p className="mt-3 text-sm text-muted-foreground">Toccate un vino cerchiato per vedere perché.</p>}
+            {wines.some((wine) => wine.story) && (
+              <p className="mt-3 text-sm text-muted-foreground">
+                {picks.length > 0 ? 'Toccate un vino cerchiato per vedere perché.' : 'Toccate un vino per conoscerlo.'}
+              </p>
+            )}
           </div>
 
           <div ref={list}>
             {wines.length > 0 ? (
-              <CircledList wines={wines} picks={picks} onOpen={setOpenLabel} />
+              <CircledList wines={wines} picks={picks} onOpen={setOpenWine} />
             ) : (
               <p className="text-base">Stasera la carta è vuota: chiedete al personale.</p>
             )}
@@ -188,13 +198,13 @@ export function TableFlow({ slug, venueName, wines, freeText }: TableFlowProps) 
             {phase === 'result' ? 'Cambia piatto' : 'Scegliete voi per me'}
           </Button>
 
-          <AnimatePresence>
-            {openLabel !== null && labelled.length > 0 && (
-              <WineLabels picks={labelled} start={openLabel} onClose={() => setOpenLabel(null)} />
-            )}
-          </AnimatePresence>
         </motion.main>
       )}
     </AnimatePresence>
+    {/* Outside the light list: the story is told on the dark ground. */}
+    <AnimatePresence>
+      {journey.length > 0 && <WineJourney key={openWine} wines={journey} start={Math.max(0, openAt)} onClose={() => setOpenWine(null)} />}
+    </AnimatePresence>
+    </>
   )
 }

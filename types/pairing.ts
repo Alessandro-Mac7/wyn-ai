@@ -5,7 +5,7 @@
 // ============================================
 
 import type { WineType } from './index'
-import type { Effervescence, EvolutionState, PalateScale, Scale5 } from './registry'
+import type { Effervescence, EvolutionState, PalateScale, Scale5, StoryChapter, StoryText } from './registry'
 
 /** What a dish is measured on, 1 to 5. */
 export const DISH_SCALES = [
@@ -102,6 +102,10 @@ export interface TableWine {
   /** From the registry profile, when the wine has one: they shape its ring. */
   body: Scale5 | null
   tannin: Scale5 | null
+  /** Guide recognitions as they are printed on the list, the highest first. */
+  awards: string[]
+  /** What the registry knows about the bottle; null for a wine it does not know. */
+  story: WineStory | null
 }
 
 /** One of the bottles proposed at the table. */
@@ -111,17 +115,35 @@ export interface TablePick {
   slot: PairingSlot | null
   /** Why it suits the dish, one sentence per rule. */
   reasons: string[]
-  /** How the wine tastes, from its registry profile. */
-  notes: string | null
-  /** What the registry knows about the bottle, to read on its label. */
-  story: WineStory | null
 }
 
-/** Facts about a wine and its maker, each shown only when the registry has it. */
+/** Where a wine comes from, in the drawing units of its region's map (lib/geo). */
+export interface WinePlace {
+  /** Key of the region's outline. */
+  region: string
+  /** The name written next to the point: the town, else the denomination, else the region. */
+  name: string
+  point: [number, number] | null
+  /** SVG paths of the denomination's zone: wholly inside, and only in part. */
+  zone: { core: string; partly: string } | null
+}
+
+/** A wine and its maker, each part shown only when the registry has it. */
 export interface WineStory {
-  grapes: string[]
-  aromas: string[]
+  place: WinePlace | null
   denomination: string | null
+  grapes: string[]
+  soil: string[]
+  training: string | null
+  macerationDays: number | null
+  agingMonths: number | null
+  agingVessels: string[]
+  bottleAgingMonths: number | null
+  aromas: string[]
+  /** How the wine tastes, from its registry profile. */
+  notes: string | null
   servingTemp: string | null
+  openingMinutes: number | null
   producerHistory: string | null
+  narrative: Partial<Record<StoryChapter, StoryText>>
 }

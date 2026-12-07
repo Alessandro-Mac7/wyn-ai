@@ -73,10 +73,3 @@ export const screenVariants: Variants = {
   visible: { opacity: 1, transition: { duration: 0.35 } },
   exit: { opacity: 0, transition: { duration: 0.2 } },
 }
-
-// Table flow: the labels rise from the list like cards put on the table.
-export const labelStackVariants: Variants = {
-  hidden: { opacity: 0, y: 60, rotate: -3 },
-  visible: { opacity: 1, y: 0, rotate: 0, transition: { type: 'spring', stiffness: 260, damping: 26 } },
-  exit: { opacity: 0, y: 60, transition: { duration: 0.2 } },
-}

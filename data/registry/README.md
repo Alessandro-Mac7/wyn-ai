@@ -17,6 +17,16 @@ These are the instructions for whoever fills a sheet, person or model.
 
 **The profile is a deduction**, and is marked as such by the loader. It is how the wine should taste given its grapes, zone, altitude and cellar work, on the scales defined in `docs/WINE-METHOD.md` sections 5 to 7 and 10. Read those definitions before filling it; use the whole scale, not just 3. Aromas go in `aromas`, three to eight, most evident first, each with its family and whether it is primary, secondary or tertiary. If the producer publishes tasting notes, let them guide the deduction, and do not copy their text into `tasting_notes`: write one or two plain sentences of your own in Italian.
 
+**The story told to the guest** goes in `profile.narrative`: up to five chapters, each `{ "title": "…", "text": "…" }`, shown one screen at a time when the wine is presented. Like the profile it is our own work, in Italian, speaking to the table as "voi".
+
+- `place`: where the wine comes from: the denomination's zone, the town if the sheet has it, the sea or the hills it faces.
+- `maker`: who makes it. Only when the producer has a `history`; retell it, do not add to it.
+- `land`: soil, altitude, age of the vines, how they are trained and farmed.
+- `grape`: the grapes, what the denomination's rules ask of them, and what a mention on the label (superiore, riserva, classico) means by those rules.
+- `cellar`: maceration, vessels and months, and what that choice gives in the glass.
+
+It should make the guest want the bottle and leave them knowing one thing more than before: warm, concrete, never a brochure. The tone is free, the facts are not. Every fact in it is already in this label's fields, in the producer's fields, or in the denomination's entry under `denominations/` (plain geography anyone can check on a map is fine). No legends, founders, dates, awards or rankings that the sheet does not hold, and no "the best", "unique", "excellence". A chapter with nothing in the sheet to stand on is left out: the screen simply skips it. Titles stay under 40 characters, texts under 260, and wines of the same producer should not open with the same sentence.
+
 **No awards, no scores, no guide ratings.** They are entered separately with a verifiable link.
 
 **Vintages.** Add an entry only for years the producer's site documents (for example a technical sheet stating the alcohol of that vintage). `drink_from` and `drink_until` are deductions and may be filled.
@@ -63,6 +73,7 @@ These are the instructions for whoever fills a sheet, person or model.
         "tannin_quality": "dense", "effervescence": "still",
         "balance": 2, "balance_leaning": "hardness", "aging_potential": "y5_10",
         "tasting_notes": "…",
+        "narrative": { "place": { "title": "…", "text": "…" }, "grape": { "title": "…", "text": "…" } },
         "serving_temp_min": 16, "serving_temp_max": 18, "glass_type": "large_red",
         "opening": "open_ahead", "opening_minutes": 30,
         "meal_stages": ["main"]

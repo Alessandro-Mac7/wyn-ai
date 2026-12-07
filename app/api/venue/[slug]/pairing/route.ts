@@ -50,7 +50,6 @@ export async function POST(request: NextRequest, { params }: RouteParams) {
     if (!venue) return NextResponse.json({ error: 'Locale non trovato' }, { status: 404 })
 
     const list = await getVenueList(venue.id)
-    const entries = new Map(list.map((entry) => [entry.wine.id, entry]))
     const wines = list.map((entry) => entry.pairing).filter((wine): wine is PairingWine => wine !== null)
 
     if (wines.length === 0) return NextResponse.json({ picks: [], profiled: 0, understood: [] })
@@ -77,8 +76,6 @@ export async function POST(request: NextRequest, { params }: RouteParams) {
       wineId: pick.wine.id,
       slot: earnedSlot(pick, dish.region),
       reasons: pick.reasons.map(explain).filter(Boolean).map(sentence),
-      notes: entries.get(pick.wine.id)?.notes ?? null,
-      story: entries.get(pick.wine.id)?.story ?? null,
     }))
 
     return NextResponse.json({ picks, profiled: wines.length, understood })

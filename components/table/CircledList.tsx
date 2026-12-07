@@ -8,8 +8,8 @@ import type { TablePick, TableWine } from '@/types'
 interface CircledListProps {
   wines: TableWine[]
   picks: TablePick[]
-  /** Opens the label of the pick at this position. */
-  onOpen: (index: number) => void
+  /** Opens the story of this wine. */
+  onOpen: (wineId: string) => void
 }
 
 /** A closed loop drawn by hand, stretched over the row it circles. */
@@ -29,6 +29,11 @@ function Row({ wine }: { wine: TableWine }) {
           <span className="font-display text-xl tabular-nums">{formatPrice(wine.price)}</span>
         </span>
         {wine.producer && <span className="block text-sm text-muted-foreground">{wine.producer}</span>}
+        {wine.awards.map((award) => (
+          <span key={award} className="block text-sm font-medium text-wine">
+            {award}
+          </span>
+        ))}
       </span>
     </>
   )
@@ -52,14 +57,22 @@ export function CircledList({ wines, picks, onOpen }: CircledListProps) {
                 const index = pickIndex.get(wine.id)
                 if (index === undefined) {
                   return (
-                    <li key={wine.id} className={chosen ? 'flex gap-3 py-2.5 opacity-45' : 'flex gap-3 py-2.5'}>
-                      <Row wine={wine} />
+                    <li key={wine.id} className={chosen ? 'opacity-45' : undefined}>
+                      {wine.story ? (
+                        <button type="button" onClick={() => onOpen(wine.id)} className="flex w-full gap-3 py-2.5 text-left">
+                          <Row wine={wine} />
+                        </button>
+                      ) : (
+                        <div className="flex gap-3 py-2.5">
+                          <Row wine={wine} />
+                        </div>
+                      )}
                     </li>
                   )
                 }
                 return (
                   <li key={wine.id} className="relative mb-5 mt-1" data-pick={index}>
-                    <button type="button" onClick={() => onOpen(index)} className="flex w-full gap-3 py-2.5 text-left">
+                    <button type="button" onClick={() => onOpen(wine.id)} className="flex w-full gap-3 py-2.5 text-left">
                       <Row wine={wine} />
                     </button>
                     <svg className="wyn-pen" viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden style={{ '--i': index } as CSSProperties}>

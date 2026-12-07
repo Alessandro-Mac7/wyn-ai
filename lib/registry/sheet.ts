@@ -24,6 +24,7 @@ import {
   PRODUCER_TYPES,
   SOURCE_TYPES,
   SPARKLING_METHODS,
+  STORY_CHAPTERS,
   SULFITES,
   TANNIN_QUALITIES,
   WINE_COLORS,
@@ -128,6 +129,10 @@ const PROFILE_VOCAB: Record<string, readonly string[]> = {
   opening: OPENINGS,
 }
 
+/** What fits on a phone: a title of two lines, a text of five. */
+const NARRATIVE_TITLE_MAX = 40
+const NARRATIVE_TEXT_MAX = 260
+
 /** Fields of a label that are not facts about the wine and so carry no source. */
 const UNSOURCED = new Set(['name', 'wine_type', 'denomination', 'sources', 'profile', 'aromas', 'vintages'])
 
@@ -208,6 +213,11 @@ export function checkSheet(sheet: ProducerSheet, denominationSlugs: ReadonlySet<
         if (filled(value) && !allowed.includes(value as string)) err(`profile ${field} "${value}" is not in the vocabulary`)
       }
       // Coherence between the profile and what the wine is.
+      for (const [chapter, told] of Object.entries(profile.narrative ?? {})) {
+        if (!STORY_CHAPTERS.includes(chapter as never)) err(`narrative "${chapter}" is not a chapter`)
+        else if (!told?.title || !told.text) err(`narrative ${chapter} needs a title and a text`)
+        else if (told.title.length > NARRATIVE_TITLE_MAX || told.text.length > NARRATIVE_TEXT_MAX) warn(`narrative ${chapter} is too long for the screen`)
+      }
       const tannin = profile.tannin ?? 0
       const sweetness = profile.sweetness ?? 0
       const fizz = profile.effervescence

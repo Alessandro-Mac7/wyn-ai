@@ -31,6 +31,7 @@ const SECTIONS: { title: string; text: string[] }[] = [
     text: [
       'I dati sono ospitati da Vercel (sito) e Supabase (database e accessi), che li trattano per nostro conto; OpenAI riceve soltanto il testo dei piatti scritti a mano.',
       'Per ogni richiesta sui vostri dati: privacy@wyn.app. Potete anche rivolgervi al Garante per la protezione dei dati personali.',
+      'Le mappe usano i confini amministrativi dell’ISTAT, pubblicati con licenza CC BY 4.0.',
     ],
   },
   {

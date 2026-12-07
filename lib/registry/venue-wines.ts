@@ -7,7 +7,8 @@
 import { supabase } from '@/lib/supabase'
 import { supabaseAdmin } from '@/lib/supabase-auth-server'
 import { evolutionState } from '@/lib/pairing'
-import { PALATE_SCALES, type Effervescence, type GrapeShare, type PairingWine, type PalateScale, type Scale5, type TableWine, type WineStory, type WineType } from '@/types'
+import { placeOf } from '@/lib/geo/place'
+import { PALATE_SCALES, type Effervescence, type GrapeShare, type PairingWine, type PalateScale, type Scale5, type StoryChapter, type StoryText, type TableWine, type WineStory, type WineType } from '@/types'
 import { matchLabel, type LabelCandidate } from './match'
 
 type One<T> = T | T[] | null
@@ -18,6 +19,17 @@ interface ProfileRow extends Record<PalateScale, Scale5 | null> {
   tasting_notes: string | null
   serving_temp_min: number | null
   serving_temp_max: number | null
+  opening_minutes: number | null
+  narrative: Partial<Record<StoryChapter, StoryText>> | null
+}
+
+interface AwardRow {
+  guide: string
+  edition: number | null
+  award: string | null
+  score: number | string | null
+  score_scale: string | null
+  recognition_level: 'mentioned' | 'awarded' | 'top'
 }
 
 interface ListRow {
@@ -33,25 +45,31 @@ interface ListRow {
     region: string | null
     is_discovery: boolean
     grape_varieties: GrapeShare[] | null
-    denomination: One<{ name: string }>
+    soil: string[] | null
+    training_system: string | null
+    maceration_days: number | null
+    aging_months: number | null
+    aging_vessels: string[] | null
+    bottle_aging_months: number | null
+    denomination: One<{ slug: string; name: string }>
     aromas: { descriptor: string | null }[] | null
-    producer: One<{ region: string | null; history: string | null }>
+    producer: One<{ region: string | null; municipality: string | null; history: string | null }>
     profile: One<ProfileRow>
     vintages: { year: number | null; drink_from: number | null; drink_until: number | null }[] | null
-    awards: { id: string }[] | null
+    awards: AwardRow[] | null
   }>
 }
 
 const LIST_COLUMNS = `
   id, name, producer, year, wine_type, price, price_glass, recommended,
   label:wine_labels (
-    region, is_discovery, grape_varieties,
-    denomination:denominations ( name ),
+    region, is_discovery, grape_varieties, soil, training_system, maceration_days, aging_months, aging_vessels, bottle_aging_months,
+    denomination:denominations ( slug, name ),
     aromas:wine_aromas ( descriptor ),
-    producer:producers ( region, history ),
-    profile:wine_profiles ( ${PALATE_SCALES.join(', ')}, aroma_intensity, effervescence, tasting_notes, serving_temp_min, serving_temp_max ),
+    producer:producers ( region, municipality, history ),
+    profile:wine_profiles ( ${PALATE_SCALES.join(', ')}, aroma_intensity, effervescence, tasting_notes, serving_temp_min, serving_temp_max, opening_minutes, narrative ),
     vintages:wine_vintages ( year, drink_from, drink_until ),
-    awards:wine_awards ( id )
+    awards:wine_awards ( guide, edition, award, score, score_scale, recognition_level )
   )`
 
 const one = <T>(value: One<T>): T | null => (Array.isArray(value) ? value[0] ?? null : value)
@@ -60,8 +78,18 @@ export interface ListedWine {
   wine: TableWine
   /** Null until the wine is linked to a label with a complete profile. */
   pairing: PairingWine | null
-  notes: string | null
-  story: WineStory | null
+}
+
+const AWARD_RANK = { top: 0, awarded: 1, mentioned: 2 } as const
+
+/** Guide recognitions as one line each, "Tre Bicchieri, Gambero Rosso 2026", the highest first. */
+function toAwards(rows: AwardRow[]): string[] {
+  return [...rows]
+    .sort((a, b) => AWARD_RANK[a.recognition_level] - AWARD_RANK[b.recognition_level] || (b.edition ?? 0) - (a.edition ?? 0))
+    .map((row) => {
+      const score = row.score === null ? null : `${Number(row.score)}${row.score_scale ? `/${row.score_scale}` : ''}`
+      return [row.award ?? score, [row.guide, row.edition].filter(Boolean).join(' ')].filter(Boolean).join(', ')
+    })
 }
 
 /** What the registry can tell about the bottle; null for a wine it does not know. */
@@ -69,13 +97,26 @@ function toStory(row: ListRow): WineStory | null {
   const label = one(row.label)
   if (!label) return null
   const profile = one(label.profile)
-  const { serving_temp_min: low, serving_temp_max: high } = profile ?? { serving_temp_min: null, serving_temp_max: null }
+  const producer = one(label.producer)
+  const denomination = one(label.denomination)
+  const low = profile?.serving_temp_min
+  const high = profile?.serving_temp_max
   return {
+    place: placeOf({ region: label.region ?? producer?.region ?? null, municipality: producer?.municipality ?? null, denomination }),
+    denomination: denomination?.name ?? null,
     grapes: (label.grape_varieties ?? []).map((grape) => (grape.percent ? `${grape.name} ${grape.percent}%` : grape.name)),
+    soil: label.soil ?? [],
+    training: label.training_system,
+    macerationDays: label.maceration_days,
+    agingMonths: label.aging_months,
+    agingVessels: label.aging_vessels ?? [],
+    bottleAgingMonths: label.bottle_aging_months,
     aromas: (label.aromas ?? []).flatMap((aroma) => (aroma.descriptor ? [aroma.descriptor] : [])),
-    denomination: one(label.denomination)?.name ?? null,
+    notes: profile?.tasting_notes ?? null,
     servingTemp: low && high ? `${low}–${high} °C` : null,
-    producerHistory: one(label.producer)?.history ?? null,
+    openingMinutes: profile?.opening_minutes ?? null,
+    producerHistory: producer?.history ?? null,
+    narrative: profile?.narrative ?? {},
   }
 }
 
@@ -137,10 +178,10 @@ export async function getVenueList(venueId: string): Promise<ListedWine[]> {
         price_glass: row.price_glass === null ? null : Number(row.price_glass),
         body: pairing?.body ?? null,
         tannin: pairing?.tannin ?? null,
+        awards: toAwards(one(row.label)?.awards ?? []),
+        story: toStory(row),
       },
       pairing,
-      notes: one(one(row.label)?.profile ?? null)?.tasting_notes ?? null,
-      story: toStory(row),
     }
   })
 }

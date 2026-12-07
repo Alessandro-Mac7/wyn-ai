@@ -216,6 +216,84 @@
   to { stroke-dashoffset: 0; }
 }
 
+/* ---------- The map of where a wine comes from ---------- */
+/* The region draws itself, the zone lights up, then the view closes in. */
+.wyn-map { overflow: visible; }
+.wyn-map__view {
+  animation: wyn-map-zoom 2.4s cubic-bezier(.6, 0, .2, 1) 2.6s forwards;
+}
+.wyn-map__outline {
+  fill: none;
+  stroke: hsl(var(--wyn-cerasuolo));
+  /* Scales with the zoom: a stroke of fixed width would break the dash that draws it. */
+  stroke-width: .9;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: wyn-pen-draw 2.2s ease-out forwards;
+}
+.wyn-map__land,
+.wyn-map__zone,
+.wyn-map__sea,
+.wyn-map__point,
+.wyn-map__name {
+  opacity: 0;
+  animation: wyn-appear .8s ease-out forwards;
+}
+.wyn-map__land { fill: hsl(var(--wyn-bordeaux) / .45); animation-delay: 1s; }
+.wyn-map__zone {
+  fill: hsl(var(--wyn-rosso));
+  stroke: hsl(var(--wyn-cerasuolo));
+  stroke-width: .6;
+  vector-effect: non-scaling-stroke;
+  animation-delay: 2s;
+}
+.wyn-map__zone--partly { fill: hsl(var(--wyn-rosso) / .45); animation-delay: 1.6s; }
+.wyn-map__sea {
+  fill: hsl(var(--wyn-cerasuolo));
+  font-family: var(--font-display), Georgia, serif;
+  font-style: italic;
+  font-size: 11px;
+  animation-delay: 1.2s;
+}
+.wyn-map__point { fill: hsl(var(--wyn-carta)); animation-delay: 2.4s; }
+.wyn-map__name {
+  fill: hsl(var(--wyn-carta));
+  font-size: 6.5px;
+  font-weight: 600;
+  animation-delay: 2.6s;
+}
+.wyn-map__pulse {
+  fill: none;
+  stroke: hsl(var(--wyn-carta));
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 0;
+  animation: wyn-map-pulse 2s ease-out 2.4s infinite;
+}
+@keyframes wyn-map-zoom {
+  to { transform: translate(var(--x), var(--y)) scale(var(--zoom)); }
+}
+@keyframes wyn-map-pulse {
+  0% { transform: scale(.4); opacity: .9; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+@keyframes wyn-appear {
+  to { opacity: 1; }
+}
+
+/* A bar that grows to its length: the time a wine spends in each vessel. */
+.wyn-grow {
+  transform-origin: left;
+  transform: scaleX(0);
+  animation: wyn-grow 1.1s ease-out calc(.3s + var(--i, 0) * .3s) forwards;
+}
+@keyframes wyn-grow {
+  to { transform: scaleX(1); }
+}
+
 /* ---------- Reduced motion: no travel, no spin ---------- */
 @media (prefers-reduced-motion: reduce) {
   .wyn-ring--listening,
@@ -241,6 +319,11 @@
   .wyn-vessel,
   .wyn-ring__level { transition: none; }
   .wyn-pen path { animation: none; stroke-dashoffset: 0; }
+  .wyn-map__outline { animation: none; stroke-dashoffset: 0; }
+  .wyn-map__land, .wyn-map__zone, .wyn-map__sea, .wyn-map__point, .wyn-map__name { animation: none; opacity: 1; }
+  .wyn-map__view { animation: none; transform: translate(var(--x), var(--y)) scale(var(--zoom)); }
+  .wyn-map__pulse { animation: none; opacity: .6; }
+  .wyn-grow { animation: none; transform: none; }
   .wyn-logo__look { transform: none; transition: none; }
   @keyframes wyn-pulse {
     50% { opacity: .4; }

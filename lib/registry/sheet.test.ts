@@ -95,6 +95,16 @@ describe('checkSheet', () => {
     expect(warnings).toContain('tannin 1 is unusually low for a red')
   })
 
+  it('checks the chapters of the story', () => {
+    const told = { title: 'Calcare e argilla', text: 'La terra sotto queste vigne.' }
+    expect(messages(sheet([label({ profile: { narrative: { land: told } } })]), 'error')).toEqual([])
+    expect(messages(sheet([label({ profile: { narrative: { legend: told } as never } })]), 'error')).toContain('narrative "legend" is not a chapter')
+    expect(messages(sheet([label({ profile: { narrative: { land: { title: '', text: 'x' } } } })]), 'error')).toContain('narrative land needs a title and a text')
+    expect(messages(sheet([label({ profile: { narrative: { land: { ...told, text: 'x'.repeat(300) } } } })]), 'warning')).toContain(
+      'narrative land is too long for the screen'
+    )
+  })
+
   it('warns when grape shares do not add up', () => {
     const l = label({
       grape_varieties: [{ name: 'Gaglioppo', percent: 80 }, { name: 'Magliocco', percent: 10 }],
