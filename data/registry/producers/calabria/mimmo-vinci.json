@@ -96,20 +96,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Cirò, sulla costa di Crotone",
-            "text": "Un rosato della DOC Cirò: vigne nei comuni di Cirò e Cirò Marina e in parte di Melissa e Crucoli, in provincia di Crotone."
+            "title": "Il rosato di Cirò",
+            "text": "La DOC Cirò vale per tre colori: rosso, rosato e bianco. Joseph47 è il rosato, da uve dei comuni di Cirò e Cirò Marina e di parte di Melissa e Crucoli, nel Crotonese."
           },
           "land": {
-            "title": "Calcare e argilla, in filare",
-            "text": "Terreno calcareo-argilloso, viti allevate a cordone speronato. Qui il Gaglioppo cresce senza fretta."
+            "title": "Un tralcio fisso, speroni corti",
+            "text": "Il cordone speronato lascia un tralcio permanente lungo il filo, da cui nascono corti speroni potati ogni anno: un'impalcatura ordinata che concentra la vite sui pochi grappoli che porta."
           },
           "grape": {
-            "title": "Gaglioppo, ma in rosa",
-            "text": "Per un Cirò rosato la regola chiede almeno l'80% di Gaglioppo. Joseph47 ne ha il 100%, e l'uva nera dà un vino chiaro."
+            "title": "Gaglioppo, la regola è chiara",
+            "text": "Anche per il rosato Cirò la regola chiede almeno l'80% di Gaglioppo. Joseph47 va oltre e usa solo quello: un'uva nera che di solito dà rossi, qui scelta per un vino chiaro."
           },
           "cellar": {
-            "title": "Vinificato in bianco",
-            "text": "Nessun giorno di macerazione: il mosto lascia subito le bucce. Poi cinque mesi di acciaio. Per questo è pallido e leggero."
+            "title": "Via le bucce subito",
+            "text": "Il mosto lascia subito le bucce: è la differenza tra un rosso e un rosato dello stesso Gaglioppo. L'acciaio, senza legno, lo conserva leggero e morbido."
           }
         }
       },
@@ -222,20 +222,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Un bianco crotonese",
-            "text": "Viene dalla provincia di Crotone ed è IGT Calabria, un'indicazione che raccoglie le cinque province della regione."
-          },
-          "land": {
-            "title": "Calcare e argilla",
-            "text": "Il suolo è calcareo-argilloso, le viti sono allevate a cordone speronato."
+            "title": "Crotone, con la regione per indirizzo",
+            "text": "Viene dal Crotonese, ma l'etichetta dice IGT Calabria: un'indicazione che raccoglie tutte e cinque le province."
           },
           "grape": {
-            "title": "Pecorello e Mantonico bianco",
-            "text": "Due uve bianche di qui, senza una sola a dare il nome: un blend. Il vitigno nominato in etichetta chiederebbe l'85%."
+            "title": "Un taglio di Pecorello e Mantonico",
+            "text": "L'IGT non fissa le proporzioni di un taglio senza nome d'uva (con il nome ne servirebbe l'85%). Pecorello e Mantonico bianco si dividono la scena con profumi floreali e polpa bianca."
           },
           "cellar": {
-            "title": "Cinque mesi di acciaio",
-            "text": "Fermenta e riposa in acciaio, senza legno. Il risultato è un bianco asciutto e fresco."
+            "title": "Fresco, netto, asciutto",
+            "text": "Fermentare e affinare in acciaio, senza macerare sulle bucce, tiene il vino netto: i profumi non sono coperti e il sorso resta asciutto, di media struttura."
           }
         }
       },
@@ -353,20 +349,20 @@
         "opening_minutes": 15,
         "narrative": {
           "place": {
-            "title": "Dove la Calabria guarda lo Ionio",
-            "text": "Quattro paesi in fila sulla costa di Crotone fanno un vino solo. Il cuore sono Cirò e Cirò Marina, la zona classica: Chone porta quel nome in etichetta."
+            "title": "Il rosso di Cirò Marina e dintorni",
+            "text": "Nei comuni di Cirò e Cirò Marina, sulla costa crotonese che guarda lo Ionio, nasce la DOC Cirò. Il rosso è la tipologia che può portare la menzione superiore, qui in etichetta."
           },
           "land": {
-            "title": "Calcare e argilla",
-            "text": "È la terra sotto queste vigne. Il calcare dà slancio, l'argilla tiene l'acqua nelle estati lunghe: ne esce un rosso teso, che non si siede."
+            "title": "Sotto le viti, due terre",
+            "text": "Il calcare porta finezza e freschezza, l'argilla trattiene acqua per la stagione secca. Ne nasce un rosso diretto, teso, che non si siede."
           },
           "grape": {
-            "title": "Gaglioppo",
-            "text": "È l'uva rossa del Cirò: la regola ne chiede almeno otto parti su dieci, qui non c'è altro. E Superiore, in etichetta, vuol dire almeno 13,5 gradi."
+            "title": "Superiore non è invecchiamento",
+            "text": "Gaglioppo al 100%, ben oltre l'80% di Cirò. E superiore, in questa DOC, parla di alcol e non di anni: il rosso deve arrivare a 13% naturale, 13,5% in totale."
           },
           "cellar": {
-            "title": "Solo acciaio, nessun legno",
-            "text": "Dieci giorni sulle bucce, poi tredici mesi di acciaio. Quello che sentite è l'uva, senza trucco."
+            "title": "Maturare in acciaio, non in botte",
+            "text": "L'acciaio tiene il Gaglioppo schietto: frutto rosso maturo, tannino evidente e acidità viva restano intatti, senza il sapore del legno sopra. Quello che sentite è l'uva."
           }
         }
       },

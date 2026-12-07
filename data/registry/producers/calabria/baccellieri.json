@@ -90,20 +90,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Bianco, sulla costa ionica",
-            "text": "Il paese si chiama Bianco, in provincia di Reggio Calabria, e guarda lo Ionio. Da qui viene Attafi, un bianco di sola uva Mantonico."
+            "title": "Davanti allo Ionio",
+            "text": "Bianco è un paese di Reggio Calabria rivolto allo Ionio. Attafi non porta denominazione: a garantirlo, in etichetta, non c'è una sigla ma il vitigno e chi lo fa."
           },
           "maker": {
             "title": "Una famiglia, molte generazioni",
-            "text": "Ad Attafi lavora la famiglia che a Bianco guida l'azienda da molte generazioni, con dedizione e rispetto per la terra."
+            "text": "A farlo è la famiglia che conduce l'azienda a Bianco da molte generazioni, con dedizione e rispetto per la terra. Un vino da un solo vitigno non ha dove nascondersi."
           },
           "grape": {
-            "title": "Mantonico bianco",
-            "text": "Un solo vitigno in bottiglia, vendemmiato a mano. Cercate la frutta bianca matura e quella sapidità che sa di pietra."
+            "title": "Mantonico, senza compagni",
+            "text": "Con un solo vitigno in bottiglia, ciò che sentite è tutto Mantonico bianco, vendemmiato a mano: la frutta bianca matura e quella sapidità che sa di pietra."
           },
           "cellar": {
-            "title": "Otto mesi sulle fecce fini",
-            "text": "Lieviti indigeni, poi otto mesi in acciaio sulle fecce fini. Il riposo arrotonda il vino e lascia dietro la frutta un lieve tostato."
+            "title": "Fecce fini e lieviti del posto",
+            "text": "I lieviti sono indigeni e il vino riposa in acciaio sulle fecce fini: l'acciaio non aggiunge legno, le fecce arrotondano. Il lieve tostato al naso è l'eco di questo riposo, non di una botte."
           }
         }
       },
@@ -219,20 +219,16 @@
         "opening_minutes": 15,
         "narrative": {
           "place": {
-            "title": "Un bianco di Bianco",
-            "text": "Dromos Orange nasce a Bianco, in provincia di Reggio Calabria, dove la costa si affaccia sullo Ionio."
-          },
-          "maker": {
-            "title": "Generazioni di vigna",
-            "text": "È il lavoro di una famiglia di Bianco che porta avanti l'azienda da molte generazioni, con rispetto per la terra."
+            "title": "Bianco di nome, ambra di colore",
+            "text": "Il paese è Bianco, in provincia di Reggio Calabria, ma questo vino non ne ha l'aria: il colore ambra non viene dal luogo, viene dalle bucce lasciate nel mosto."
           },
           "grape": {
-            "title": "Greco e Mantonico, insieme",
-            "text": "Due uve bianche calabresi, Greco bianco e Mantonico bianco, raccolte a mano e vinificate insieme."
+            "title": "Greco e Mantonico, a mano",
+            "text": "Due uve bianche calabresi, Greco bianco e Mantonico bianco, vendemmiate a mano. Sulle bucce danno più corpo e più sapidità di quanta ne darebbe la sola polpa."
           },
           "cellar": {
-            "title": "Cinque giorni sulle bucce",
-            "text": "Il bianco macera cinque giorni con le bucce, come un rosso: lieviti indigeni, acciaio, nessuna filtrazione. Da qui il grip lieve del tannino."
+            "title": "Come un rosso, ma bianco",
+            "text": "Le bucce restano nel mosto, come per un rosso, e cedono un tannino lieve: lo sentirete come una piccola ruvidezza. Lieviti indigeni, acciaio, e nessuna filtrazione prima della bottiglia."
           }
         }
       },
@@ -325,24 +321,20 @@
         "opening_minutes": 30,
         "narrative": {
           "place": {
-            "title": "Dalla costa di Bianco",
-            "text": "Piroci è un rosso di Bianco, in provincia di Reggio Calabria, sulla costa ionica."
-          },
-          "maker": {
-            "title": "La famiglia di Bianco",
-            "text": "A farlo è la famiglia che da molte generazioni conduce l'azienda a Bianco, con dedizione e rispetto per la terra."
+            "title": "Un rosso nel paese Bianco",
+            "text": "Il paese si chiama Bianco, ma Piroci è rosso: Nerello calabrese, dal versante ionico di Reggio Calabria. Non porta denominazione, solo il nome del vino."
           },
           "land": {
-            "title": "Vigna centenaria, piede franco",
-            "text": "Il Nerello viene da una vigna di cento anni a piede franco: viti non innestate, con radici proprie. Vendemmia a mano."
+            "title": "Radici proprie da un secolo",
+            "text": "La vigna ha cento anni ed è a piede franco: le viti non sono innestate su un altro portainnesto, vivono con le loro radici originali. Si vendemmia a mano."
           },
           "grape": {
-            "title": "Nerello calabrese in purezza",
-            "text": "Cento per cento Nerello calabrese: nel bicchiere prugna, ciliegia e un pepe che viene dall'uva."
+            "title": "Solo Nerello calabrese",
+            "text": "Nessun altro vitigno a mediare: la prugna, la ciliegia e un pepe che è dell'uva e non del legno sono il carattere del Nerello calabrese da solo."
           },
           "cellar": {
-            "title": "Dieci giorni, poi il tonneau",
-            "text": "Dieci giorni sulle bucce in acciaio, poi il tonneau francese. Il legno porta spezie e una struttura calda, il tannino resta fitto."
+            "title": "Il tonneau, non la barrique",
+            "text": "Il tonneau è una botte più grande della barrique e cede meno al vino: porta spezie e calore senza coprire il frutto. Il tannino, quello sì, resta fitto: è dell'uva."
           }
         }
       },
@@ -452,24 +444,20 @@
         "opening_minutes": 30,
         "narrative": {
           "place": {
-            "title": "Sullo Ionio, a Bianco",
-            "text": "Il Dromos Rosso viene da Bianco, nel Reggio Calabria, sulla costa ionica."
-          },
-          "maker": {
-            "title": "Rispetto per la terra",
-            "text": "Lo firma una famiglia che a Bianco lavora la terra da molte generazioni, con dedizione e rispetto."
+            "title": "Un nome, tre colori",
+            "text": "Dromos è il nome che la cantina dà a tre vini di Bianco, in provincia di Reggio Calabria: l'orange, il bianco e questo rosso."
           },
           "land": {
-            "title": "Alberello di cinquant'anni",
-            "text": "Vecchie viti di circa cinquant'anni, allevate ad alberello e vendemmiate a mano. Il vino ne ha il frutto maturo e la struttura."
+            "title": "Viti vecchie, ad alberello",
+            "text": "Le viti hanno circa cinquant'anni e sono ad alberello, basse e senza spalliera. Viti vecchie fanno pochi grappoli e concentrati: ne viene la struttura. Si vendemmia a mano."
           },
           "grape": {
-            "title": "Gaglioppo e Nerello calabrese",
-            "text": "Gaglioppo e Nerello calabrese insieme: mora, frutta rossa matura e una nota balsamica."
+            "title": "Gaglioppo con il Nerello",
+            "text": "Due rossi calabresi in coppia. La scheda non ne fissa le proporzioni, ma il risultato è mora e frutta rossa matura, con una nota balsamica in fondo."
           },
           "cellar": {
-            "title": "Dieci giorni e un po' di barrique",
-            "text": "Dieci giorni di macerazione in acciaio, poi un breve passaggio in barrique: porta spezie, non copre la mora."
+            "title": "Un breve passaggio in barrique",
+            "text": "Il vino fermenta in acciaio e poi fa solo un breve passaggio in barrique: il legno piccolo dà spezie, ma il tempo è troppo corto per coprire la mora. Il tannino resta fitto."
           }
         }
       },
@@ -579,21 +567,13 @@
           "first"
         ],
         "narrative": {
-          "place": {
-            "title": "Il rosato di Bianco",
-            "text": "Violet è un rosato di Bianco, in provincia di Reggio Calabria, con lo Ionio davanti."
-          },
-          "maker": {
-            "title": "Molte generazioni di famiglia",
-            "text": "L'azienda è condotta da molte generazioni dalla stessa famiglia, a Bianco, con dedizione e rispetto per la terra."
-          },
           "grape": {
-            "title": "Nerello e Gaglioppo",
-            "text": "Due uve rosse per un rosato dal colore intenso, vendemmiate a mano. Frutti rossi e fiori, pieno ma elegante."
+            "title": "Due rossi per un rosato",
+            "text": "Nerello e Gaglioppo, uve rosse vendemmiate a mano: il colore intenso viene dalle bucce, e con esso i frutti rossi e i fiori."
           },
           "cellar": {
-            "title": "Quattro mesi in acciaio",
-            "text": "Fermenta e riposa in acciaio, quattro mesi, con un mese sulle fecce. Niente legno: restano i frutti rossi e i fiori."
+            "title": "Acciaio, con un po' di fecce",
+            "text": "Tutto avviene in acciaio, senza legno. Le fecce fini danno pienezza senza appesantire: resta un rosato vivo, con l'acidità in primo piano."
           }
         }
       },
@@ -669,20 +649,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Un passito della costa ionica",
-            "text": "Questo Mantonico arriva da Bianco, in provincia di Reggio Calabria: un passito, dolce e caldo, nato davanti allo Ionio."
-          },
-          "maker": {
-            "title": "Dalla stessa famiglia",
-            "text": "Lo fa la famiglia che a Bianco conduce l'azienda da molte generazioni, con dedizione e rispetto per la terra."
+            "title": "Il Mantonico dolce di Bianco",
+            "text": "A Bianco, in provincia di Reggio Calabria, lo stesso vitigno che dà Attafi e Dromos Bianco diventa un vino dolce. In etichetta c'è solo il nome dell'uva."
           },
           "grape": {
-            "title": "Mantonico al cento per cento",
-            "text": "Solo uva Mantonico, vendemmiata a mano e fatta passito. Frutta matura, liquirizia, miele."
+            "title": "Appassito, non solo maturo",
+            "text": "Mantonico al cento per cento, vendemmiato a mano e fatto passito: l'uva perde acqua e gli zuccheri si concentrano. Da qui la dolcezza e il calore."
           },
           "cellar": {
-            "title": "Botti di castagno",
-            "text": "Matura in botti di castagno. L'evoluzione lunga porta frutta secca, miele e liquirizia: il dolce morbido che sentite."
+            "title": "Castagno, non rovere",
+            "text": "Il castagno è un legno diverso dal rovere, meno vanigliato: per questo, dopo la lunga evoluzione, parlano più la liquirizia e la frutta secca che la vaniglia."
           }
         }
       },
@@ -771,20 +747,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Il paese che dà il nome",
-            "text": "Il vino prende il nome da Bianco. La regola lo limita al comune di Bianco e a una parte di Casignana, in provincia di Reggio Calabria."
+            "title": "Il nome è quello del paese",
+            "text": "La denominazione porta il nome di Bianco e la sua zona è piccola: il comune di Bianco e una parte di Casignana, in provincia di Reggio Calabria."
           },
           "maker": {
-            "title": "Nel paese di casa",
-            "text": "Lo produce la famiglia che a Bianco guida l'azienda da molte generazioni, con dedizione e rispetto per la terra."
+            "title": "Nel paese che dà il nome",
+            "text": "A produrlo è la famiglia che da molte generazioni conduce l'azienda a Bianco, con dedizione e rispetto per la terra: il vino del paese, fatto in paese."
           },
           "grape": {
-            "title": "Greco bianco, passito",
-            "text": "È solo passito da Greco bianco, almeno 95 parti su 100: qui cento. Alcol totale minimo 17 gradi; esce dal 1 novembre dell'anno dopo la vendemmia."
+            "title": "Perché qui solo passito",
+            "text": "Il disciplinare ammette solo il bianco passito, con almeno il 95 per cento di Greco bianco, e chiede almeno 17 gradi di alcol totale: uve appassite per forza. Qui è Greco al cento."
           },
           "cellar": {
-            "title": "Tredici mesi in tonneau",
-            "text": "Uve appassite al sole, poi tredici mesi in tonneau. Il legno aggiunge note eteree al fico secco e al miele."
+            "title": "Il tonneau dopo il sole",
+            "text": "Le uve appassiscono al sole, poi il vino matura in tonneau. Il legno aggiunge note eteree e un finale speziato a ciò che il sole ha già dato: agrumi, bergamotto, fico secco."
           }
         }
       },
@@ -875,20 +851,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Il Greco di Bianco, ma secco",
-            "text": "Siccagno viene da Bianco, in provincia di Reggio Calabria: la stessa uva del Greco di Bianco, vinificata secca."
-          },
-          "maker": {
-            "title": "Una famiglia di Bianco",
-            "text": "Dietro c'è la famiglia che da molte generazioni conduce l'azienda a Bianco, con dedizione e rispetto per la terra."
+            "title": "Lo stesso Greco, ma secco",
+            "text": "Siccagno nasce a Bianco da Greco bianco, l'uva del Greco di Bianco: ma senza denominazione e senza dolce, un bianco secco da servire fresco."
           },
           "grape": {
-            "title": "Greco bianco, senza dolce",
-            "text": "Greco bianco vendemmiato a mano. Qui non è passito: frutta bianca, pesca, agrumi e una lieve morbidezza di frutto."
+            "title": "Un vitigno dolce, qui asciutto",
+            "text": "Greco bianco vendemmiato a mano e vinificato secco: senza appassimento restano frutta bianca, pesca e agrumi, con una lieve rotondità che viene dal frutto e non dallo zucchero."
           },
           "cellar": {
-            "title": "Fermentazione in acciaio",
-            "text": "Fermenta in acciaio, per tenere netti la frutta bianca, la pesca e gli agrumi."
+            "title": "Acciaio per tenere il frutto",
+            "text": "Fermenta in acciaio, che non cede nulla al vino: ciò che sentite di pesca e agrumi è quello che c'era nell'uva."
           }
         }
       },
@@ -981,20 +953,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Bianco, tra terra e Ionio",
-            "text": "Il Dromos Bianco nasce a Bianco, in provincia di Reggio Calabria, sulla costa ionica."
-          },
-          "maker": {
-            "title": "Con rispetto per la terra",
-            "text": "Lo fa una famiglia che a Bianco conduce l'azienda da molte generazioni, con dedizione e rispetto per la terra."
+            "title": "Bianco, due volte",
+            "text": "Un vino bianco di Bianco, in provincia di Reggio Calabria. È il più leggero della serie Dromos: gradazione contenuta e acidità in primo piano."
           },
           "grape": {
-            "title": "Mantonico bianco",
-            "text": "Un solo vitigno, il Mantonico bianco, raccolto a mano. Fiori prima, poi frutta gialla matura."
+            "title": "Mantonico, prima i fiori",
+            "text": "Mantonico bianco da solo, vendemmiato a mano: apre con i fiori e passa alla frutta gialla matura, una sequenza che nei vini di un solo vitigno si legge bene."
           },
           "cellar": {
-            "title": "Acciaio, niente legno",
-            "text": "Fermenta e matura in acciaio, senza legno. Resta un bianco fresco, minerale, di gradazione contenuta."
+            "title": "Niente legno, solo acciaio",
+            "text": "Fermenta e matura in acciaio: niente vaniglia né tostato, solo freschezza e mineralità. Il vino è sottile e persistente più che largo."
           }
         }
       },

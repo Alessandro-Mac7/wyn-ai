@@ -76,16 +76,16 @@
         "tannin_quality": "dense",
         "narrative": {
           "place": {
-            "title": "La zona classica di Cirò",
-            "text": "Solagi viene dai comuni di Cirò e Cirò Marina, l'intero territorio del Cirò Classico, in provincia di Crotone. La cooperativa ha sede a Cirò Marina."
+            "title": "Una DOCG per il solo rosso",
+            "text": "Il Cirò Classico è DOCG ed è riservato al rosso: nessun bianco né rosato può portare quel nome. Solagi ne è una versione, nata nei due comuni della zona."
           },
           "grape": {
-            "title": "Tutto Gaglioppo",
-            "text": "Il Cirò Classico chiede almeno il 90% di Gaglioppo: Solagi è Gaglioppo e nient'altro, l'uva rossa che fa il carattere di questa terra."
+            "title": "Tannino denso, uva sola",
+            "text": "Gaglioppo e nient'altro, uva dall'acidità viva e dal tannino fitto. Si sentono fiori appassiti e ciliegia, con una struttura piena."
           },
           "cellar": {
-            "title": "Matura in acciaio",
-            "text": "Nessun legno: il vino si affina in acciaio. Il frutto del Gaglioppo resta in primo piano."
+            "title": "L'acciaio tiene la freschezza",
+            "text": "Senza legno, i profumi vengono dall'uva e dal tempo. L'acciaio protegge l'acidità: il vino è fresco e pulito pur con un tannino denso."
           }
         }
       },
@@ -169,16 +169,16 @@
         "opening_minutes": 20,
         "narrative": {
           "place": {
-            "title": "Cirò Classico, nel Crotonese",
-            "text": "Lice porta in etichetta la zona classica: Cirò e Cirò Marina, in provincia di Crotone, dove ha sede la cooperativa."
+            "title": "Un confine di due comuni",
+            "text": "Cirò e Cirò Marina, in provincia di Crotone, sono il perimetro del Cirò Classico. Lice nasce dentro quel confine, e la cooperativa che lo fa è a Cirò Marina."
           },
           "land": {
-            "title": "Argilla e sabbia",
-            "text": "Il terreno è argilloso-sabbioso: l'argilla trattiene l'acqua, la sabbia lascia respirare le radici."
+            "title": "Un compromesso di terre",
+            "text": "Nel terreno argilloso-sabbioso l'argilla dà corpo e tiene l'acqua per l'estate, la sabbia alleggerisce e affina. Nel vino ritrovate entrambe: struttura piena e tannino setoso."
           },
           "grape": {
-            "title": "Gaglioppo senza compagni",
-            "text": "Gaglioppo al cento per cento, mentre il Cirò Classico ne chiede almeno il 90%: l'uva rossa della zona, in purezza."
+            "title": "Un Gaglioppo già evoluto",
+            "text": "Scorza d'arancia, macchia mediterranea e spezie sono segni di un vino che ha cominciato a maturare. Il Gaglioppo in purezza può ancora crescere per qualche anno in bottiglia."
           }
         }
       },
@@ -264,16 +264,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Un rosato di Cirò",
-            "text": "Le Formelle è un rosato di Cirò: la denominazione copre Cirò e Cirò Marina e una parte di Melissa e Crucoli, nel Crotonese."
+            "title": "Il rosa di Cirò",
+            "text": "La DOC Cirò non è solo rossa: ammette anche il rosato. Le Formelle ne è l'esempio, con uve della stessa zona del rosso: Cirò, Cirò Marina e parte di Melissa e Crucoli."
           },
           "grape": {
-            "title": "Gaglioppo, anche in rosa",
-            "text": "Il Cirò rosato chiede almeno l'80% di Gaglioppo, l'uva rossa della zona. Le Formelle ne usa il cento per cento."
+            "title": "Un colore tra corallo e cerasuolo",
+            "text": "Il colore viene dalle bucce del Gaglioppo, non da una miscela di uve. È un rosato di corpo, deciso e armonico, più vicino a un rosso leggero che a un bianco."
           },
           "cellar": {
-            "title": "Macerazione a freddo",
-            "text": "Le bucce restano nel mosto a bassa temperatura per esaltare i profumi di frutta: qui il profumo viene prima di tutto."
+            "title": "Il freddo protegge i profumi",
+            "text": "Le bucce restano nel mosto a bassa temperatura: il freddo difende fragola, ciliegia e rosa, che col caldo si disperderebbero. Il profumo viene prima del resto."
           }
         }
       },
@@ -350,12 +350,12 @@
         ],
         "narrative": {
           "place": {
-            "title": "Un bianco di Cirò",
-            "text": "Curiale è un Cirò bianco: la denominazione copre Cirò e Cirò Marina e una parte di Melissa e Crucoli, in provincia di Crotone."
+            "title": "Bianco in terra di rossi",
+            "text": "Parlando di Cirò si pensa al Gaglioppo, ma la zona dà anche bianchi. Curiale è uno di questi, con uve della denominazione, in provincia di Crotone."
           },
           "grape": {
-            "title": "Greco bianco e Pecorello",
-            "text": "Il Cirò bianco chiede almeno otto parti su dieci di Greco bianco. Curiale gli affianca il Pecorello, un'altra uva bianca calabrese."
+            "title": "Un Greco con un compagno",
+            "text": "Il Greco bianco fa la base che la denominazione chiede maggioritaria; il Pecorello entra nella parte libera. Per questo Curiale non è un Greco puro, come invece è il Cirò Bianco della stessa cooperativa."
           }
         }
       },
@@ -431,12 +431,12 @@
         ],
         "narrative": {
           "place": {
-            "title": "Tutta la Calabria",
-            "text": "Questo Pecorello è IGT Calabria, un'indicazione che copre le cinque province della regione. La cooperativa lo fa a Cirò Marina, nel Crotonese."
+            "title": "Un'indicazione larga",
+            "text": "L'IGT Calabria non fissa una zona: riguarda l'intera regione, e la regola non dice da dove debba venire l'uva. La cooperativa lo fa a Cirò Marina."
           },
           "grape": {
-            "title": "Il nome è l'uva",
-            "text": "Nell'IGT Calabria il vitigno in etichetta vuol dire almeno l'85% di quell'uva. Qui il Pecorello arriva al cento per cento."
+            "title": "Il nome promette l'uva",
+            "text": "Quando in etichetta c'è il nome dell'uva, la regola vuole che sia quasi tutta quella. Qui lo è del tutto: fiori, agrumi ed erbe mediterranee, con un finale minerale."
           }
         }
       },
@@ -522,12 +522,12 @@
         "opening_minutes": 30,
         "narrative": {
           "place": {
-            "title": "Un rosso calabrese",
-            "text": "Mastrogiurato è IGT Calabria, quindi può nascere in tutte e cinque le province. La cooperativa che lo firma ha sede a Cirò Marina."
+            "title": "Un rosso senza confini",
+            "text": "L'IGT Calabria non indica un comune: Mastrogiurato è un taglio pensato dalla cantina, non il rosso di una vigna precisa."
           },
           "grape": {
-            "title": "Gaglioppo e Greco nero",
-            "text": "Sette parti di Gaglioppo, tre di Greco nero. Nel Cirò Classico il Greco nero è ammesso solo fino al 10%; qui, fuori da quel disciplinare, arriva al 30%."
+            "title": "Due rossi, più Greco nero",
+            "text": "Il Cirò Classico terrebbe il Greco nero a un decimo al massimo. Fuori da quel disciplinare la cantina lo spinge più in alto, e il vino è più morbido, con tannino fine e lampone."
           }
         }
       },
@@ -619,16 +619,16 @@
         "opening_minutes": 45,
         "narrative": {
           "place": {
-            "title": "Cirò Classico, riserva",
-            "text": "Volvito porta in etichetta il Cirò Classico: i comuni di Cirò e Cirò Marina, in provincia di Crotone, dove ha sede la cooperativa."
+            "title": "Il Classico in versione lunga",
+            "text": "Volvito viene dai due comuni del Cirò Classico, Cirò e Cirò Marina. Qui la zona si legge in un vino che passa dal rovere e porta in etichetta due menzioni, superiore e riserva."
           },
           "grape": {
-            "title": "Oltre il novanta per cento",
-            "text": "Il disciplinare chiede almeno il 90% di Gaglioppo, l'uva rossa della zona. Volvito va oltre e arriva a cento."
+            "title": "Cosa dicono superiore e riserva",
+            "text": "Nel Cirò 'superiore' chiede più alcol naturale, e 'riserva' almeno due anni di invecchiamento. Sono promesse sulla maturità, e il Gaglioppo, con tannino denso, le regge."
           },
           "cellar": {
-            "title": "Il rovere di Allier",
-            "text": "Il Cirò Classico esce dopo almeno 36 mesi, di cui sei in legno. Volvito passa dal rovere francese di Allier."
+            "title": "Un legno che si sente",
+            "text": "Cacao amaro e spezie da legno vengono dal rovere di Allier; sotto resta la ciliegia. È un vino da aprire con anticipo, che può maturare dieci anni e oltre."
           }
         }
       },
@@ -724,16 +724,16 @@
         "opening_minutes": 30,
         "narrative": {
           "place": {
-            "title": "Cirò Classico Superiore",
-            "text": "Vintage Edition è un Cirò Classico Superiore: la zona sono i comuni di Cirò e Cirò Marina, in provincia di Crotone."
+            "title": "Un Classico che sa di pietra",
+            "text": "La zona è quella degli altri Classico della cooperativa. Qui compare però la pietra focaia, un profumo minerale accanto a ciliegia e arancia rossa."
           },
           "grape": {
-            "title": "Gaglioppo puro",
-            "text": "La regola ne vuole almeno nove parti su dieci. Vintage Edition le usa tutte e dieci: è Gaglioppo, l'uva rossa del Cirò."
+            "title": "Superiore vuol dire più alcol",
+            "text": "Nel Cirò 'superiore' è una parola di disciplinare: chiede più alcol naturale di un Cirò normale. L'acidità alta lo tiene in equilibrio."
           },
           "cellar": {
-            "title": "Rovere e tempo",
-            "text": "Matura in rovere. Il Cirò Classico non esce prima di 36 mesi e almeno sei li passa in legno: qui il rovere fa parte della regola."
+            "title": "Il rovere dà il tabacco",
+            "text": "Il tabacco tra i profumi e il tannino fine vengono dal rovere in cui matura. Il legno non copre la ciliegia: resta una guida, non un vestito."
           }
         }
       },
@@ -826,16 +826,16 @@
         "opening_minutes": 20,
         "narrative": {
           "place": {
-            "title": "Il Cirò più classico",
-            "text": "Il nome dice tutto: rosso, di Cirò, dalla zona classica che comprende Cirò e Cirò Marina, in provincia di Crotone."
+            "title": "Cantina e zona coincidono",
+            "text": "La cooperativa ha sede a Cirò Marina, uno dei due comuni del Classico. Questo rosso nasce quindi in casa, dove l'etichetta e l'indirizzo dicono la stessa cosa."
           },
           "grape": {
-            "title": "L'uva è una sola",
-            "text": "Gaglioppo, cento per cento. Il Cirò Classico ne chiede almeno il 90%, e il resto può essere solo Magliocco o Greco nero."
+            "title": "Un Gaglioppo da ossigenare",
+            "text": "Il tannino è fitto e si apre con l'aria: la scheda consiglia di dargli ossigeno prima di servirlo. Ne escono fiori e amarena, più larghi."
           },
           "cellar": {
-            "title": "Acciaio, niente legno",
-            "text": "Si affina in acciaio, senza legno: un rosso che sa di uva prima di tutto."
+            "title": "Il corpo senza botte",
+            "text": "Senza legno il rosso non perde nulla: corpo e armonia sono già nell'uva. L'acciaio lascia in primo piano amarena e fiori."
           }
         }
       },
@@ -927,16 +927,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Sulla costa di Crotone",
-            "text": "Cirò e Cirò Marina, più una parte di Melissa e Crucoli: è la zona di questo rosato, affacciata sullo Ionio nel Crotonese."
+            "title": "Davanti allo Ionio",
+            "text": "Cirò Marina sta sulla costa ionica: il rosato nasce qui, nella stessa area del rosso e del bianco, e porta la denominazione Cirò."
           },
           "grape": {
-            "title": "Gaglioppo vestito di rosa",
-            "text": "Il Cirò rosato chiede almeno l'80% di Gaglioppo, l'uva rossa della zona. Qui il Gaglioppo è tutto."
+            "title": "Il Gaglioppo, quasi senza tannino",
+            "text": "Da uva rossa a rosato: del Gaglioppo restano fragola e ciliegia, mentre il tannino quasi sparisce. Rimane un vino morbido e caldo."
           },
           "cellar": {
-            "title": "Breve sulle bucce",
-            "text": "Una breve macerazione sulle bucce, poi acciaio e niente legno: il colore resta delicato."
+            "title": "Il colore è una scelta",
+            "text": "Una breve macerazione: meno tempo sulle bucce, meno colore e meno tannino. Poi acciaio, senza legno, per tenere il tono delicato."
           }
         }
       },
@@ -1023,16 +1023,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Il bianco di Cirò",
-            "text": "La denominazione Cirò copre anche il bianco: stessa zona del rosso, Cirò e Cirò Marina e una parte di Melissa e Crucoli."
+            "title": "Il bianco con il nome della città",
+            "text": "L'etichetta dice solo Cirò e il colore: è il bianco della denominazione, da Cirò, Cirò Marina e parte di Melissa e Crucoli."
           },
           "grape": {
-            "title": "Greco bianco, tutto",
-            "text": "Per il Cirò bianco il disciplinare chiede almeno l'80% di Greco bianco. Qui è il cento per cento."
+            "title": "Greco, senza altre uve",
+            "text": "Il disciplinare accetterebbe fino a un quinto di altre uve. Qui non ce n'è: fiori bianchi, agrumi e mela, in una bocca leggera e secca."
           },
           "cellar": {
-            "title": "Un bianco d'acciaio",
-            "text": "Matura in acciaio, senza legno: il Greco bianco arriva in bicchiere com'è, netto e fresco."
+            "title": "Leggero per scelta",
+            "text": "Acciaio e niente legno: un bianco di corpo leggero e vivace, che non vuole essere aspettato ma bevuto giovane."
           }
         }
       },

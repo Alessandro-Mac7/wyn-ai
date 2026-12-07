@@ -112,24 +112,24 @@
         "opening_minutes": 20,
         "narrative": {
           "place": {
-            "title": "Caulonia, tra mare e colline",
-            "text": "Il Feudo è a Caulonia, in provincia di Reggio Calabria. Il vino è IGT Locride, che prende venticinque comuni di quella zona."
+            "title": "Locride, venticinque comuni",
+            "text": "Caulonia è in provincia di Reggio Calabria. L'IGT Locride mette sul vino il nome di una zona intera, venticinque comuni del Reggino, più che di una sola vigna."
           },
           "maker": {
-            "title": "Una tenuta, una famiglia",
-            "text": "Don Ciccio Vozzo comprò la tenuta nel 1972; nel 1999 passò ai figli. Oggi è azienda agricola e agriturismo, in biologico dal 1998."
+            "title": "Una tenuta comprata nel 1972",
+            "text": "Tutto parte da una tenuta comprata da Don Ciccio Vozzo nel 1972. Azienda agricola e agriturismo sono cresciuti attorno a quella terra, e Castrum è un rosso di famiglia."
           },
           "land": {
-            "title": "Calcare, argilla e biologico",
-            "text": "Terreno calcareo-argilloso, coltivato in biologico. Sei ettari di vigneto in tutto, rinnovati con uve autoctone."
+            "title": "Argilla che tiene, calcare che tende",
+            "text": "Il suolo calcareo-argilloso: l'argilla tiene l'acqua per le uve rosse, il calcare dà tensione al vino. È la base di un rosso con tannino presente ma non aspro."
           },
           "grape": {
-            "title": "Tre uve calabresi",
-            "text": "Calabrese al 40%, Greco nero e Magliocco al 30% ciascuno. Non una sola uva ma un trio, tutto di qui."
+            "title": "Un rosso a più voci",
+            "text": "Nessuna uva dà il nome: tre varietà calabresi, con il Calabrese in testa, si dividono il compito. Il Greco nero e il Magliocco stanno accanto e danno al vino spessore e spezia."
           },
           "cellar": {
-            "title": "Acciaio, nessun legno",
-            "text": "Fermenta in acciaio e non vede la botte. Cinquemila bottiglie, con frutto rosso e spezie a fare da protagonisti."
+            "title": "Senza botte, per restare schietto",
+            "text": "Fermenta in acciaio e non passa dal legno: il rosso non ha altro da dire che le sue uve. Per un vino di tannino presente è una scelta di schiettezza."
           }
         }
       },
@@ -272,24 +272,24 @@
         ],
         "narrative": {
           "place": {
-            "title": "Il bianco della Locride",
-            "text": "Viene da Caulonia, nel Reggino. L'etichetta dice IGT Locride, la zona dei venticinque comuni della costa ionica reggina."
+            "title": "Una Locride in bianco",
+            "text": "La Locride è la fascia ionica del Reggino; l'IGT ammette rossi, rosati, bianchi e un passito di Montonico bianco. Biancamusa è il bianco, fatto a Caulonia."
           },
           "maker": {
-            "title": "Dal 1972 alla seconda generazione",
-            "text": "L'agriturismo nasce attorno alla tenuta comprata nel 1972 da Don Ciccio Vozzo e passata ai figli nel 1999. Sei ettari di vigna."
+            "title": "Il passaggio ai figli",
+            "text": "Nel 1999 la tenuta passa da chi l'aveva comprata ai figli. Oggi è un'azienda di famiglia, agricola e agrituristica: il bianco nasce in una realtà piccola, dove si conosce ogni filare."
           },
           "land": {
-            "title": "Terra di calcare e argilla",
-            "text": "Il suolo è calcareo-argilloso, la conduzione biologica certificata. Un bianco che sa di terra, oltre che di frutto."
+            "title": "Ciò che arriva dalla vigna",
+            "text": "Terra calcareo-argillosa e conduzione biologica certificata. In un bianco di sola acciaio nulla si nasconde: conta ciò che la vigna consegna in cantina."
           },
           "grape": {
-            "title": "Mantonico, Insolia, Malvasia",
-            "text": "Metà Mantonico bianco, poi Insolia al 30% e Malvasia al 20%. Un bianco a tre voci."
+            "title": "Un taglio a tre uve bianche",
+            "text": "Per il bianco la Locride non fissa le percentuali: decide la tenuta. Qui prevale il Mantonico bianco, con Insolia e Malvasia a completarlo."
           },
           "cellar": {
-            "title": "Sei mesi in acciaio, quattro in vetro",
-            "text": "Fermentazione e affinamento in acciaio per sei mesi, senza legno, poi quattro mesi di bottiglia. Millecinquecento bottiglie in tutto."
+            "title": "Il freddo per i profumi",
+            "text": "Fermentare a freddo in acciaio trattiene i profumi e lascia fuori il legno. I mesi di acciaio e di bottiglia servono ad assestarlo: ne esce un bianco fresco con una punta di sale."
           }
         }
       },
@@ -418,24 +418,24 @@
         "tannin_quality": "rough",
         "narrative": {
           "place": {
-            "title": "Caulonia, Reggio Calabria",
-            "text": "Un rosato che nasce a Caulonia, nella provincia di Reggio Calabria. In etichetta non porta una denominazione."
+            "title": "Senza denominazione, a Caulonia",
+            "text": "Un rosato di Caulonia, nel Reggino. L'etichetta non porta né DOC né IGT: si presenta con un nome, un'uva e la mano di chi lo fa."
           },
           "maker": {
-            "title": "In biologico dal 1998",
-            "text": "Le terre di Don Ciccio Vozzo, acquistate nel 1972, sono coltivate in biologico dal 1998; la cantina ha la certificazione dal 2020."
+            "title": "La cantina certificata dal 2020",
+            "text": "Le terre sono biologiche da più di vent'anni, ma la cantina ha la certificazione solo dal 2020: la garanzia vale anche per quello che succede dopo la vendemmia."
           },
           "land": {
-            "title": "Il suolo è calcare e argilla",
-            "text": "Terreno calcareo-argilloso, conduzione biologica certificata. Sei ettari rinnovati con vitigni autoctoni."
+            "title": "Sei ettari, calcare e argilla",
+            "text": "Una vigna piccola, rinnovata con vitigni autoctoni, su terra calcareo-argillosa: il calcare si ritrova nella sapidità del rosato."
           },
           "grape": {
-            "title": "Gaglioppo, al 100%",
-            "text": "Un'uva nera sola, vinificata per rosato: bastano due giorni sulle bucce a dargli un colore intenso."
+            "title": "Un nero che fa il rosa",
+            "text": "Il Gaglioppo è l'uva rossa che molte DOC calabresi mettono alla base, da Cirò a Melissa a Lamezia. Qui, solo e senza denominazione, dà un rosato di colore intenso."
           },
           "cellar": {
-            "title": "Due giorni di bucce, sei di acciaio",
-            "text": "Due giorni di macerazione, poi sei mesi di acciaio e quattro di bottiglia. Niente legno."
+            "title": "Poco contatto, molta attesa",
+            "text": "Le bucce restano poco a contatto con il mosto, abbastanza per un colore deciso e un finale appena speziato. Poi acciaio e un lungo riposo prima di arrivare in tavola."
           }
         }
       },

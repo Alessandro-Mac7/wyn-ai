@@ -111,24 +111,24 @@
         "opening_minutes": 15,
         "narrative": {
           "place": {
-            "title": "Capo Vaticano, sul Tirreno",
-            "text": "Kalibrio viene da Drapia, in provincia di Vibo Valentia, nella zona di Capo Vaticano e Tropea. Sull'etichetta c'è IGT Calabria."
+            "title": "Una sigla larga: IGT Calabria",
+            "text": "Kalibrio nasce a Drapia, in provincia di Vibo Valentia, e porta IGT Calabria: copre tutta la regione e lascia libera la scelta delle uve. Magliocco e Sangiovese sono una scelta del produttore."
           },
           "maker": {
-            "title": "Credere nel territorio",
-            "text": "Cosmo Rombolà e la sua famiglia hanno creduto nel territorio di Brattirò e nei vitigni autoctoni. Vite biologica, vendemmia a mano."
+            "title": "Puntare sugli autoctoni",
+            "text": "Cosmo Rombolà e la sua famiglia hanno creduto nei vitigni autoctoni, e il Magliocco di Kalibrio è uno di questi."
           },
           "land": {
-            "title": "Settanta quintali per ettaro",
-            "text": "La resa è di 70 quintali per ettaro, con vite condotta in modo biologico."
+            "title": "La resa più larga della casa",
+            "text": "Settanta quintali per ettaro sono la resa più alta tra i rossi della cantina: più uva per pianta, quindi un vino che punta sul frutto fresco più che sulla concentrazione."
           },
           "grape": {
-            "title": "Magliocco e Sangiovese",
-            "text": "Settanta parti di Magliocco, uva calabrese, e trenta di Sangiovese. Marasca e frutta rossa, quasi in confettura."
+            "title": "Il Magliocco e il Sangiovese a fianco",
+            "text": "Il Magliocco, uva calabrese, fa la parte principale e il Sangiovese lo affianca: ne esce un rosso di marasca e frutta rossa, quasi in confettura."
           },
           "cellar": {
-            "title": "Dieci mesi in bottiglia",
-            "text": "Sei giorni sulle bucce, dodici mesi in acciaio e nessun legno, poi dieci mesi in bottiglia. Resta un rosso fresco e tondo."
+            "title": "Acciaio e pazienza in bottiglia",
+            "text": "Niente legno: dopo la macerazione il vino sta in acciaio e poi riposa a lungo in bottiglia. Per questo la marasca resta fresca e il tannino medio si arrotonda."
           }
         }
       },
@@ -240,24 +240,24 @@
         "opening_minutes": 30,
         "narrative": {
           "place": {
-            "title": "Tra Brattirò e Tropea",
-            "text": "Kannata nasce a Drapia, in provincia di Vibo Valentia, tra Capo Vaticano e Tropea: IGT Calabria."
+            "title": "Brattirò, accanto a Tropea",
+            "text": "Kannata nasce a Brattirò, nel comune di Drapia, accanto a Tropea, in provincia di Vibo Valentia. In etichetta c'è IGT Calabria."
           },
           "maker": {
-            "title": "Una cantina di famiglia",
-            "text": "È la cantina di Cosmo Rombolà e della sua famiglia, che ha puntato sui vitigni autoctoni di Brattirò. Vite biologica, vendemmia a mano."
+            "title": "Un vino di famiglia",
+            "text": "Dietro Kannata c'è la famiglia di Cosmo Rombolà, che a Brattirò ha creduto nelle potenzialità del territorio e ne ha fatto una cantina."
           },
           "land": {
-            "title": "Sessanta quintali, vite biologica",
-            "text": "Rese di 60 quintali per ettaro, con vite condotta con tecniche biologiche e raccolta a mano."
+            "title": "Un po' meno uva del Kalibrio",
+            "text": "Sessanta quintali per ettaro: meno uva per pianta del Kalibrio, e il vino ne guadagna in concentrazione. La vite è condotta con tecniche biologiche."
           },
           "grape": {
-            "title": "Magliocco con due ospiti",
-            "text": "Il Magliocco è al 70 per cento, il Cabernet Sauvignon al 20, il Sangiovese al 10. Frutti rossi e neri, spezie."
+            "title": "Un Magliocco con due ospiti",
+            "text": "Il Magliocco è in maggioranza e dà il carattere; Cabernet Sauvignon e Sangiovese lo completano. Ne vengono frutti rossi e neri, e spezie."
           },
           "cellar": {
-            "title": "Venti mesi, acciaio e legno",
-            "text": "Venti mesi tra acciaio e legno, poi sei in bottiglia. La vaniglia viene dal legno, la morbidezza dal tempo."
+            "title": "Acciaio e legno, poi tempo",
+            "text": "Parte del tempo in acciaio, parte in legno, poi la bottiglia: il legno dà la vaniglia, e la lunga attesa prima di uscire spiega la morbidezza vellutata."
           }
         }
       },
@@ -379,24 +379,24 @@
         "opening_minutes": 45,
         "narrative": {
           "place": {
-            "title": "Il rosso che dà il nome",
-            "text": "Masicei è il rosso di casa: Drapia, in provincia di Vibo Valentia, zona di Capo Vaticano e Tropea. IGT Calabria."
+            "title": "Tra Capo Vaticano e Tropea",
+            "text": "Masicei viene da Drapia, in provincia di Vibo Valentia, nell'area tra Capo Vaticano e Tropea. L'etichetta dice IGT Calabria, ma il vino è molto di casa: due uve calabresi."
           },
           "maker": {
-            "title": "Biologico e a mano",
-            "text": "Cosmo Rombolà e famiglia hanno fatto della cantina un punto fermo per Capo Vaticano e Tropea. Vite biologica e vendemmia a mano."
+            "title": "Il nome della cantina",
+            "text": "La cantina di Cosmo Rombolà si chiama Masicei, come questo vino: la famiglia ne ha fatto un riferimento per Capo Vaticano e Tropea."
           },
           "land": {
-            "title": "Quaranta quintali per ettaro",
-            "text": "Qui la resa scende a 40 quintali per ettaro, meno degli altri rossi della cantina. Il vino è severo e pieno."
+            "title": "La resa più bassa dei rossi",
+            "text": "La resa scende a 40 quintali per ettaro, la più bassa tra i rossi della cantina: poca uva per pianta, e un vino severo e pieno."
           },
           "grape": {
-            "title": "Magliocco e Mangiaguerra",
-            "text": "Metà Magliocco, metà Mangiaguerra, che è il Greco nero: due uve calabresi per un rosso pieno e caldo."
+            "title": "Due uve calabresi alla pari",
+            "text": "Magliocco e Mangiaguerra, che è il Greco nero, pesano la metà ciascuno: nessuno dei due prevale, e il rosso resta pieno e caldo, con frutti neri maturi."
           },
           "cellar": {
-            "title": "Quattordici giorni, diciotto mesi",
-            "text": "Quattordici giorni sulle bucce, poi diciotto mesi in tonneau e dieci in bottiglia. Vaniglia, spezie e tabacco."
+            "title": "Tonneau lungo, bottiglia dopo",
+            "text": "Lunga macerazione, poi tonneau e bottiglia a lungo: il legno grande dà vaniglia e spezie senza dominare, e il tabacco viene con il tempo."
           }
         }
       },
@@ -517,24 +517,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Un rosato di Drapia",
-            "text": "Rifriscu viene da Drapia, in provincia di Vibo Valentia, dove il Tirreno è vicino. È un IGT Calabria."
+            "title": "Il Tirreno a due passi",
+            "text": "Drapia, in provincia di Vibo Valentia, è sul versante tirrenico: da qui un rosato di Magliocco canino e Syrah, IGT Calabria."
           },
           "maker": {
-            "title": "Cosmo Rombolà, la sua famiglia",
-            "text": "Una famiglia che ha creduto nel territorio di Brattirò e nei vitigni autoctoni, con vite biologica e vendemmia a mano."
-          },
-          "land": {
-            "title": "Sessanta quintali per ettaro",
-            "text": "Resa di 60 quintali per ettaro, vigna biologica."
+            "title": "Vite biologica, uve a mano",
+            "text": "La cantina di Cosmo Rombolà e della sua famiglia conduce la vite con tecniche biologiche e vendemmia a mano, su vitigni autoctoni: Rifriscu è un rosato che nasce così."
           },
           "grape": {
-            "title": "Magliocco canino e Syrah",
-            "text": "Ottanta parti di Magliocco canino, venti di Syrah: agrumi, rosa selvatica e frutti rossi."
+            "title": "Magliocco canino, un tocco di Syrah",
+            "text": "Il Magliocco canino è la base e il Syrah una piccola parte: danno agrumi, rosa selvatica e frutti rossi."
           },
           "cellar": {
-            "title": "Quattro mesi sulle fecce",
-            "text": "Quattro mesi in acciaio sulle fecce fini, con il batonnage, poi due mesi in bottiglia. Acidità viva, finale minerale."
+            "title": "Fecce fini e batonnage",
+            "text": "Le fecce fini restano in acciaio e vengono rimescolate (batonnage): cedono polpa al vino senza togliere l'acidità viva. Poi un breve riposo in bottiglia."
           }
         }
       },
@@ -649,25 +645,13 @@
           "main"
         ],
         "narrative": {
-          "place": {
-            "title": "Capo Vaticano e Tropea",
-            "text": "Raya è un bianco di Drapia, in provincia di Vibo Valentia, nella zona di Capo Vaticano e Tropea. IGT Calabria."
-          },
-          "maker": {
-            "title": "Dal territorio di Brattirò",
-            "text": "La cantina nasce dalla fiducia di Cosmo Rombolà e della sua famiglia nel territorio di Brattirò. Vite biologica, vendemmia a mano."
-          },
-          "land": {
-            "title": "Cinquanta quintali per ettaro",
-            "text": "La resa è di 50 quintali per ettaro, con tecniche biologiche in vigna."
-          },
           "grape": {
-            "title": "Chardonnay e Malvasia",
-            "text": "Metà Chardonnay, metà Malvasia. Ananas e fiori bianchi, un vino fresco e rotondo."
+            "title": "Chardonnay e Malvasia a metà",
+            "text": "Una parte uguale di Chardonnay e di Malvasia: ne vengono ananas, fiori bianchi e un'impronta fresca e rotonda insieme."
           },
           "cellar": {
-            "title": "Sei mesi, batonnage",
-            "text": "Sei mesi in acciaio sulle fecce fini, rimescolate con il batonnage, poi tre in bottiglia. Così il vino resta rotondo."
+            "title": "Il batonnage fa il lavoro del legno",
+            "text": "Le fecce fini vengono rimescolate di tanto in tanto (batonnage) e danno rotondità al posto della botte: il vino sta in acciaio, poi riposa in bottiglia."
           }
         }
       },
@@ -784,24 +768,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Zibibbo da Drapia",
-            "text": "Ruggia è uno Zibibbo di Drapia, in provincia di Vibo Valentia, a Brattirò. IGT Calabria."
-          },
-          "maker": {
-            "title": "Biologico dal primo giorno",
-            "text": "Cosmo Rombolà e la sua famiglia conducono la vite con tecniche biologiche e vendemmiano a mano, su vitigni autoctoni."
-          },
-          "land": {
-            "title": "Quarantacinque quintali",
-            "text": "La resa è di 45 quintali per ettaro, con vite biologica."
+            "title": "Zibibbo secco di Brattirò",
+            "text": "Lo Zibibbo fa pensare al dolce; a Brattirò, nel comune di Drapia, in provincia di Vibo Valentia, diventa un bianco secco. IGT Calabria."
           },
           "grape": {
-            "title": "Zibibbo al cento per cento",
-            "text": "Solo Zibibbo: tiglio, litchi e albicocca, e un finale sapido che lo rende secco e persistente."
+            "title": "Zibibbo, ma non dolce",
+            "text": "Lo Zibibbo è una varietà di moscato, aromatica per natura: tiglio, litchi e albicocca vengono dall'uva. Il finale sapido lo tiene asciutto."
           },
           "cellar": {
-            "title": "Sei mesi sulle fecce",
-            "text": "Sei mesi in acciaio sulle fecce fini, con il batonnage, e malolattica completa. Poi due mesi in bottiglia."
+            "title": "Malolattica completa, fecce",
+            "text": "La malolattica è completa: l'acidità aspra del mosto si ammorbidisce. Con le fecce rimescolate in acciaio il vino diventa più largo senza perdere sapidità."
           }
         }
       },
@@ -903,24 +879,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Il rosato di Brattirò",
-            "text": "Malarazza viene da Brattirò, a Drapia, in provincia di Vibo Valentia. È un IGT Calabria."
+            "title": "Un rosato color corallo",
+            "text": "Malarazza nasce a Drapia, in provincia di Vibo Valentia, e ha un colore corallo intenso. In etichetta c'è IGT Calabria."
           },
           "maker": {
-            "title": "Un'idea di famiglia",
-            "text": "La cantina è di Cosmo Rombolà e della sua famiglia, che ha creduto nelle uve di Brattirò. Vite biologica, a mano."
-          },
-          "land": {
-            "title": "Cinquanta quintali per ettaro",
-            "text": "La resa è di 50 quintali per ettaro, con vite condotta in modo biologico."
+            "title": "La scommessa di Brattirò",
+            "text": "Cosmo Rombolà e la sua famiglia hanno creduto nel territorio di Brattirò: Malarazza, da un solo vitigno locale, ne è un esempio."
           },
           "grape": {
-            "title": "Magliocco canino sovramaturo",
-            "text": "Solo Magliocco canino, raccolto sovramaturo: ne vengono il colore corallo intenso e il finale morbido."
+            "title": "Uve sovramature, vino fresco",
+            "text": "Il Magliocco canino viene raccolto sovramaturo: più colore e più morbidezza. Eppure il vino resta fresco, con acidità e mineralità sul finale."
           },
           "cellar": {
-            "title": "Un anno in bottiglia",
-            "text": "Otto mesi in acciaio, poi dodici in bottiglia, a lungo per un rosato. Agrumi e fiori, con acidità e mineralità sul finale."
+            "title": "Il rosato che aspetta",
+            "text": "Un rosato di solito si beve giovane; questo, dopo l'acciaio, resta a lungo in bottiglia prima di uscire. L'attesa smussa gli spigoli e lascia agrumi e fiori."
           }
         }
       },
@@ -1040,23 +1012,19 @@
         "narrative": {
           "place": {
             "title": "Un dolce di Capo Vaticano",
-            "text": "Kalìa è un vino dolce di Drapia, in provincia di Vibo Valentia, nella zona di Capo Vaticano e Tropea."
-          },
-          "maker": {
-            "title": "Tecniche biologiche",
-            "text": "Cosmo Rombolà e la sua famiglia hanno creduto nei vitigni autoctoni di Brattirò e li conducono con tecniche biologiche."
+            "text": "Kalìa viene da Drapia, in provincia di Vibo Valentia, area di Capo Vaticano e Tropea: un vino dolce da due uve aromatiche, in etichetta IGT Calabria."
           },
           "land": {
-            "title": "Quaranta quintali, uve appassite",
-            "text": "La resa è di 40 quintali per ettaro. Le uve appassiscono sulla pianta, prima di essere raccolte."
+            "title": "Appassite sulla pianta",
+            "text": "Le uve non vengono raccolte e poi stese: appassiscono sulla pianta, perdendo acqua dove sono nate. Con una resa bassa il vino ne esce concentrato."
           },
           "grape": {
-            "title": "Zibibbo e Malvasia",
-            "text": "Due uve aromatiche calabresi, Zibibbo e Malvasia. Fieno, albicocca e miele d'acacia."
+            "title": "Due aromatiche in coppia",
+            "text": "Zibibbo e Malvasia sono uve profumate di loro: fieno, albicocca e miele d'acacia sono l'aroma dell'uva, non qualcosa di aggiunto."
           },
           "cellar": {
-            "title": "Tre giorni sulle bucce",
-            "text": "Le uve bianche macerano tre giorni con le bucce, poi acciaio e legno e due mesi in bottiglia. Dolce senza essere stucchevole."
+            "title": "Bucce, poi acciaio e legno",
+            "text": "Le bucce cedono per qualche giorno profumo e struttura al mosto; poi acciaio e legno. Così il dolce resta caldo e armonico, non stucchevole."
           }
         }
       },
@@ -1167,24 +1135,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Le bollicine di Drapia",
-            "text": "Dorè è uno spumante di Drapia, in provincia di Vibo Valentia, zona di Capo Vaticano e Tropea. IGT Calabria."
-          },
-          "maker": {
-            "title": "Una cantina di riferimento",
-            "text": "Cosmo Rombolà e la sua famiglia hanno fatto della cantina un punto fermo per Capo Vaticano e Tropea: vite biologica, vendemmia a mano."
-          },
-          "land": {
-            "title": "Quaranta quintali per ettaro",
-            "text": "La resa è di 40 quintali per ettaro, con vite biologica."
+            "title": "Bollicine dallo Zibibbo",
+            "text": "La cantina fa uno spumante da Zibibbo a Drapia, in provincia di Vibo Valentia, area di Capo Vaticano e Tropea. IGT Calabria, metodo classico."
           },
           "grape": {
-            "title": "Zibibbo in purezza",
-            "text": "Solo Zibibbo, con le note aromatiche del moscato: albicocca, miele, frutta bianca."
+            "title": "Solo Zibibbo, con la spuma",
+            "text": "Zibibbo in purezza, uva dal profumo di moscato. Con la spuma e senza zucchero aggiunto il profumo resta, ma il sorso è asciutto."
           },
           "cellar": {
-            "title": "Metodo classico, senza dosaggio",
-            "text": "Rifermentazione in bottiglia e 18-24 mesi sui lieviti prima della sboccatura, senza dosaggio. Perlage fine, tondo ma asciutto."
+            "title": "Metodo classico, niente dosaggio",
+            "text": "La seconda fermentazione avviene in bottiglia e il vino riposa a lungo sui lieviti. Nessun dosaggio: l'asciutto è vero, e la rotondità viene dai lieviti."
           }
         }
       },
@@ -1300,24 +1260,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Un metodo classico rosa",
-            "text": "Rafè viene da Drapia, in provincia di Vibo Valentia: Brattirò, vicino a Tropea. È un rosato metodo classico."
-          },
-          "maker": {
-            "title": "Fiducia nell'autoctono",
-            "text": "Cosmo Rombolà e la sua famiglia hanno scommesso sui vitigni autoctoni di Brattirò, con vite biologica e vendemmia a mano."
-          },
-          "land": {
-            "title": "Quarantacinque quintali",
-            "text": "La resa è di 45 quintali per ettaro, con tecniche biologiche in vigna."
+            "title": "Rosa, con la spuma",
+            "text": "Rafè viene da Drapia, accanto a Tropea, in provincia di Vibo Valentia: un rosato metodo classico da un'uva rossa del posto."
           },
           "grape": {
-            "title": "Magliocco canino, tutto",
-            "text": "Solo Magliocco canino, uva rossa del posto: rosa canina, agrumi e melograno."
+            "title": "Magliocco canino, in rosa",
+            "text": "Per uno spumante lungo serve acidità: quella del Magliocco canino tiene teso il vino anche dopo molto tempo sui lieviti. Rosa canina, agrumi e melograno."
           },
           "cellar": {
-            "title": "Trenta, trentasei mesi sui lieviti",
-            "text": "Rifermentazione in bottiglia e 30-36 mesi sui lieviti prima della sboccatura, senza dosaggio. Crosta di pane e finale minerale."
+            "title": "Lunga sosta sui lieviti",
+            "text": "Il lungo contatto con i lieviti dà la crosta di pane; senza dosaggio il finale resta minerale e asciutto."
           }
         }
       },

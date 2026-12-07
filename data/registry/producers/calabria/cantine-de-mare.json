@@ -100,20 +100,20 @@
         "opening_minutes": 20,
         "narrative": {
           "place": {
-            "title": "Cirò, sul mare Ionio",
-            "text": "La cantina è a Cirò Marina, nel Crotonese. Il Cirò nasce tra Cirò e Cirò Marina e in una parte di Melissa e Crucoli: Altura porta in etichetta il nome di questo territorio."
+            "title": "Il Cirò nella sua zona larga",
+            "text": "Altura porta la denominazione Cirò, che copre Cirò, Cirò Marina e una parte di Melissa e Crucoli. È un perimetro più largo di quello del Cirò Classico, che si ferma ai primi due comuni."
           },
           "land": {
-            "title": "Da duecento metri in su",
-            "text": "Il nome dice la quota: le vigne partono dai 200 metri sul mare, e la resa è tenuta a 60 quintali per ettaro. Poca uva, tutta concentrata."
+            "title": "Duecento metri bastano",
+            "text": "Le vigne partono dai 200 metri: più in alto della spiaggia, le notti sono più fresche e il Gaglioppo conserva viola e ciliegia. La resa contenuta, 60 quintali per ettaro, lascia più sapore a ogni acino."
           },
           "grape": {
-            "title": "Gaglioppo, tutto",
-            "text": "Il Cirò chiede almeno l'80% di Gaglioppo, l'uva rossa della zona. Qui è cento su cento: il frutto rosso e il tannino morbido sono suoi."
+            "title": "Un Gaglioppo senza compagni",
+            "text": "Il Cirò ammette un po' di altre uve, ma Altura non ne vuole: tutto il carattere è del Gaglioppo, con il suo tannino pieno. Qui è levigato, e il vino ha corpo senza spigoli."
           },
           "cellar": {
-            "title": "Quindici giorni, poi acciaio",
-            "text": "Quindici giorni sulle bucce, dodici mesi in acciaio e due in bottiglia, senza legno. Il frutto resta in primo piano e il tannino ha il tempo di ammorbidirsi."
+            "title": "L'acciaio come tempo",
+            "text": "Nessuna botte: l'intero affinamento è in acciaio, poi un po' di vetro. Il tannino si arrotonda senza prendere spezie di legno, e restano in primo piano ciliegia e viola."
           }
         }
       },
@@ -218,16 +218,16 @@
         "tannin_quality": "polished",
         "narrative": {
           "place": {
-            "title": "La zona classica",
-            "text": "Amarillo viene dal cuore del Cirò: i comuni di Cirò e Cirò Marina, dove sta la cantina. È la zona classica, l'unica dove si può fare il Cirò Classico."
+            "title": "Dentro la zona stretta",
+            "text": "Cirò Classico è una DOCG riservata al solo rosso e ai comuni di Cirò e Cirò Marina. Amarillo nasce proprio lì, dove ha sede la cantina, nel livello più alto che la zona conosca."
           },
           "grape": {
-            "title": "Gaglioppo, almeno nove su dieci",
-            "text": "Il Cirò Classico chiede almeno il 90% di Gaglioppo, e il resto può essere solo Magliocco o Greco nero. Amarillo è un Gaglioppo: l'uva rossa del Cirò."
+            "title": "Il Gaglioppo, senza aiuti",
+            "text": "Il disciplinare lascerebbe una piccola parte a Magliocco o Greco nero. La scheda di Amarillo indica solo Gaglioppo: il frutto rosso e la nota di menta sono suoi."
           },
           "cellar": {
-            "title": "Cinque giorni sulle bucce",
-            "text": "Una macerazione breve, cinque giorni, poi sei mesi in acciaio e altri sei in bottiglia, senza legno. Il frutto passa davanti a tutto."
+            "title": "Poche bucce, tannino gentile",
+            "text": "Con una macerazione breve le bucce cedono meno tannino e meno colore. Per questo Amarillo è più leggero di quanto il Gaglioppo lasci pensare, e si beve giovane, con il frutto in vista."
           }
         }
       },
@@ -325,16 +325,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Bollicine dal Crotonese",
-            "text": "Camelia Bianco nasce a Cirò Marina, sulla costa ionica della provincia di Crotone, dove ha sede la cantina. Non porta una denominazione."
+            "title": "Bollicine in terra di rossi",
+            "text": "La cantina è a Cirò Marina, sullo Ionio, dove il vino che tutti conoscono è rosso. Camelia Bianco non ha denominazione: nessun disciplinare dice cosa metterci, e la cantina sceglie da sé."
           },
           "grape": {
-            "title": "Malvasia e Chardonnay",
-            "text": "Due uve bianche, Malvasia e Chardonnay, scelte dalla cantina e non da un disciplinare: questo spumante non ha denominazione che le imponga."
+            "title": "Profumi che vengono dall'uva",
+            "text": "Ciclamino, mela e frutta gialla sono aromi primari: nascono nell'acino di Malvasia e Chardonnay, non in cantina. Per questo il profumo è fragrante e diretto."
           },
           "cellar": {
-            "title": "Bollicine in vasca",
-            "text": "La seconda fermentazione, quella che fa le bollicine, avviene in una vasca d'acciaio e non in bottiglia. Il metodo dà un vino fresco e diretto."
+            "title": "Dove si fa la bolla",
+            "text": "La presa di spuma in vasca chiusa è più rapida di quella in bottiglia e non lascia note di lievito sull'uva. Ne esce uno spumante fresco, con acidità viva e finale fragrante."
           }
         }
       },
@@ -420,16 +420,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Rosato di Cirò Marina",
-            "text": "Questo rosato con le bollicine è fatto a Cirò Marina, sulla costa ionica del Crotonese. Non ha denominazione: conta la mano della cantina."
+            "title": "Rosa sullo Ionio",
+            "text": "Cirò Marina è la città del rosso. Qui la cantina fa una piccola eccezione: un rosato con le bolle, senza denominazione e senza vincoli di zona."
           },
           "grape": {
-            "title": "Gaglioppo in rosa",
-            "text": "È Gaglioppo al cento per cento, l'uva rossa che nella zona fa il Cirò. Qui diventa uno spumante rosato."
+            "title": "Il Gaglioppo, versione leggera",
+            "text": "Dello stesso Gaglioppo del Cirò restano fragolina e fiori, e il tannino sparisce. Nel bicchiere un rosa chiaro, morbido e fresco insieme."
           },
           "cellar": {
-            "title": "Spumante in autoclave",
-            "text": "Le bollicine nascono in vasca d'acciaio, con rifermentazione in autoclave invece che in bottiglia. È un metodo che tiene vivo il profumo del frutto."
+            "title": "La vasca tiene i profumi",
+            "text": "L'autoclave è chiusa: i profumi di frutta tropicale e di fiori non si disperdono mentre il vino diventa spumante. Un velo di dolcezza e tanta freschezza fanno il resto."
           }
         }
       },
@@ -531,20 +531,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Un bianco di Cirò Marina",
-            "text": "Madonna esce dalla cantina di Cirò Marina, nel Crotonese. Non ha denominazione: è un bianco di Mantonico e di legno, scelto dalla cantina."
+            "title": "Un bianco fuori dal Greco",
+            "text": "Nella zona il bianco di denominazione è Greco bianco. Madonna prende un'altra strada: Mantonico, in legno, senza denominazione, da Cirò Marina."
           },
           "land": {
-            "title": "Alberello e rese basse",
-            "text": "Le viti sono allevate ad alberello e la resa è di 50 quintali per ettaro, la più bassa tra i vini della cantina. Poca uva, tutta concentrata."
+            "title": "Il minimo di uva della cantina",
+            "text": "Ogni ceppo ad alberello porta pochi grappoli: cinquanta quintali per ettaro, il valore più basso di tutta la gamma. È la ragione dell'intensità di questo vino."
           },
           "grape": {
-            "title": "Mantonico",
-            "text": "Solo Mantonico, un'uva bianca calabrese. Nessun disciplinare ne fissa le parti: fare di quest'uva un vino da sola è una scelta della cantina."
+            "title": "Un Mantonico che si espande",
+            "text": "Ananas, pompelmo e frutta matura sono dell'uva. Il Mantonico da solo basta a un bianco di corpo pieno e di lunga persistenza, adatto anche a qualche anno in bottiglia."
           },
           "cellar": {
-            "title": "Fermenta e riposa in barrique",
-            "text": "Fermenta in barrique e vi resta nove mesi. Per un bianco è una scelta di corpo: il legno piccolo lo rende più pieno e avvolgente."
+            "title": "Il legno dall'inizio",
+            "text": "Fermenta in barrique, non ci entra solo dopo. Vino e legno si conoscono dal primo giorno: la vaniglia si fonde nel corpo invece di restare sopra, e il vino è rotondo e molto lungo."
           }
         }
       },
@@ -641,16 +641,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Il Pecorello di Cirò Marina",
-            "text": "Questo vino viene dalla zona di Cirò Marina, in provincia di Crotone. Non ha denominazione: la cantina lo fa fuori dalle regole del Cirò, con un'uva sola."
+            "title": "Cirò Marina, fuori dalle regole",
+            "text": "Il Pecorello Matto nasce sulla costa ionica del Crotonese. Cirò Marina ha un suo disciplinare per il bianco, ma questo vino non ci rientra: è la cantina a decidere."
           },
           "grape": {
-            "title": "Pecorello in purezza",
-            "text": "Pecorello al cento per cento, un'uva bianca calabrese. Nessuna regola lo impone: l'ha deciso la cantina, e in bicchiere c'è solo lui."
+            "title": "Macchia e agrumi",
+            "text": "Pecorello in purezza: macchia mediterranea, agrumi e pera sono le note dell'uva. Acidità vivace e corpo medio fanno di questo bianco un vino da bere nell'anno."
           },
           "cellar": {
-            "title": "Solo acciaio",
-            "text": "Acciaio, niente legno. Il Pecorello arriva in bicchiere com'è, senza fronzoli di cantina."
+            "title": "Niente tra l'uva e il bicchiere",
+            "text": "Con l'acciaio e senza legno le erbe e gli agrumi arrivano puliti. Non c'è altro da aspettare: il vino è pronto, e dà il meglio da giovane."
           }
         }
       },
@@ -756,20 +756,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Il rosa sulla costa ionica",
-            "text": "Prima Luce è un rosato di Cirò Marina, in provincia di Crotone, dove la cantina guarda lo Ionio. Non ha denominazione."
+            "title": "Un rosato fuori dalla DOC",
+            "text": "La DOC Cirò prevede anche il rosato, ma Prima Luce ne resta fuori: viene da Cirò Marina, ha il Gaglioppo come uva e nessun vincolo di disciplinare."
           },
           "land": {
-            "title": "Cordone speronato",
-            "text": "Le viti sono allevate a cordone speronato: un ramo fisso lungo il filo, e i germogli che partono da corti speroni."
+            "title": "I grappoli in fila",
+            "text": "Con il cordone speronato un ramo fisso corre lungo il filo e i grappoli nascono in linea, alla stessa altezza. Lo stesso sole e la stessa aria su tutti: è utile per un rosato che vuole freschezza."
           },
           "grape": {
-            "title": "Gaglioppo, ma rosato",
-            "text": "L'uva è il Gaglioppo, la stessa del Cirò rosso, vinificata per un rosato. Il Cirò chiede almeno l'80% di Gaglioppo anche nel rosato; questo vino va per conto suo."
+            "title": "Pesca dal Gaglioppo",
+            "text": "In versione rosata il Gaglioppo mostra un altro lato: niente tannino, ma pesca e frutta rossa, con riflessi arancio nel colore tenue."
           },
           "cellar": {
-            "title": "Quattro mesi d'acciaio",
-            "text": "Quattro mesi in acciaio e due in bottiglia, senza legno: il tempo giusto per tenere il frutto netto."
+            "title": "Acciaio e bottiglia, mai legno",
+            "text": "Un rosato così non cerca invecchiamento: l'acciaio e poi il vetro tengono il profumo intenso e danno una bocca rotonda e persistente."
           }
         }
       },
@@ -871,20 +871,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Greco di Cirò Marina",
-            "text": "Sant'Angelo è fatto a Cirò Marina, in provincia di Crotone. Non ha denominazione, ma l'uva è la stessa del Cirò bianco."
-          },
-          "land": {
-            "title": "Ancora cordone speronato",
-            "text": "Anche qui le viti sono a cordone speronato, con una resa di 60 quintali per ettaro."
+            "title": "Una vigna sul mare",
+            "text": "Sant'Angelo viene da una vigna affacciata sul mare, a Cirò Marina. Nel bicchiere c'è una nota salmastra, accanto alla pesca matura e ai fiori."
           },
           "grape": {
-            "title": "Greco bianco, intero",
-            "text": "È Greco bianco al cento per cento, l'uva bianca del Cirò: la denominazione ne chiede almeno otto parti su dieci, qui sono dieci."
+            "title": "Il Greco del Cirò, libero",
+            "text": "Il Cirò bianco è fatto di Greco bianco, e Sant'Angelo ha la stessa uva ma non la denominazione. Acidità e sapidità alte gli permettono di tenere qualche anno."
           },
           "cellar": {
-            "title": "Acciaio e due mesi di vetro",
-            "text": "Quattro mesi in acciaio, due in bottiglia, niente legno. Un bianco che va dritto al sapore dell'uva."
+            "title": "Il Greco resta se stesso",
+            "text": "L'acciaio non toglie e non aggiunge: pesca matura, fiori e un corpo rotondo che vengono dall'uva, non dal legno."
           }
         }
       },
@@ -992,20 +988,20 @@
         "opening_minutes": 45,
         "narrative": {
           "place": {
-            "title": "Un rosso di Cirò Marina",
-            "text": "Tempo Reale nasce a Cirò Marina, nel Crotonese. Non ha denominazione: è un rosso della cantina, senza vincoli di disciplinare."
+            "title": "Il cugino libero del Cirò",
+            "text": "Il Gaglioppo di Cirò Marina qui esce dalla denominazione: senza i vincoli che il Cirò mette a durata e legno, la cantina fa un rosso a modo suo."
           },
           "land": {
-            "title": "Viti ad alberello",
-            "text": "Le viti sono allevate ad alberello, a cespuglio basso, e la resa è di 60 quintali per ettaro."
+            "title": "Un cespuglio per volta",
+            "text": "Con l'alberello ogni pianta è un cespuglio basso che si regge da sé, senza la spalliera dei filari. È un modo antico di coltivare, e qui sostiene un vino di struttura piena."
           },
           "grape": {
-            "title": "Cento per cento Gaglioppo",
-            "text": "Gaglioppo in purezza, l'uva rossa del Cirò. Nessun disciplinare lo vincola qui: è una scelta della cantina."
+            "title": "Un Gaglioppo che chiede tempo",
+            "text": "Il Gaglioppo ha tannino marcato: qui diventa melograno e frutta rossa, poi tabacco e caffè. È un rosso da aprire in anticipo e da lasciar respirare."
           },
           "cellar": {
-            "title": "Quindici giorni e barrique",
-            "text": "Quindici giorni sulle bucce, poi acciaio e barrique. Il legno piccolo porta spezie e morbidezza al frutto del Gaglioppo."
+            "title": "Barrique e acciaio a metà",
+            "text": "Caffè e vaniglia arrivano dalla barrique; l'acciaio tiene il frutto. Il vino sta tra i due e il tannino diventa vellutato, con un finale molto lungo."
           }
         }
       },

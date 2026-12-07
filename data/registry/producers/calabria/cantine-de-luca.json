@@ -116,24 +116,24 @@
         "opening_minutes": 30,
         "narrative": {
           "place": {
-            "title": "Dalla costa ionica di Melissa",
-            "text": "Pregiato Rosso viene da Melissa, in provincia di Crotone, sulla costa ionica. In etichetta c'è IGT Calabria."
+            "title": "Un IGT che lascia libera la mano",
+            "text": "Pregiato Rosso viene da Melissa, in provincia di Crotone. IGT Calabria non fissa le uve, e il produttore può unire un vitigno calabrese e uno internazionale."
           },
           "maker": {
-            "title": "Dal 1994 a Melissa",
-            "text": "Il sito della cantina indica l'attività dal 1994, con cantine a Melissa e a Torre Melissa."
+            "title": "Attiva dal 1994",
+            "text": "Il sito della cantina indica l'attività dal 1994, con cantine a Melissa e a Torre Melissa: questo rosso viene da lì."
           },
           "land": {
-            "title": "Centocinquanta metri, sud-est",
-            "text": "Vigne a 150 metri, esposte a sud-est, su un terreno di medio impasto argilloso e calcareo. Vendemmia a mano."
+            "title": "Argilla e calcare, sud-est",
+            "text": "A 150 metri, sul lato sud-est, la terra è un medio impasto di argilla e calcare: l'argilla trattiene l'acqua, il calcare dà finezza. Vendemmia a mano."
           },
           "grape": {
-            "title": "Nerello calabrese e Cabernet",
-            "text": "Un rosso di Nerello calabrese con Cabernet. Per un IGT senza nome di vitigno la regola non fissa le uve."
+            "title": "Nerello e Cabernet",
+            "text": "Il Nerello calabrese porta il frutto e il carattere locale, il Cabernet struttura e tannino: ne viene un rosso con tannino fitto e mora matura."
           },
           "cellar": {
-            "title": "Quindici mesi, poi la bottiglia",
-            "text": "Quindici mesi tra acciaio e barrique, poi tre mesi in bottiglia. La barrique è usata: porta spezie e lascia il frutto maturo."
+            "title": "Barrique già usata",
+            "text": "La barrique è usata: ha già ceduto la parte più decisa del legno. Dà spezie e un tocco di pepe, non vaniglia a piene mani, e il frutto maturo resta davanti."
           }
         }
       },
@@ -245,20 +245,16 @@
         "tannin_quality": "polished",
         "narrative": {
           "place": {
-            "title": "Una tavola di ogni giorno",
-            "text": "Primula Rosso è un IGT Calabria di Melissa, in provincia di Crotone, dove la costa guarda lo Ionio."
-          },
-          "maker": {
-            "title": "Una sede a Melissa",
-            "text": "La sede legale è a Melissa, e il sito indica l'attività dal 1994."
+            "title": "Un nome, tre colori",
+            "text": "Primula è il nome che la cantina dà a un rosso, un bianco e un rosato: tutti IGT Calabria, tutti da vigne di Melissa tra 80 e 100 metri."
           },
           "land": {
-            "title": "Cento metri, medio impasto",
-            "text": "Vigne a 100 metri di altezza su terreno di medio impasto, allevate a cordone speronato o Guyot. Vendemmia a mano."
+            "title": "Un terreno senza eccessi",
+            "text": "Medio impasto a cento metri: né troppa argilla né troppa sabbia, e un'uva senza strappi. Si pota corto, a cordone speronato o Guyot, e si vendemmia a mano."
           },
           "grape": {
-            "title": "Gaglioppo, Merlot, Syrah",
-            "text": "Tre uve insieme: un rosso calabrese, Gaglioppo, con Merlot e Syrah. Frutto rosso, una vena balsamica, fiori di viola."
+            "title": "Gaglioppo con due compagni",
+            "text": "Il Gaglioppo è il rosso storico di queste coste; con Merlot e Syrah il vino si fa più morbido e speziato. Frutto rosso, una vena balsamica, fiori di viola."
           }
         }
       },
@@ -382,25 +378,21 @@
         "tannin_quality": "dense",
         "opening_minutes": 45,
         "narrative": {
-          "place": {
-            "title": "Un rosso di Melissa",
-            "text": "Il 1949 è un IGT Calabria che nasce a Melissa, in provincia di Crotone."
-          },
           "maker": {
-            "title": "Cantine a Melissa e Torre Melissa",
-            "text": "Il sito della cantina parla di due cantine, a Melissa e a Torre Melissa, e di un'attività dal 1994."
+            "title": "Due cantine, due luoghi",
+            "text": "Il sito della cantina parla di due cantine: una a Melissa, nel paese, e una a Torre Melissa, la frazione sul mare."
           },
           "land": {
-            "title": "Argilla, centocinquanta metri",
-            "text": "Vigne a 150 metri di altezza su terreno argilloso."
+            "title": "L'argilla dà il corpo",
+            "text": "L'argilla è un terreno pesante, che trattiene l'acqua: di solito dà vini larghi e corposi, quello che serve a un rosso che passa tanto tempo in legno. Vigne a 150 metri."
           },
           "grape": {
-            "title": "Nerello calabrese e Gaglioppo",
-            "text": "Due uve rosse calabresi insieme. Ne viene un rosso concentrato, dal frutto in confettura."
+            "title": "Due rossi calabresi, un corpo",
+            "text": "Nerello calabrese e Gaglioppo: il secondo porta il tannino, il primo il frutto. Il risultato è un rosso concentrato, dal frutto che sa di confettura."
           },
           "cellar": {
-            "title": "Ventidue mesi, acciaio e legno",
-            "text": "Fermenta in acciaio, poi ventidue mesi tra acciaio e barrique, di tostatura media, e due in bottiglia. Spezie tostate e vaniglia."
+            "title": "Un legno misto, tostato a metà",
+            "text": "Tostare il legno vuol dire bruciarne la superficie: la tostatura media dà spezie tostate e vaniglia senza amaro. Dopo il lungo affinamento il vino resta ancora un poco in bottiglia."
           }
         }
       },
@@ -530,24 +522,20 @@
         "tannin_quality": "polished",
         "narrative": {
           "place": {
-            "title": "Sud-est, a Melissa",
-            "text": "Donna Caterina Rosso cresce a Melissa, in provincia di Crotone, in vigne esposte a sud-est. È un IGT Calabria."
-          },
-          "maker": {
-            "title": "Dal 1994",
-            "text": "A Melissa c'è la sede legale della cantina, che il sito indica attiva dal 1994."
+            "title": "Esposta a sud-est",
+            "text": "Le vigne guardano a sud-est: il sole arriva presto la mattina e il caldo del pomeriggio pesa meno. Siamo a Melissa, in provincia di Crotone, in IGT Calabria."
           },
           "land": {
             "title": "Alberello a 160 metri",
-            "text": "Viti ad alberello a 160 metri di altezza, esposte a sud-est, su terreno di medio impasto argilloso e calcareo. Vendemmia a mano."
+            "text": "L'alberello è una vite bassa, a vaso, senza fili di sostegno. Qui è a 160 metri, su medio impasto argilloso e calcareo, e si vendemmia a mano."
           },
           "grape": {
-            "title": "Nerello calabrese e Merlot",
-            "text": "Il Nerello calabrese è l'uva del posto, il Merlot l'aggiunta. Ciliegia, prugna e spezie."
+            "title": "L'uva del posto e un ospite",
+            "text": "Il Nerello calabrese è l'uva del posto e porta ciliegia e prugna; il Merlot è l'ospite che arrotonda. Per questo il tannino resta misurato."
           },
           "cellar": {
-            "title": "Malolattica e acciaio",
-            "text": "Malolattica completa e acciaio, poi tre mesi in bottiglia. Resta un rosso morbido, dal tannino misurato."
+            "title": "La malolattica fa la morbidezza",
+            "text": "La malolattica trasforma l'acido malico, aspro, in acido lattico, più morbido: qui è completa. Senza legno a coprire, il rosso resta morbido, con ciliegia e prugna."
           }
         }
       },
@@ -685,24 +673,20 @@
         "opening_minutes": 30,
         "narrative": {
           "place": {
-            "title": "Cirò, verso Melissa",
-            "text": "Melisseo è un Cirò: la zona comprende Cirò, Cirò Marina e parte di Melissa e Crucoli, in provincia di Crotone, sullo Ionio."
-          },
-          "maker": {
-            "title": "Melissa, cantine di famiglia",
-            "text": "La cantina ha sede a Melissa e, dice il sito, lavora dal 1994, con cantine a Melissa e a Torre Melissa."
+            "title": "Cirò, ma da Melissa",
+            "text": "Melissa è nella zona del Cirò solo in parte: Melisseo nasce lì, sullo Ionio crotonese, ed è un Cirò a tutti gli effetti."
           },
           "land": {
-            "title": "Biologico a duecento metri",
-            "text": "Vigne a 200 metri, esposte a sud-est, su terreno di medio impasto argilloso e calcareo. Coltura biologica certificata, vendemmia a mano."
+            "title": "Biologico certificato",
+            "text": "A 200 metri, a sud-est, su medio impasto argilloso e calcareo, la coltura è biologica certificata: un controllo esterno, non solo una dichiarazione. Vendemmia a mano."
           },
           "grape": {
-            "title": "Gaglioppo, e cosa vuol dire Superiore",
-            "text": "Gaglioppo al cento per cento, dove la regola ne chiede l'80. Superiore vuol dire almeno 13 gradi naturali e 13,5 complessivi."
+            "title": "Cosa chiede la parola Superiore",
+            "text": "Gaglioppo al cento per cento, dove il Cirò ne chiede l'80. «Superiore» è un limite di gradazione: almeno 13 gradi naturali e 13,5 complessivi, cioè più corpo."
           },
           "cellar": {
-            "title": "Venti mesi con la barrique",
-            "text": "Venti mesi tra acciaio e barrique usata, poi tre in bottiglia. Frutto maturo, note eteree e tannino morbido."
+            "title": "La barrique usata, con calma",
+            "text": "Una barrique già usata cede poco legno e lascia al Gaglioppo il tempo di farsi etereo e morbido: il frutto maturo resta davanti e il tannino si addolcisce."
           }
         }
       },
@@ -781,16 +765,12 @@
         "tannin_quality": "rough",
         "narrative": {
           "place": {
-            "title": "Cirò e Cirò Marina",
-            "text": "Il Cirò si fa tra Cirò e Cirò Marina e in parte di Melissa e Crucoli, in provincia di Crotone, sullo Ionio."
-          },
-          "maker": {
-            "title": "Una cantina di Melissa",
-            "text": "L'azienda ha la sede legale a Melissa e, secondo il suo sito, lavora dal 1994."
+            "title": "Tra Cirò e Cirò Marina",
+            "text": "Il Cirò rosso nasce su tutto il territorio di Cirò e Cirò Marina e su parte di Melissa e Crucoli, in provincia di Crotone, sullo Ionio."
           },
           "grape": {
-            "title": "Gaglioppo, almeno ottanta su cento",
-            "text": "Il Cirò rosso chiede almeno 80 parti di Gaglioppo; questo è tutto Gaglioppo. Ciliegia matura, viola, liquirizia."
+            "title": "Il rosso che esce a giugno",
+            "text": "Il disciplinare non lo vuole in vendita prima del 1 giugno dell'anno dopo la vendemmia. È tutto Gaglioppo: caldo, asciutto, con un tannino ancora un poco ruvido."
           }
         }
       },
@@ -911,24 +891,24 @@
         "tannin_quality": "polished",
         "narrative": {
           "place": {
-            "title": "Melissa, il nome del paese",
-            "text": "Il vino porta il nome del paese: Melissa, in provincia di Crotone, dove la De Luca ha la sede."
+            "title": "Il paese e la sua zona",
+            "text": "La denominazione Melissa copre il comune di Melissa, in provincia di Crotone, con Belvedere Spinello, Carfizzi, San Nicola dell'Alto, Umbriatico e parti di altri."
           },
           "maker": {
-            "title": "Dal 1994, due cantine",
-            "text": "Il sito indica l'attività dal 1994 e due cantine, a Melissa e a Torre Melissa."
+            "title": "La cantina nel paese del vino",
+            "text": "La sede legale è a Melissa, lo stesso paese che dà il nome alla denominazione: il vino e chi lo fa stanno nello stesso posto."
           },
           "land": {
-            "title": "Centottanta metri, sud-est",
-            "text": "Vigne a 180 metri, esposte a sud-est, allevate a cordone orizzontale speronato su terreno di medio impasto argilloso e calcareo. Vendemmia a mano."
+            "title": "Un unico braccio di legno",
+            "text": "Il cordone orizzontale speronato è una potatura con un solo braccio fisso e basso, con speroni corti: regola il numero di grappoli. Siamo a 180 metri, a sud-est, su argilla e calcare."
           },
           "grape": {
-            "title": "Gaglioppo e Greco bianco",
-            "text": "La regola del Melissa rosso chiede dal 75 al 95 per cento di Gaglioppo. Qui il Gaglioppo è accompagnato da Greco bianco."
+            "title": "Il Greco bianco in un rosso",
+            "text": "La regola chiede dal 75 al 95 per cento di Gaglioppo: il resto può essere Greco bianco, uva bianca che schiarisce il colore e alleggerisce il vino."
           },
           "cellar": {
-            "title": "Otto mesi in acciaio",
-            "text": "Otto mesi in acciaio e due in bottiglia: un rosso leggero e fruttato, di fragola e fiori rossi."
+            "title": "Solo acciaio, per il frutto",
+            "text": "Acciaio e basta, senza legno: fragola e fiori rossi restano nitidi, con poco tannino. Poco tempo in cantina e un breve riposo in bottiglia lo tengono giovane."
           }
         }
       },
@@ -1056,24 +1036,20 @@
         "tannin_quality": "dense",
         "narrative": {
           "place": {
-            "title": "Un Cirò della costa",
-            "text": "Nettare di Abramo è un Cirò, dallo Ionio crotonese: la zona tocca Cirò, Cirò Marina e parte di Melissa e Crucoli."
-          },
-          "maker": {
-            "title": "Sede a Melissa",
-            "text": "L'azienda ha sede a Melissa e, secondo il sito, esiste dal 1994."
+            "title": "Un Cirò senza menzioni",
+            "text": "Né «superiore» né «riserva»: Nettare di Abramo è il Cirò rosso nella sua forma base, quella che dà il nome a tutta la denominazione."
           },
           "land": {
-            "title": "Duecento metri, tutto biologico",
-            "text": "Vigne a 200 metri, a sud-est, allevate a cordone speronato e ad alberello. Coltura biologica certificata, vendemmia a mano."
+            "title": "Due modi di allevare, tutto bio",
+            "text": "Cordone speronato e alberello, due sistemi di allevamento, a 200 metri e a sud-est. La coltura è biologica certificata, la vendemmia a mano."
           },
           "grape": {
-            "title": "Gaglioppo in purezza",
-            "text": "Tutto Gaglioppo, mentre il Cirò rosso ne chiede almeno l'80. Frutta rossa matura e spezie delicate."
+            "title": "Tutto Gaglioppo",
+            "text": "Il Cirò rosso richiede almeno l'80 per cento di Gaglioppo: qui si arriva al cento. Frutta rossa matura, viola e spezie delicate; il tannino c'è, ma tiene il passo del corpo."
           },
           "cellar": {
-            "title": "Dodici mesi di acciaio",
-            "text": "Dodici mesi in acciaio, senza legno, poi tre in bottiglia. Il Gaglioppo si sente senza filtri."
+            "title": "L'acciaio non cede nulla",
+            "text": "Il vino matura in acciaio, che non cede nulla: ciò che sentite viene dall'uva e dal tempo, non dal legno. Poi un periodo in bottiglia prima di uscire."
           }
         }
       },
@@ -1183,24 +1159,20 @@
         "tannin_quality": "polished",
         "narrative": {
           "place": {
-            "title": "Vicino alla costa ionica",
-            "text": "Vintage Rosso viene da Melissa, in provincia di Crotone, vicino alla costa ionica."
-          },
-          "maker": {
-            "title": "Nata nel 1994",
-            "text": "L'attività, dice il sito, è partita nel 1994, con cantine a Melissa e a Torre Melissa."
+            "title": "Un vino senza sigla",
+            "text": "Vintage Rosso viene da Melissa, in provincia di Crotone, e non porta nessuna denominazione: contano le uve, Sangiovese e Syrah, più del luogo."
           },
           "land": {
-            "title": "Medio impasto, Guyot",
-            "text": "Vigne a 100 metri di altezza su terreno di medio impasto, allevate a Guyot. Vendemmia a mano."
+            "title": "Guyot a cento metri",
+            "text": "Il Guyot è una potatura lunga: un tralcio a frutto legato al filo, rinnovato ogni anno. Siamo a cento metri, su medio impasto, con vendemmia a mano."
           },
           "grape": {
-            "title": "Sangiovese e Syrah",
-            "text": "Sangiovese e Syrah insieme. Ciliegia e fragola, con una nota speziata leggera."
+            "title": "Sangiovese con un tocco di Syrah",
+            "text": "Il Sangiovese porta la ciliegia, il Syrah un accenno di spezie: due uve che danno frutto e poca ruvidezza. Un rosso diretto."
           },
           "cellar": {
-            "title": "Sei mesi in acciaio",
-            "text": "Sei mesi in acciaio: il vino resta fresco e fruttato."
+            "title": "Esce presto, per il frutto",
+            "text": "Il passaggio è solo in acciaio e dura pochi mesi: ciliegia e fragola restano vivaci, senza legno a scurirli."
           }
         }
       },
@@ -1321,24 +1293,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Il bianco di Melissa",
-            "text": "Pregiato Bianco è un IGT Calabria di Melissa, in provincia di Crotone, dove la costa guarda lo Ionio."
-          },
-          "maker": {
-            "title": "Due cantine",
-            "text": "Le cantine sono a Melissa e a Torre Melissa; l'attività parte dal 1994, dice il sito."
+            "title": "Lo stesso nome del rosso",
+            "text": "Pregiato Bianco condivide il nome con il Pregiato Rosso: stesso paese, Melissa, stessa sigla IGT Calabria, ma qui solo uva bianca."
           },
           "land": {
-            "title": "Centottanta metri",
-            "text": "Vigne a 180 metri, esposte a sud-est, allevate a cordone orizzontale speronato e ad alberello su terreno di medio impasto argilloso e calcareo. Vendemmia a mano."
+            "title": "Cento metri più su di Primula",
+            "text": "Le vigne sono a 180 metri, cento più in alto di quelle di Primula Bianco: più in alto le notti sono più fresche e il Greco tiene acidità. Sud-est, argilla e calcare."
           },
           "grape": {
-            "title": "Greco bianco in purezza",
-            "text": "Tutto Greco bianco. Fiori bianchi, pesca e un tocco di spezie."
+            "title": "Il Greco regge un po' di legno",
+            "text": "Greco bianco in purezza, uva di buona sapidità che sopporta un po' di legno senza perdere freschezza: fiori bianchi e pesca davanti, spezie dietro."
           },
           "cellar": {
-            "title": "Acciaio e barrique",
-            "text": "Fermenta in acciaio, poi affina tra acciaio e barrique usata: il legno porta un tocco di spezie e lascia la freschezza."
+            "title": "Acciaio, poi un po' di barrique",
+            "text": "Fermenta in acciaio e finisce in parte in barrique usata: dà un tocco di spezie, ma non la dolcezza di vaniglia di una botte nuova. Il finale è lungo."
           }
         }
       },
@@ -1457,25 +1425,17 @@
           "starter"
         ],
         "narrative": {
-          "place": {
-            "title": "Ottanta metri, a Melissa",
-            "text": "Primula Bianco viene da Melissa, in provincia di Crotone, da vigne a 80 metri di altezza. IGT Calabria."
-          },
-          "maker": {
-            "title": "La cantina e la sua data",
-            "text": "Il sito della cantina indica l'attività dal 1994, con sede legale a Melissa."
-          },
           "land": {
-            "title": "Vendemmia a mano, medio impasto",
-            "text": "Vigne a 80 metri su terreno di medio impasto, vendemmiate a mano."
+            "title": "Ottanta metri, più caldo",
+            "text": "A ottanta metri, su medio impasto, il clima è più caldo che a duecento: l'uva matura con facilità e il vino resta leggero. Si vendemmia a mano."
           },
           "grape": {
-            "title": "Greco, Pecorello, Mantonico",
-            "text": "Tre uve bianche insieme: Greco bianco, Pecorello e Mantonico. Pesca gialla, fiori bianchi e agrumi."
+            "title": "Tre uve bianche calabresi",
+            "text": "Greco bianco, Pecorello e Mantonico: tre uve calabresi che si completano. La scheda non ne fissa le proporzioni; ne vengono polpa gialla, fiori e un tocco di agrumi."
           },
           "cellar": {
             "title": "Solo acciaio",
-            "text": "Fermenta e affina in acciaio, senza legno: un bianco leggero, fresco e sapido."
+            "text": "Fermenta e affina in acciaio, senza legno: un bianco che mostra la frutta e i fiori senza trucchi, leggero e sapido."
           }
         }
       },
@@ -1595,24 +1555,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Il Greco di Melissa",
-            "text": "Donna Cristina Bianco è un Greco bianco di Melissa, in provincia di Crotone, esposto a sud-est. IGT Calabria."
-          },
-          "maker": {
-            "title": "Sede a Melissa",
-            "text": "L'azienda ha la sede a Melissa e dichiara l'attività dal 1994."
+            "title": "Un IGT, non un Cirò",
+            "text": "Le uve vengono da Melissa, ma l'etichetta usa la sigla regionale, IGT Calabria, la più larga: non è un Cirò né un Melissa."
           },
           "land": {
             "title": "Centotrenta metri",
-            "text": "Vigne a 130 metri di altezza, a sud-est, su terreno di medio impasto argilloso e calcareo. Vendemmia a mano."
+            "text": "Vigne a 130 metri, su medio impasto argilloso e calcareo, vendemmiate a mano."
           },
           "grape": {
-            "title": "Greco bianco al cento per cento",
-            "text": "Solo Greco bianco: fiori bianchi e frutta matura a polpa gialla."
+            "title": "Un Greco maturo ma teso",
+            "text": "Solo Greco bianco: fiori bianchi e frutta matura a polpa gialla, con una freschezza che si bilancia con la morbidezza."
           },
           "cellar": {
-            "title": "Un mese sulle fecce",
-            "text": "Fermenta e affina in acciaio, senza legno, con un mese sulle fecce fini che gli dà rotondità."
+            "title": "Un mese basta",
+            "text": "Le fecce fini restano a contatto per un solo mese: abbastanza per dare rotondità, troppo poco per coprire il frutto. Acciaio, nessun legno."
           }
         }
       },
@@ -1728,24 +1684,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Un Cirò bianco",
-            "text": "Doride è un Cirò bianco: la zona comprende Cirò, Cirò Marina e parte di Melissa e Crucoli, in provincia di Crotone."
-          },
-          "maker": {
-            "title": "Da Melissa",
-            "text": "La cantina ha la sede a Melissa e, secondo il sito, lavora dal 1994."
+            "title": "Un Cirò di confine",
+            "text": "Doride porta in etichetta Cirò: Crotonese, costa ionica, in una zona che include una parte di Melissa, il paese della cantina."
           },
           "land": {
-            "title": "Biologico a centosettanta metri",
-            "text": "Vigne a 170 metri su terreno di medio impasto argilloso e calcareo. Coltura biologica certificata, vendemmia a mano."
+            "title": "Un bio con certificato",
+            "text": "La coltura biologica è certificata da un ente esterno: significa controlli, non solo una promessa. Le vigne sono a 170 metri, su argilla e calcare."
           },
           "grape": {
-            "title": "Greco bianco, al cento",
-            "text": "Il Cirò bianco chiede almeno l'80 per cento di Greco bianco; qui è tutto Greco. Fiori bianchi, pesca, cedro."
+            "title": "Cedro e pesca, dal Greco",
+            "text": "Greco bianco in purezza, uva dal frutto a polpa gialla e dall'acidità fine: cedro e pesca sono la sua firma, qui senza altre uve."
           },
           "cellar": {
-            "title": "Acciaio e barrique",
-            "text": "Fermenta in acciaio e affina tra acciaio e barrique. Il passaggio in barrique usata dà un bouquet ricco; il finale resta fresco e sapido."
+            "title": "Barrique usata per il bouquet",
+            "text": "Fermentazione in acciaio, poi un passaggio in barrique già usata: poca vaniglia, un tocco di legno che amplia il bouquet. Il finale resta fresco e sapido."
           }
         }
       },
@@ -1819,16 +1771,12 @@
         ],
         "narrative": {
           "place": {
-            "title": "Il bianco di Cirò",
-            "text": "Il Cirò bianco viene dalla zona di Cirò, Cirò Marina e parte di Melissa e Crucoli, in provincia di Crotone."
-          },
-          "maker": {
-            "title": "Cantine a Melissa",
-            "text": "L'azienda ha le sue cantine a Melissa e a Torre Melissa, e il sito la dà attiva dal 1994."
+            "title": "Quando il Cirò è bianco",
+            "text": "Con il Greco bianco al posto del Gaglioppo il nome è lo stesso e la zona anche: Cirò, Cirò Marina e parte di Melissa e Crucoli, in provincia di Crotone."
           },
           "grape": {
             "title": "Greco bianco, almeno l'80",
-            "text": "La regola del Cirò bianco chiede almeno l'80 per cento di Greco bianco; questo è tutto Greco. Fiori bianchi e agrumi."
+            "text": "La regola del Cirò bianco chiede almeno l'80 per cento di Greco bianco; questo è tutto Greco. Fiori bianchi e agrumi, con una nota di mela."
           }
         }
       },
@@ -1945,24 +1893,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Un bianco del paese",
-            "text": "Melissa Bianco prende il nome dal paese, in provincia di Crotone: la regola copre Melissa, Carfizzi, Umbriatico e altri comuni vicini."
-          },
-          "maker": {
-            "title": "Sede legale a Melissa",
-            "text": "La sede legale è a Melissa; il sito indica l'attività dal 1994."
-          },
-          "land": {
-            "title": "Centocinquanta metri",
-            "text": "Vigne a 150 metri di altezza su terreno di medio impasto argilloso e calcareo. Vendemmia a mano."
+            "title": "Rosso e bianco, un solo nome",
+            "text": "Melissa è una denominazione con due vini, il rosso e il bianco, e la stessa zona: Melissa e altri comuni vicini del Crotonese."
           },
           "grape": {
-            "title": "Greco bianco e Malvasia",
-            "text": "Il Melissa bianco chiede dall'80 al 95 per cento di Greco bianco. Il resto è Malvasia."
+            "title": "Il Greco bianco e il suo ospite",
+            "text": "La regola chiede dall'80 al 95 per cento di Greco bianco e lascia posto ad altre uve: qui è la Malvasia, che aggiunge un profumo di fiori."
           },
           "cellar": {
-            "title": "Acciaio e un mese di fecce",
-            "text": "Fermenta e affina in acciaio, senza legno, con un mese sulle fecce fini. Leggero, floreale, fresco."
+            "title": "Acciaio, per la leggerezza",
+            "text": "Senza legno, l'unico ritocco in cantina è un mese sulle fecce fini: lascia fiori e freschezza com'erano, con un filo di tondezza in più."
           }
         }
       },
@@ -2081,25 +2021,13 @@
           "main"
         ],
         "narrative": {
-          "place": {
-            "title": "Un Cirò di Marinella",
-            "text": "Gocce di Marinella è un Cirò bianco: zona di Cirò, Cirò Marina e parte di Melissa e Crucoli, nel Crotonese."
-          },
-          "maker": {
-            "title": "L'azienda, in breve",
-            "text": "Sede legale a Melissa, cantine a Melissa e a Torre Melissa, attività dal 1994: così il sito."
-          },
           "land": {
-            "title": "Biologico, terreno argilloso",
-            "text": "Vigne a 170 metri su terreno tendente all'argilloso e mediamente calcareo. Coltura biologica certificata, vendemmia a mano."
+            "title": "Argilla che tende al calcare",
+            "text": "Il terreno tende all'argilla ed è mediamente calcareo: l'argilla dà corpo, il calcare tiene viva la sapidità. Vigne a 170 metri, coltura biologica certificata, vendemmia a mano."
           },
           "grape": {
-            "title": "Greco bianco in purezza",
-            "text": "Cento per cento Greco bianco, dove la regola del Cirò bianco ne chiede almeno l'80."
-          },
-          "cellar": {
-            "title": "Un mese sulle fecce",
-            "text": "Fermenta e affina in acciaio, senza legno, con un mese sulle fecce fini. Equilibrio tra freschezza e morbidezza."
+            "title": "Un Greco con buona persistenza",
+            "text": "Il Greco bianco è uva di sapidità e di frutto; in purezza si sente per intero, e qui la persistenza è buona, con fiori e frutta."
           }
         }
       },
@@ -2219,25 +2147,13 @@
           "aperitif"
         ],
         "narrative": {
-          "place": {
-            "title": "Vicino alla costa ionica",
-            "text": "Vintage Bianco viene da Melissa, in provincia di Crotone, da vigne a 80 metri di altezza."
-          },
-          "maker": {
-            "title": "Un'attività dal 1994",
-            "text": "Così il sito dell'azienda, con sede a Melissa: attività dal 1994, cantine a Melissa e Torre Melissa."
-          },
-          "land": {
-            "title": "Medio impasto",
-            "text": "Vigne a 80 metri su terreno di medio impasto, vendemmiate a mano."
-          },
           "grape": {
             "title": "Trebbiano e Zibibbo",
-            "text": "Due uve bianche insieme, Trebbiano e Zibibbo. Frutta bianca, fiori e agrumi."
+            "text": "Il Trebbiano porta una freschezza neutra, lo Zibibbo un profumo di moscato che qui si sente appena: frutta bianca, fiori, agrumi."
           },
           "cellar": {
-            "title": "Quattro mesi in acciaio",
-            "text": "Fermenta e affina quattro mesi in acciaio, senza legno: fresco e fruttato."
+            "title": "Pochi mesi, poi si beve",
+            "text": "Pochi mesi in acciaio, niente legno: l'uscita rapida è la scelta di un bianco pensato per la freschezza e il frutto."
           }
         }
       },
@@ -2352,24 +2268,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Un rosato di tutti i giorni",
-            "text": "Primula Rosato viene da Melissa, in provincia di Crotone, da vigne a 100 metri. IGT Calabria."
-          },
-          "maker": {
-            "title": "Una cantina del Crotonese",
-            "text": "L'azienda ha sede legale a Melissa e dichiara l'attività dal 1994."
-          },
-          "land": {
-            "title": "Cento metri, medio impasto",
-            "text": "Vigne a 100 metri su terreno di medio impasto, vendemmiate a mano."
+            "title": "Stessa uva, altro colore",
+            "text": "Primula Rosato nasce dalle stesse tre uve del Primula Rosso, Gaglioppo, Merlot e Syrah, ma ne ha il frutto e non la struttura."
           },
           "grape": {
-            "title": "Gaglioppo, Merlot, Syrah",
-            "text": "Tre uve rosse per un rosato fresco e sapido. Fragola, ciliegia e fiori."
+            "title": "Fragola e ciliegia, poco tannino",
+            "text": "Un rosato prende dalle uve rosse il colore ma poco tannino: restano fragola, ciliegia e fiori, con freschezza e sapidità."
           },
           "cellar": {
-            "title": "Acciaio, niente legno",
-            "text": "Fermenta e affina in acciaio, senza legno, per tenere il frutto fresco."
+            "title": "Acciaio, per un rosato netto",
+            "text": "Tutto in acciaio, nessun legno: il rosato resta nitido di frutto e fiori e si beve giovane."
           }
         }
       },
@@ -2479,24 +2387,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "Un cerasuolo di Melissa",
-            "text": "Donna Antonietta Rosato viene da Melissa, in provincia di Crotone, da vigne esposte a sud-est. IGT Calabria."
-          },
-          "maker": {
-            "title": "Melissa e Torre Melissa",
-            "text": "Le cantine sono due, a Melissa e a Torre Melissa, e il sito indica l'attività dal 1994."
-          },
-          "land": {
-            "title": "Centocinquanta metri",
-            "text": "Vigne a 150 metri, a sud-est, su terreno di medio impasto argilloso e calcareo."
+            "title": "Cerasuolo, il rosato carico",
+            "text": "Cerasuolo vuol dire color ciliegia: è un rosato di colore carico, da uve rosse. Viene da Melissa, in provincia di Crotone, ed è IGT Calabria."
           },
           "grape": {
-            "title": "Gaglioppo e Nerello calabrese",
-            "text": "Due rossi calabresi per un rosato cerasuolo, di buon corpo. Ciliegia e fragola."
+            "title": "Due rossi calabresi per il colore",
+            "text": "Gaglioppo e Nerello calabrese danno al cerasuolo colore e corpo: ciliegia, fragola, un frutto rosso tenero."
           },
           "cellar": {
-            "title": "Tre mesi sulle fecce",
-            "text": "Tre mesi sulle fecce fini in acciaio, senza legno: così il vino diventa morbido e vivace."
+            "title": "Fecce che ammorbidiscono",
+            "text": "Le fecce fini restano a lungo con il vino in acciaio: lo ammorbidiscono senza spegnerlo. Nessun legno, quindi il frutto rosso tenero resta intatto."
           }
         }
       },
@@ -2565,16 +2465,12 @@
         ],
         "narrative": {
           "place": {
-            "title": "Il rosato di Cirò",
-            "text": "Il Cirò rosato nasce tra Cirò, Cirò Marina e parte di Melissa e Crucoli, in provincia di Crotone."
-          },
-          "maker": {
-            "title": "Una sede a Melissa",
-            "text": "L'azienda dichiara l'attività dal 1994, con sede legale a Melissa."
+            "title": "Una zona a due velocità",
+            "text": "Cirò e Cirò Marina fanno parte per intero della zona, Melissa e Crucoli solo in parte: il rosato ne segue i confini."
           },
           "grape": {
-            "title": "Gaglioppo, almeno l'80",
-            "text": "Il rosato di Cirò chiede almeno l'80 per cento di Gaglioppo; questo è tutto Gaglioppo. Ciliegia, fragola, rosa."
+            "title": "Gaglioppo, versione rosa",
+            "text": "Lo stesso Gaglioppo del Cirò rosso, ma per un rosato: colore intenso, ciliegia, fragola e rosa. Il tannino che nel rosso si fa sentire qui resta indietro."
           }
         }
       },
@@ -2687,24 +2583,16 @@
         ],
         "narrative": {
           "place": {
-            "title": "La terra di Melissa",
-            "text": "Terra Melissese è un Cirò rosato: la zona va da Cirò e Cirò Marina fino a parte di Melissa, nel Crotonese."
-          },
-          "maker": {
-            "title": "Cantine sullo Ionio",
-            "text": "Il sito parla di una sede a Melissa e di cantine a Melissa e a Torre Melissa."
+            "title": "La terra dei melissesi",
+            "text": "Melissese si dice di chi è di Melissa: il nome lega il vino al paese, e la zona del Cirò ne comprende solo una parte."
           },
           "land": {
-            "title": "Settanta metri, biologico",
-            "text": "Vigne a 70 metri su terreno di medio impasto e lievemente calcareo. Coltura biologica certificata, vendemmia a mano."
-          },
-          "grape": {
-            "title": "Gaglioppo in purezza",
-            "text": "Cento per cento Gaglioppo, dove il rosato di Cirò ne chiede almeno l'80. Ciliegia, rosa e una vena minerale."
+            "title": "La vigna più bassa",
+            "text": "A 70 metri è la vigna più bassa tra quelle della cantina elencate qui: più caldo, più maturità, e il Gaglioppo ne ricava un rosato polposo. Biologico certificato, medio impasto lievemente calcareo."
           },
           "cellar": {
-            "title": "Due mesi sulle fecce",
-            "text": "Due mesi sulle fecce fini in acciaio, senza legno, per un rosato polposo e fresco."
+            "title": "Polpa dalle fecce",
+            "text": "Per un rosato la freschezza non basta: sulle fecce fini, in acciaio, il vino prende polpa. Nessun legno."
           }
         }
       },
@@ -2830,25 +2718,13 @@
           "starter"
         ],
         "narrative": {
-          "place": {
-            "title": "Un rosato di Melissa",
-            "text": "Vintage Rosato viene da Melissa, in provincia di Crotone, da vigne a 100 metri di altezza."
-          },
-          "maker": {
-            "title": "Attiva dal 1994",
-            "text": "L'azienda ha cantine a Melissa e a Torre Melissa, e il sito la dà attiva dal 1994."
-          },
-          "land": {
-            "title": "Cento metri, Guyot",
-            "text": "Vigne a 100 metri su terreno di medio impasto, allevate a Guyot. Vendemmia a mano."
-          },
           "grape": {
-            "title": "Gaglioppo e Syrah",
-            "text": "Due uve rosse insieme. Fiori, fragola e lampone."
+            "title": "Gaglioppo con un po' di Syrah",
+            "text": "Un rosato di due uve rosse: fiori, fragola e lampone; il Syrah porta un frutto più scuro e speziato di quanto il Gaglioppo darebbe da solo."
           },
           "cellar": {
-            "title": "Quattro mesi in acciaio",
-            "text": "Fermenta e affina quattro mesi in acciaio, senza legno. Morbido, fresco, dal finale delicato."
+            "title": "Quattro mesi di acciaio",
+            "text": "Acciaio e niente legno: la morbidezza e il finale delicato vengono dal tempo in serbatoio, non da una botte."
           }
         }
       },

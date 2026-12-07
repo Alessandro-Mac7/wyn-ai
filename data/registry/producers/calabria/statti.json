@@ -74,20 +74,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Lamezia Terme",
-            "text": "Le bollicine nascono a Lamezia Terme, in provincia di Catanzaro, in una tenuta di famiglia. In etichetta non c'è una denominazione."
+            "title": "Metodo classico, a Lamezia",
+            "text": "La DOC Lamezia ammette lo spumante solo come metodo classico. Questa bottiglia esce senza denominazione, ma nasce a Lamezia Terme con lo stesso metodo."
           },
           "maker": {
-            "title": "Dal 1700 sulla stessa terra",
-            "text": "I Baroni Statti vivono dal 1700 sulla stessa tenuta di circa cinquecento ettari. Oggi la guidano Alberto e Antonio."
+            "title": "Un solo indirizzo dal 1700",
+            "text": "I Baroni Statti vivono dal 1700 sulla stessa tenuta: tre secoli di famiglia senza cambiare terra. Il Greco in bollicina porta quel luogo dentro un vino da brindisi."
           },
           "grape": {
-            "title": "Greco",
-            "text": "Un'uva bianca calabrese, qui in versione spumante. È uno dei vitigni autoctoni su cui la famiglia lavora."
+            "title": "Greco, per la freschezza",
+            "text": "Il Greco è un'uva bianca calabrese che resta fresca e sapida nel bicchiere: la base giusta per una bollicina secca, che non ha zucchero dietro cui nascondersi."
           },
           "cellar": {
-            "title": "Metodo classico, brut",
-            "text": "La seconda fermentazione avviene in bottiglia, ed è lì che nasce la bollicina fine. Il dosaggio è brut: secco."
+            "title": "Brut, poco zucchero",
+            "text": "Il dosaggio brut aggiunge pochissimo zucchero a fine lavorazione: il vino resta asciutto e a farsi sentire è la nota dei lieviti, accanto al frutto."
           }
         }
       },
@@ -170,21 +170,17 @@
           "first"
         ],
         "narrative": {
-          "place": {
-            "title": "Da Lamezia Terme",
-            "text": "Questo spumante rosé è nato a Lamezia Terme, nel Catanzarese. Non porta una denominazione in etichetta."
-          },
           "maker": {
-            "title": "Alberto e Antonio",
-            "text": "Oggi guidano loro la tenuta dei Baroni Statti, a Lamezia Terme: una famiglia che qui vive dal 1700."
+            "title": "Chi guida la tenuta oggi",
+            "text": "Alberto e Antonio Statti guidano la tenuta di famiglia e puntano sui vitigni autoctoni calabresi: un rosé di Greco nero ne è la traduzione in bollicine."
           },
           "grape": {
-            "title": "Greco nero",
-            "text": "Un'uva rossa del posto, vinificata per un rosé. La famiglia punta sui vitigni autoctoni calabresi."
+            "title": "Un nero che diventa rosa",
+            "text": "Il Greco nero è un'uva a bacca scura. Qui dà un rosé dal rosa antico con riflessi ramati: il colore arriva dalla buccia e non da aggiunte."
           },
           "cellar": {
-            "title": "Metodo classico, brut",
-            "text": "La bollicina si forma con la rifermentazione in bottiglia. Brut vuol dire secco, quindi poco zucchero residuo."
+            "title": "La bollicina nasce nel vetro",
+            "text": "Nel metodo classico la seconda fermentazione avviene in bottiglia: l'anidride carbonica resta intrappolata e il perlage viene fine. Il brut tiene il sorso asciutto e armonico."
           }
         }
       },
@@ -247,12 +243,12 @@
         ],
         "narrative": {
           "place": {
-            "title": "Una tenuta a Lamezia",
-            "text": "Il rosato frizzante viene da Lamezia Terme, in provincia di Catanzaro, dove la famiglia lavora da tre secoli."
+            "title": "Frizzante, non spumante",
+            "text": "Un rosato frizzante di Lamezia Terme, senza denominazione. Frizzante vuol dire meno pressione di uno spumante: una bollicina più leggera e vivace."
           },
           "maker": {
-            "title": "Tre secoli sulla stessa terra",
-            "text": "Dal 1700 i Baroni Statti stanno sulla tenuta di cinquecento ettari circa. Guidano Alberto e Antonio, con i vitigni calabresi."
+            "title": "Una tenuta grande",
+            "text": "La tenuta Statti si estende su circa cinquecento ettari a Lamezia Terme. Tra le sue molte etichette c'è anche questo rosato leggero."
           }
         }
       },
@@ -326,21 +322,13 @@
           "starter"
         ],
         "narrative": {
-          "place": {
-            "title": "Lamezia Terme, Catanzarese",
-            "text": "Bluette viene dalla tenuta Statti, a Lamezia Terme. Senza denominazione in etichetta."
-          },
-          "maker": {
-            "title": "Una famiglia, una tenuta",
-            "text": "Dal 1700 la famiglia Statti vive nella stessa proprietà, circa cinquecento ettari. Alberto e Antonio la guidano oggi."
-          },
           "grape": {
-            "title": "Chardonnay",
-            "text": "Un'uva bianca nota in tutto il mondo, qui in un frizzante vivace da bere giovane."
+            "title": "Lo Chardonnay, l'ospite",
+            "text": "In una tenuta che punta sulle uve calabresi lo Chardonnay è l'ospite internazionale. Qui è nella sua versione più immediata: frizzante, giovane, giallo chiaro con riflessi verdi."
           },
           "cellar": {
-            "title": "In acciaio inox",
-            "text": "Il vino fermenta in acciaio inox, senza altro intervento di cantina. Resta vivace, giallo chiaro, con riflessi verdi."
+            "title": "Una vasca, nessun legno",
+            "text": "Fermenta in acciaio inox e non incontra legno né lunghi affinamenti: ciò che sentite è l'uva, vivace e fresca, fatta per essere bevuta giovane."
           }
         }
       },
@@ -427,20 +415,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Lamezia, nel Catanzarese",
-            "text": "Un vino dolce di Lamezia Terme. Appartiene alla DOC Lamezia, che prende alcuni comuni del Catanzarese: Lamezia, Maida, Curinga."
+            "title": "Il dolce della DOC Lamezia",
+            "text": "Parti dei comuni del Catanzarese, da Lamezia Terme a Maida e Curinga, formano la DOC Lamezia, che tra i suoi tipi ha anche il passito. Nosside è il suo vino dolce."
           },
           "maker": {
-            "title": "Dal 1700 a Lamezia",
-            "text": "I Baroni Statti abitano questa terra da oltre trecento anni, in una tenuta di circa cinquecento ettari."
+            "title": "Le uve di qui",
+            "text": "Lavorare i vitigni calabresi è la linea dei Baroni Statti, e un passito di Greco ne è la prova più dolce: un'uva di casa trasformata in un vino da meditazione."
           },
           "grape": {
-            "title": "Greco, appassito in pianta",
-            "text": "Il Greco è un'uva bianca del posto. Per il passito le uve si lasciano appassire sulla pianta."
+            "title": "Sulla pianta, ad asciugare",
+            "text": "I grappoli restano sulla pianta e si asciugano lì: l'acqua evapora, zuccheri e acidità si concentrano. Per questo il dolce non stanca, perché l'acidità lo tiene in piedi."
           },
           "cellar": {
-            "title": "Fermenta in acciaio inox",
-            "text": "Dopo l'appassimento in pianta, il mosto fermenta in acciaio inox. Resta dolce, con acidità che regge lo zucchero."
+            "title": "Acciaio, per non coprire",
+            "text": "Il mosto fermenta in acciaio inox, senza legno: nulla copre il carattere del Greco appassito. Il vino resta dolce ma sostenuto."
           }
         }
       },
@@ -549,20 +537,16 @@
         "opening_minutes": 30,
         "narrative": {
           "place": {
-            "title": "Una DOC del Catanzarese",
-            "text": "Lamezia Terme, in provincia di Catanzaro. La DOC Lamezia prende parti dei comuni attorno: Lamezia, Maida, Curinga."
-          },
-          "maker": {
-            "title": "Alberto e Antonio Statti",
-            "text": "Oggi guidano la tenuta di famiglia a Lamezia Terme, dove i Baroni Statti vivono dal 1700."
+            "title": "Il rosso che invecchia",
+            "text": "Un rosso della DOC Lamezia, che comprende parti dei comuni attorno a Lamezia Terme, tra cui Maida e Curinga. In questa DOC la riserva è la tipologia a lungo invecchiamento."
           },
           "grape": {
-            "title": "Gaglioppo",
-            "text": "L'uva rossa su cui si regge questo vino. In Lamezia, Riserva vuol dire almeno 18 mesi di invecchiamento, di cui 12 in legno."
+            "title": "Che cosa vuol dire riserva",
+            "text": "Per la DOC Lamezia un rosso riserva deve fare almeno diciotto mesi, di cui dodici in legno. Batasarro supera quel minimo sia in botte sia in bottiglia: la parola in etichetta non è decorazione."
           },
           "cellar": {
-            "title": "Quindici giorni sulle bucce",
-            "text": "Macerazione lunga, poi diciotto mesi in botti di rovere da 30 ettolitri e un anno di bottiglia. Frutto, spezie e tabacco."
+            "title": "Botti grandi, poco legno",
+            "text": "Le botti da trenta ettolitri cedono al vino poco sapore di legno e lo fanno respirare piano. Il Gaglioppo ne esce con tannino fitto e spezie: un rosso fatto per aspettare."
           }
         }
       },
@@ -669,20 +653,16 @@
         "opening_minutes": 30,
         "narrative": {
           "place": {
-            "title": "Lamezia Terme, in Calabria",
-            "text": "Il vino è di Lamezia Terme, nel Catanzarese, e porta in etichetta l'IGT Calabria: cinque province, una regione."
-          },
-          "maker": {
-            "title": "La tenuta dei Baroni",
-            "text": "Un posto, una famiglia, dal 1700: oggi toccano ad Alberto e Antonio Statti il lavoro e le scelte."
+            "title": "Una regione sull'etichetta",
+            "text": "A Lamezia Terme si fa un Magliocco che in etichetta porta soltanto Calabria: l'IGT lega il vino a una regione e non a un comune, e lascia alla tenuta la responsabilità di ciò che c'è nel bicchiere."
           },
           "grape": {
-            "title": "Magliocco",
-            "text": "Un'uva rossa calabrese, qui in purezza: dà un vino di struttura imponente e di colore fitto."
+            "title": "Magliocco, colore e tannino",
+            "text": "Il Magliocco è un'uva rossa calabrese di colore fitto e tannino abbondante: per questo il vino è imponente, e per questo la cantina gli concede tempo."
           },
           "cellar": {
-            "title": "Botte grande, a lungo",
-            "text": "Quindici giorni di macerazione, diciotto mesi in botti di rovere da 30 ettolitri, un anno di bottiglia."
+            "title": "Macerare a lungo, poi aspettare",
+            "text": "Una lunga macerazione estrae colore e tannino; la botte grande e la bottiglia poi li smussano nel tempo. Ne esce un sorso ricco e tannico che si addolcisce con gli anni."
           }
         }
       },
@@ -782,17 +762,13 @@
         "tannin_quality": "polished",
         "opening_minutes": 30,
         "narrative": {
-          "place": {
-            "title": "Dalla piana di Lamezia",
-            "text": "Cauro nasce a Lamezia Terme, nel Catanzarese, ed è IGT Calabria, cioè la regione intera in etichetta."
-          },
-          "maker": {
-            "title": "Una famiglia dal 1700",
-            "text": "La tenuta dei Baroni Statti si estende su circa cinquecento ettari: la guidano oggi Alberto e Antonio Statti."
+          "grape": {
+            "title": "Un rosso che guarda fuori",
+            "text": "Non nasce da vitigni calabresi ma da uve internazionali, e lo si legge nel disegno: legno francese e spezie, un rosso più elegante che rustico."
           },
           "cellar": {
-            "title": "Due legni, tre vasche",
-            "text": "Quindici giorni di macerazione, poi un anno tra barriques francesi e botti da 30 ettolitri. Fermenta in acciaio da 150 ettolitri."
+            "title": "Due legni per un equilibrio",
+            "text": "Un anno tra barriques francesi e botti da trenta ettolitri: le prime portano spezie e rotondità, le seconde ammorbidiscono senza coprire. Prima, la fermentazione in grandi vasche d'acciaio."
           }
         }
       },
@@ -896,20 +872,16 @@
         "opening_minutes": 10,
         "narrative": {
           "place": {
-            "title": "Lamezia e i suoi comuni",
-            "text": "Il Mantonico viene da Lamezia Terme e appartiene alla DOC Lamezia, nel Catanzarese."
-          },
-          "maker": {
-            "title": "Una tenuta di famiglia",
-            "text": "Oggi Alberto e Antonio Statti guidano la tenuta di famiglia, che dal 1700 abita lo stesso luogo."
+            "title": "Quattro uve col proprio nome",
+            "text": "Nella DOC Lamezia solo quattro uve possono dare il nome al vino: Greco, Greco nero, Gaglioppo e Mantonico. Questa bottiglia viene dal Catanzarese attorno a Lamezia Terme."
           },
           "grape": {
-            "title": "Mantonico",
-            "text": "Qui il nome sull'etichetta è l'uva. Per la DOC Lamezia, un vitigno nominato ne chiede almeno l'85%."
+            "title": "Il nome è un impegno",
+            "text": "Scrivere Mantonico in etichetta vuol dire usarne almeno l'85%: la DOC non permette di fare un taglio e chiamarlo con il nome di un'uva sola."
           },
           "cellar": {
-            "title": "Acacia, sui lieviti",
-            "text": "Fermenta e matura in botti di acacia da 30 ettolitri, quattro mesi sulle fecce nobili, tre di bottiglia. Il legno è dolce, mai pesante."
+            "title": "Acacia, il legno gentile",
+            "text": "L'acacia è un legno discreto: il Mantonico vi fermenta e vi matura sulle fecce nobili, che gli danno corpo. Ne esce un bianco con struttura quasi da rosso e freschezza intatta."
           }
         }
       },
@@ -1004,21 +976,13 @@
         ],
         "tannin_quality": "dense",
         "narrative": {
-          "place": {
-            "title": "Calabria, da Lamezia",
-            "text": "Il Gaglioppo di Statti nasce a Lamezia Terme (CZ) ed è IGT Calabria: la regione intera, cinque province."
-          },
-          "maker": {
-            "title": "Trecento anni di tenuta",
-            "text": "La famiglia Statti vive dal 1700 sulla stessa terra. Alberto e Antonio, oggi, guidano l'azienda e le sue uve autoctone."
-          },
           "grape": {
-            "title": "Un vitigno, una promessa",
-            "text": "Il nome in etichetta è quello dell'uva. Per l'IGT Calabria, un vitigno nominato ne vuole almeno l'85%."
+            "title": "Un'uva di molte denominazioni",
+            "text": "Cirò, Melissa e Lamezia mettono il Gaglioppo alla base dei loro rossi, in quote diverse. Questa bottiglia è IGT Calabria: libera dalle zone, con il nome dell'uva a dire tutto."
           },
           "cellar": {
-            "title": "Una settimana di bucce",
-            "text": "Sette giorni di macerazione, poi tre mesi in acciaio inox. Un rosso di pronta beva, fedele al frutto."
+            "title": "Poco tempo, niente legno",
+            "text": "Pochi giorni sulle bucce e solo acciaio: il Gaglioppo non ha nulla da nascondere. L'acidità viva e il tannino ancora evidente sono suoi, non della cantina."
           }
         }
       },
@@ -1104,21 +1068,13 @@
           "first"
         ],
         "narrative": {
-          "place": {
-            "title": "Lamezia Terme, IGT Calabria",
-            "text": "Un bianco della tenuta Statti, a Lamezia Terme, con l'indicazione IGT Calabria in etichetta."
-          },
-          "maker": {
-            "title": "La famiglia sulla terra",
-            "text": "Da tre secoli i Baroni Statti abitano questa tenuta. Oggi Alberto e Antonio vi coltivano uve calabresi."
-          },
           "grape": {
-            "title": "Greco",
-            "text": "Uva bianca, in purezza sull'etichetta. Quando il vitigno è nominato, l'IGT Calabria ne chiede almeno l'85%."
+            "title": "Un bianco di molte DOC",
+            "text": "Il Greco bianco regge i bianchi di Cirò, Melissa e Lamezia e il passito di Greco di Bianco. Qui, in IGT Calabria, dà un vino asciutto e di buon corpo."
           },
           "cellar": {
-            "title": "Acciaio e fresco",
-            "text": "Si lavora in acciaio inox, a temperatura controllata, senza legno. Un bianco asciutto e di buon corpo."
+            "title": "Fermentare al fresco",
+            "text": "La temperatura controllata rallenta la fermentazione e protegge i profumi: per questo il bianco resta netto, asciutto e potente senza bisogno di legno."
           }
         }
       },
@@ -1193,21 +1149,13 @@
           "first"
         ],
         "narrative": {
-          "place": {
-            "title": "Il rosato calabrese",
-            "text": "Questo rosato nasce a Lamezia Terme, nella tenuta Statti. L'etichetta dice IGT Calabria."
-          },
-          "maker": {
-            "title": "Una famiglia dal 1700",
-            "text": "Sulla stessa tenuta di circa cinquecento ettari vivono i Baroni Statti. Oggi li guidano Alberto e Antonio."
-          },
           "grape": {
-            "title": "Greco nero",
-            "text": "Un'uva nera dal nome che inganna: qui dà un rosato. Per l'IGT Calabria, il vitigno nominato è almeno l'85%."
+            "title": "Nero di nome, rosa nel bicchiere",
+            "text": "A bacca scura nonostante il nome, il Greco nero qui non fa un rosso ma un rosato, e il suo nome in etichetta vuol dire che almeno l'85% è suo, come chiede l'IGT."
           },
           "cellar": {
-            "title": "Poca buccia, pressa fredda",
-            "text": "Una breve macerazione a freddo in pressa, poi acciaio: il rosato prende colore ma resta leggero."
+            "title": "Il freddo in pressa",
+            "text": "Il freddo frena fermentazione ed estrazione: il mosto prende colore e frutto dalle bucce ma non il loro peso. Per questo il rosato resta di media struttura."
           }
         }
       },
@@ -1283,21 +1231,13 @@
         ],
         "tannin_quality": "polished",
         "narrative": {
-          "place": {
-            "title": "DOC Lamezia, il rosso",
-            "text": "Un rosso di Lamezia Terme. La DOC copre parti di comuni del Catanzarese: Lamezia, Maida, Curinga."
-          },
-          "maker": {
-            "title": "Alberto e Antonio al lavoro",
-            "text": "La tenuta è dei Baroni Statti dal 1700. Oggi la famiglia punta sui vitigni autoctoni calabresi."
-          },
           "grape": {
-            "title": "Gaglioppo, Magliocco, Greco nero",
-            "text": "Per il rosso Lamezia, Gaglioppo e Magliocco insieme pesano tra il 35 e il 45%, Greco nero e Marsigliana tra il 25 e il 45%."
+            "title": "Nessuna uva comanda",
+            "text": "Due gruppi di uve nere reggono il rosso della DOC Lamezia: Gaglioppo e Magliocco da una parte, Greco nero e Marsigliana dall'altra. Nessun gruppo può dominare da solo: il rosso è un insieme."
           },
           "cellar": {
-            "title": "Dieci giorni, tre mesi",
-            "text": "Dieci giorni sulle bucce, poi tre mesi in acciaio inox. Un rosso di tutti i giorni, di colore vivo."
+            "title": "Un rosso per ogni giorno",
+            "text": "Una macerazione contenuta e solo acciaio, senza legno: il colore resta vivo e il tannino medio. È il Lamezia pensato per la bottiglia quotidiana."
           }
         }
       },
@@ -1370,21 +1310,9 @@
           "first"
         ],
         "narrative": {
-          "place": {
-            "title": "Il bianco di Lamezia",
-            "text": "Viene da Lamezia Terme, nel Catanzarese, e porta la DOC Lamezia, che prende parti dei comuni vicini."
-          },
-          "maker": {
-            "title": "Su questa terra dal 1700",
-            "text": "I Baroni Statti coltivano qui da tre secoli. Alberto e Antonio, oggi, lavorano su vitigni calabresi."
-          },
           "grape": {
-            "title": "Greco bianco, almeno metà",
-            "text": "Per il bianco della DOC Lamezia, il Greco bianco deve essere almeno il 50% del vino."
-          },
-          "cellar": {
-            "title": "Tutto in acciaio inox",
-            "text": "Fermenta e riposa in acciaio inox. Giovane, fresco, con frutta bianca e fiori."
+            "title": "La spina dorsale del bianco",
+            "text": "Nel bianco della DOC Lamezia il Greco bianco non può scendere sotto metà del vino. Il resto è lasciato alla scelta della tenuta, che qui punta sui vitigni autoctoni."
           }
         }
       },
@@ -1472,21 +1400,13 @@
           "main"
         ],
         "narrative": {
-          "place": {
-            "title": "Rosato, DOC Lamezia",
-            "text": "Nasce a Lamezia Terme, nel Catanzarese, nella zona della DOC Lamezia."
-          },
-          "maker": {
-            "title": "Una tenuta, tre secoli",
-            "text": "Dal 1700 la famiglia Statti vive qui. Alberto e Antonio la guidano e curano i vitigni autoctoni."
-          },
           "grape": {
-            "title": "Gaglioppo, Magliocco, Greco nero",
-            "text": "Tre uve nere calabresi. La DOC Lamezia chiede Gaglioppo e Magliocco insieme tra il 35 e il 45%, Greco nero e Marsigliana tra il 25 e il 45%."
+            "title": "Tre uve nere in squadra",
+            "text": "Gaglioppo, Magliocco e Greco nero fanno squadra: la DOC prevede i rosati da questo gruppo di uve nere, senza che una sola firmi il vino."
           },
           "cellar": {
-            "title": "Acciaio inox, senza fretta",
-            "text": "Fermenta e matura in acciaio inox. Ne esce un rosato color buccia di cipolla, fresco e sapido."
+            "title": "Buccia di cipolla",
+            "text": "Fermentazione e maturazione in acciaio, senza legno: nulla toglie al colore buccia di cipolla e alla sapidità. Il rosato resta fresco, con una struttura che tiene la bocca."
           }
         }
       },
@@ -1567,17 +1487,9 @@
         ],
         "tannin_quality": "polished",
         "narrative": {
-          "place": {
-            "title": "Da Lamezia Terme",
-            "text": "Il rosso di Gelsi nasce nella tenuta Statti, a Lamezia Terme, in provincia di Catanzaro. Senza denominazione."
-          },
-          "maker": {
-            "title": "La famiglia Statti",
-            "text": "Dal 1700 abita la stessa tenuta; oggi Alberto e Antonio Statti ne portano avanti il lavoro."
-          },
           "cellar": {
-            "title": "Sette giorni sulle bucce",
-            "text": "Una settimana di macerazione e tre mesi in acciaio inox. Per questo è morbido e di pronta beva."
+            "title": "Morbido perché giovane",
+            "text": "Macerazione breve e solo acciaio non cercano struttura: cercano un rosso morbido, di frutto maturo, da stappare presto."
           }
         }
       },
@@ -1650,17 +1562,9 @@
           "first"
         ],
         "narrative": {
-          "place": {
-            "title": "Lamezia Terme, nel Catanzarese",
-            "text": "Il bianco di Gelsi viene dalla tenuta Statti. Non porta denominazione in etichetta."
-          },
-          "maker": {
-            "title": "Alberto e Antonio",
-            "text": "Alla guida della tenuta di famiglia, dei Baroni Statti, che sta a Lamezia dal 1700."
-          },
-          "cellar": {
-            "title": "Solo acciaio inox",
-            "text": "Fermentazione e affinamento in acciaio inox: nessun legno, nessuna fretta. Resta fruttato e floreale."
+          "grape": {
+            "title": "Un bianco di uve internazionali",
+            "text": "Qui la tenuta lascia i vitigni calabresi per uve internazionali. Ne esce un bianco fruttato e floreale, asciutto e di corpo medio, che non ha bisogno di legno per piacere."
           }
         }
       },
@@ -1733,17 +1637,9 @@
           "first"
         ],
         "narrative": {
-          "place": {
-            "title": "Statti, a Lamezia",
-            "text": "Il rosato di Gelsi nasce a Lamezia Terme, in una tenuta del Catanzarese. In etichetta non c'è una denominazione."
-          },
-          "maker": {
-            "title": "Tenuta dal 1700",
-            "text": "Circa cinquecento ettari a Lamezia Terme, vissuti dalla stessa famiglia da oltre trecento anni."
-          },
           "cellar": {
-            "title": "Pressa fredda, acciaio",
-            "text": "Breve macerazione a freddo in pressa, poi acciaio inox. Un rosato di fragola e fiori, leggero."
+            "title": "Più pallido che intenso",
+            "text": "Un contatto breve e freddo con le bucce, poi solo acciaio inox: poca estrazione. Il colore resta rosa pallido e il sorso leggero, lontano dal rosato di struttura."
           }
         }
       },

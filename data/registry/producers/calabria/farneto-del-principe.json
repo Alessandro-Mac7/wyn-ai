@@ -122,24 +122,24 @@
         "opening_minutes": 60,
         "narrative": {
           "place": {
-            "title": "Una collina sopra Altomonte",
-            "text": "Nasce nel Cosentino, su una collina ai piedi di Altomonte. In etichetta c'è scritto Calabria: l'indicazione copre tutte e cinque le province della regione."
+            "title": "La collina di Altomonte",
+            "text": "Le vigne stanno ai piedi di Altomonte, nel Cosentino. In etichetta c'è solo Calabria: è un IGT, l'indicazione più larga, che lega il vino alla regione e non a un comune."
           },
           "maker": {
-            "title": "Biologico e uve di casa",
-            "text": "Un'azienda agricola con oltre vent'anni di storia, che lavora in biologico e punta sui vitigni autoctoni. Ricupo ne mette in bottiglia tre insieme."
+            "title": "Quattro uve di casa",
+            "text": "L'azienda punta sui vitigni autoctoni: Magliocco, Calabrese, Guarnaccia, Castiglione. Con Ricupo ne ha scelte tre da far lavorare insieme, invece di presentarle una per una."
           },
           "land": {
-            "title": "Tra 200 e 350 metri",
-            "text": "Le vigne stanno a quote tra i 200 e i 350 metri, in agricoltura biologica certificata. La vendemmia è a mano, grappolo dopo grappolo."
+            "title": "Uva scelta a mano",
+            "text": "Vigne di collina, certificate biologiche. La raccolta a mano permette di scartare in vigna ciò che non serve, e un rosso così strutturato parte da uva scelta grappolo per grappolo."
           },
           "grape": {
-            "title": "Tre uve, nessuna sola",
-            "text": "Magliocco, Calabrese e Castiglione, senza che una porti il nome: è un blend. Per l'IGT Calabria, un vitigno in etichetta ne chiede almeno l'85%."
+            "title": "Un blend senza capofila",
+            "text": "Nessuna delle tre uve dà il nome al vino, e l'IGT non fissa le proporzioni di un taglio senza nome d'uva. Magliocco, Calabrese e Castiglione si completano, e ne esce un rosso di struttura piena."
           },
           "cellar": {
-            "title": "Quattordici mesi, in parte barrique",
-            "text": "Fermenta in acciaio, poi quattordici mesi tra acciaio e barrique di rovere francese e sei mesi di bottiglia. Il legno aggiunge spezie al frutto nero."
+            "title": "Il legno come secondo passo",
+            "text": "Fermenta in acciaio, che tiene il frutto pulito, poi matura in parte in barrique di rovere francese: il legno aggiunge spezie e arrotonda il tannino. Il tempo in bottiglia chiude il lavoro."
           }
         }
       },
@@ -264,24 +264,24 @@
         "opening_minutes": 20,
         "narrative": {
           "place": {
-            "title": "Altomonte, nel Cosentino",
-            "text": "Le vigne sono su una collina ai piedi di Altomonte. L'IGT Calabria, quella in etichetta, abbraccia le cinque province della regione."
+            "title": "Sul pendio di Altomonte",
+            "text": "Una collina del Cosentino, sotto il paese di Altomonte. L'etichetta non nomina un comune ma l'uva, e l'indicazione geografica è la Calabria intera."
           },
           "maker": {
-            "title": "Vent'anni e più di storia",
-            "text": "Azienda agricola che lavora in biologico e scommette sulle uve del posto: Magliocco, Calabrese, Guarnaccia e Castiglione. Qui parla il Calabrese."
+            "title": "Oltre vent'anni sulla stessa collina",
+            "text": "L'azienda ha più di vent'anni di storia: il tempo per conoscere le proprie uve. Il Calabrese è una delle quattro varietà locali su cui ha puntato, e qui lo trovate da solo."
           },
           "land": {
-            "title": "Quota e mani",
-            "text": "Tra 200 e 350 metri di altitudine, vendemmia a mano, biologico certificato. Il Calabrese arriva in cantina scelto grappolo per grappolo."
+            "title": "Biologico, raccolto a mano",
+            "text": "Il biologico certificato vuol dire niente prodotti di sintesi in vigna. La vendemmia a mano completa il quadro: in un vino senza legno l'uva arriva in cantina com'è, e si sente."
           },
           "grape": {
-            "title": "Il Calabrese, tutto intero",
-            "text": "Il nome in etichetta è quello dell'uva. Per l'IGT Calabria un vitigno nominato deve essere almeno l'85% del vino: qui è il 100%."
+            "title": "Un'uva sola, a nudo",
+            "text": "Senza altre varietà a correggerlo, il carattere è tutto del Calabrese: se lo trovate pieno e con il tannino morbido, è merito suo e di nessun altro."
           },
           "cellar": {
-            "title": "Acciaio, niente legno",
-            "text": "Fermentazione e affinamento in acciaio, poi tre mesi di bottiglia. Senza botte, il frutto resta davanti e il tannino si mantiene morbido."
+            "title": "Cosa fa l'acciaio al Calabrese",
+            "text": "L'acciaio non cede nulla e non toglie nulla: il vino resta quello che l'uva ha dato in vigna, con il frutto davanti. Un breve riposo in bottiglia lo assesta prima del tavolo."
           }
         }
       },
@@ -395,24 +395,24 @@
         "opening_minutes": 20,
         "narrative": {
           "place": {
-            "title": "Una collina, il Cosentino",
-            "text": "Si fa ad Altomonte, in provincia di Cosenza, dove le vigne guardano dall'alto di una collina. La dicitura è IGT Calabria."
+            "title": "Cosentino, terra di Magliocco",
+            "text": "Qui l'etichetta è IGT Calabria, ma nello stesso Cosentino la DOC Terre di Cosenza chiede al rosso almeno il 60% di Magliocco: segno che questa uva appartiene alla provincia."
           },
           "maker": {
-            "title": "Biologico, autoctoni",
-            "text": "L'azienda ha oltre vent'anni di storia e un'idea fissa: lavorare in biologico le uve calabresi. Il Magliocco è una delle quattro che cura."
+            "title": "Cento ettari, un solo metodo",
+            "text": "L'azienda ha oltre vent'anni di storia, cento ettari e una sola linea di lavoro, il biologico. Il Magliocco è una delle quattro uve locali su cui punta."
           },
           "land": {
-            "title": "Duecento, trecento metri",
-            "text": "Vigneti tra 200 e 350 metri di quota, biologici e certificati. Si vendemmia a mano."
+            "title": "Una quota che scalda",
+            "text": "Le vigne non salgono oltre i trecentocinquanta metri: una collina bassa, dove il Magliocco può maturare bene e dare il vino caldo e avvolgente che trovate nel bicchiere."
           },
           "grape": {
-            "title": "Magliocco in purezza",
-            "text": "Un'uva sola, al 100%. Per l'IGT Calabria, chi mette il vitigno in etichetta deve usarne almeno l'85%: qui non c'è altro nel bicchiere."
+            "title": "Magliocco senza compagni",
+            "text": "Per scrivere il nome dell'uva l'IGT Calabria ne chiede l'85% e basta. L'azienda non si ferma a quella soglia: nel bicchiere c'è solo Magliocco, e il tannino dolce è il suo."
           },
           "cellar": {
-            "title": "Solo acciaio",
-            "text": "Acciaio per la fermentazione e per l'affinamento, tre mesi di bottiglia. Un Magliocco senza legno, caldo e avvolgente."
+            "title": "Tre mesi per assestarsi",
+            "text": "Nessun legno: il tannino dolce del Magliocco arriva tal quale, senza note tostate sopra. Il tempo che il vino passa in bottiglia serve ad armonizzarlo prima di servirlo."
           }
         }
       },
@@ -526,24 +526,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Da Altomonte, in rosa",
-            "text": "Un rosato calabrese, nato su una collina ai piedi di Altomonte. In etichetta, IGT Calabria: le cinque province della regione."
-          },
-          "maker": {
-            "title": "Piccola storia, buone scelte",
-            "text": "Più di vent'anni di lavoro, tutto in biologico, tutto su uve autoctone. Il rosato esce dal Magliocco dolce."
+            "title": "Un rosato di collina calabrese",
+            "text": "Nelle vigne attorno ad Altomonte nasce un rosato che porta in etichetta soltanto Calabria: l'IGT, cioè l'indicazione di tutta la regione."
           },
           "land": {
-            "title": "Vigne di collina",
-            "text": "Si coltiva tra 200 e 350 metri di quota, in biologico certificato, con vendemmia a mano."
+            "title": "Uva sana per un vino chiaro",
+            "text": "Biologico certificato e raccolta a mano: in un rosato, che vive di freschezza e di sale, l'uva sana e colta con cura è già metà del lavoro."
           },
           "grape": {
-            "title": "Magliocco dolce, al 100%",
-            "text": "Un'uva rossa del posto che qui diventa rosato, intera, senza altre uve. È una delle varietà su cui l'azienda punta."
+            "title": "Uva nera, vino rosa",
+            "text": "Il Magliocco dolce è un'uva a bacca scura: il colore viene tutto dalla buccia, non da aggiunte. Intero, senza altre uve, dà un rosato di tinta decisa."
           },
           "cellar": {
-            "title": "Acciaio e tre mesi di bottiglia",
-            "text": "Il vino fermenta e matura in acciaio, senza legno, poi riposa tre mesi in bottiglia. Per questo sa di frutto e di sale più che di cantina."
+            "title": "Acciaio e bottiglia, niente legno",
+            "text": "Senza legno il rosato conserva la sapidità e il frutto fresco, che sono la sua ragione d'essere. Il riposo in bottiglia gli dà il tempo di tenere insieme le sue parti."
           }
         }
       },
@@ -656,24 +652,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Il bianco della collina",
-            "text": "Il vino viene da un'azienda sulla collina di Altomonte, nel Cosentino, ed è IGT Calabria: quindi la Calabria intera in etichetta."
-          },
-          "maker": {
-            "title": "Biologico dal Cosentino",
-            "text": "Oltre vent'anni di storia, agricoltura biologica, vitigni del posto. Questo bianco è fatto con un'uva aromatica."
+            "title": "Una Malvasia in Calabria",
+            "text": "Altomonte è nel Cosentino, ma l'IGT Calabria non stringe la zona: a dare l'identità a questo bianco è soprattutto l'uva, la Malvasia aromatica, più che un luogo preciso."
           },
           "land": {
-            "title": "A mano, tra 200 e 350 metri",
-            "text": "Le uve crescono a quote tra i 200 e i 350 metri, coltivate in biologico certificato e vendemmiate a mano."
+            "title": "Cura in vigna, profumi puliti",
+            "text": "Per un'uva aromatica la vigna conta: biologico certificato e raccolta a mano portano in cantina grappoli integri, da cui i profumi escono netti."
           },
           "grape": {
-            "title": "Malvasia aromatica",
-            "text": "Un vitigno solo, al 100%. Se un nome di uva compare in etichetta, l'IGT Calabria ne chiede almeno l'85%: qui ce n'è molto di più."
+            "title": "Aromatica di nome e di fatto",
+            "text": "La Malvasia aromatica porta i profumi già con sé: fiori e frutta vengono dall'uva, non dal legno né dalla cantina. In un vino così, tutto il lavoro è non coprirli."
           },
           "cellar": {
-            "title": "Acciaio, poi bottiglia",
-            "text": "Fermenta e riposa in acciaio, senza legno, e passa tre mesi in bottiglia. Il bianco resta chiaro e pulito."
+            "title": "Chiaro perché senza legno",
+            "text": "Acciaio e niente legno: il colore resta paglierino chiaro e i profumi non vengono mascherati. Tre mesi di bottiglia lo rendono pronto da bere subito."
           }
         }
       },
@@ -786,24 +778,20 @@
         ],
         "narrative": {
           "place": {
-            "title": "Altomonte e l'IGT Calabria",
-            "text": "Ai piedi di Altomonte, nel Cosentino, una collina e le sue vigne. In etichetta compare l'IGT Calabria, valida per cinque province."
-          },
-          "maker": {
-            "title": "Autoctoni, in biologico",
-            "text": "È una realtà agricola con più di vent'anni alle spalle, che coltiva le uve del luogo senza chimica di sintesi: Montonico incluso."
+            "title": "Bianco del Cosentino",
+            "text": "Per indicazione l'etichetta usa la regione intera, ma la provenienza precisa è la collina dell'azienda, nel Cosentino: nessun disciplinare più stretto, solo quel pendio."
           },
           "land": {
-            "title": "Quota media, mano d'uomo",
-            "text": "Vigne tra 200 e 350 metri, certificate biologiche. La raccolta è manuale."
+            "title": "La mano in vendemmia",
+            "text": "Raccolta a mano e vigna certificata biologica: il Montonico, qui morbido ma con acidità presente, parte da uve colte con cura."
           },
           "grape": {
-            "title": "Montonico, solo Montonico",
-            "text": "Una varietà sola, al 100%, ben oltre l'85% che l'IGT Calabria chiede quando il vitigno è in etichetta."
+            "title": "Montonico, senza maschere",
+            "text": "Montonico in purezza: la sua acidità e la bocca minerale sono tutte sue, senza altre uve a smussarle. Nel bianco di Savuto, sempre in Cosentino, può arrivare fino al 40%."
           },
           "cellar": {
-            "title": "Tutto in acciaio",
-            "text": "Fermentazione e maturazione in acciaio, tre mesi di bottiglia. Niente legno: la freschezza del Montonico non viene coperta."
+            "title": "L'acciaio lascia intatta l'acidità",
+            "text": "Il vino non incontra legno né ossigeno extra: l'acidità del Montonico resta intera e la bocca minerale non viene coperta. Per questo morbidezza e freschezza stanno insieme."
           }
         }
       },
