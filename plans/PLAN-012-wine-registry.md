@@ -1,6 +1,6 @@
 # PLAN-012 — Anagrafica unica del vino
 
-> **Stato:** Bozza, da approvare
+> **Stato:** Schema applicato al database il 2026-12-07 (migrazione 010); tabelle ancora vuote
 > **Data:** 2026-12-07
 > **Sostituisce:** l'arricchimento per-locale di PLAN-006 e la tabella `wine_knowledge` (migrazione 008)
 
@@ -20,118 +20,67 @@ Risultato atteso: una scheda per bottiglia, compilata una volta, con profilo sen
 
 ## 3. Schema (migrazione 010, additiva)
 
-```sql
--- Chi produce
-CREATE TABLE producers (
-  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-  name TEXT NOT NULL,
-  slug TEXT NOT NULL UNIQUE,
-  country TEXT NOT NULL DEFAULT 'IT',
-  region TEXT,
-  website TEXT,
-  history TEXT,
-  philosophy TEXT,
-  created_at TIMESTAMPTZ DEFAULT NOW(),
-  updated_at TIMESTAMPTZ DEFAULT NOW()
-);
+Il file è `supabase/migrations/010_wine_registry.sql`; i tipi sono in `types/registry.ts`. Le definizioni di scale e vocabolari stanno in `docs/WINE-METHOD.md`.
 
--- L'etichetta, indipendente dall'annata
-CREATE TABLE wine_labels (
-  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-  producer_id UUID NOT NULL REFERENCES producers(id),
-  name TEXT NOT NULL,
-  canonical_key TEXT NOT NULL UNIQUE,      -- produttore+nome normalizzati, per il riconoscimento
-  wine_type TEXT NOT NULL,                 -- red | white | rose | sparkling | dessert
-  denomination TEXT,
-  region TEXT,
-  grape_varieties JSONB,                   -- [{ "name": "Nebbiolo", "percent": 100 }]
-  vinification TEXT,
-  aging TEXT,
-  status TEXT NOT NULL DEFAULT 'draft',    -- draft | enriched | verified
-  created_at TIMESTAMPTZ DEFAULT NOW(),
-  updated_at TIMESTAMPTZ DEFAULT NOW()
-);
+| Tabella | Cosa contiene | Sezione del metodo |
+|---|---|---|
+| `denominations` | Denominazioni dai disciplinari: livello, regioni, vitigni ammessi, link al disciplinare | §2 |
+| `producers` | Produttore, tipo di azienda, dimensione, segnali del piccolo produttore | §2, §9 |
+| `wine_labels` | L'etichetta: identità, vigna, cantina, spumanti, vini dolci, contrassegno "scoperta" | §2, §3, §4, §9 |
+| `wine_profiles` | Profilo tipico dell'etichetta: vista, tre scale del naso, dieci scale della bocca, equilibrio, armonia, tipicità, potenziale, servizio | §5–§8, §10 |
+| `wine_aromas` | Da tre a otto profumi per etichetta: famiglia (23, elenco chiuso), origine primaria, secondaria o terziaria, descrittore | §6 |
+| `wine_vintages` | Una riga per anno, con solo ciò che cambia | §8 |
+| `vintage_reports` | Carattere dell'annata per zona e anno, sempre con fonte | §8 |
+| `wine_awards` | Riconoscimenti delle guide: link alla fonte oppure persona che li ha inseriti, obbligatorio | §9 |
+| `sommelier_reviews` | Assaggio del sommelier: punteggio in centesimi, nota, firma e data | §9 |
+| `field_sources` | Da dove viene ogni dato | — |
 
--- L'annata (year NULL = non millesimato)
-CREATE TABLE wine_vintages (
-  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-  label_id UUID NOT NULL REFERENCES wine_labels(id) ON DELETE CASCADE,
-  year INTEGER,
-  abv NUMERIC(3,1),
-  vintage_notes TEXT,
-  UNIQUE NULLS NOT DISTINCT (label_id, year)
-);
+`wines` riceve `label_id` e `vintage_id` e resta la riga di carta del locale (prezzo, calice, disponibile, consigliato). Le colonne descrittive attuali (`region`, `denomination`, `grape_varieties`, `description`) restano finché la lettura non passa all'anagrafica, poi si tolgono in una migrazione separata.
 
--- Profilo sensoriale e servizio: la base del motore di abbinamento
-CREATE TABLE wine_profiles (
-  label_id UUID PRIMARY KEY REFERENCES wine_labels(id) ON DELETE CASCADE,
-  -- scale 1-5, definizioni in §4
-  body SMALLINT, acidity SMALLINT, tannin SMALLINT, sweetness SMALLINT,
-  softness SMALLINT, sapidity SMALLINT, alcohol SMALLINT,
-  aromatic_intensity SMALLINT, persistence SMALLINT, effervescence SMALLINT,
-  aroma_families TEXT[],                   -- vocabolario chiuso, §4
-  tasting_notes TEXT,
-  serving_temp_min SMALLINT, serving_temp_max SMALLINT,
-  glass_type TEXT, decanting_minutes SMALLINT,
-  profile_version INTEGER NOT NULL DEFAULT 1,
-  generated_by TEXT,                       -- id del modello
-  reviewed_by UUID REFERENCES auth.users(id),
-  reviewed_at TIMESTAMPTZ
-);
+RLS: lettura pubblica, scrittura solo `service_role`.
 
--- Da dove viene ogni dato
-CREATE TABLE field_sources (
-  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-  entity_type TEXT NOT NULL,               -- producer | label | vintage | profile
-  entity_id UUID NOT NULL,
-  field TEXT NOT NULL,
-  source_type TEXT NOT NULL,               -- producer_sheet | disciplinare | consortium | model_inference | human
-  source_url TEXT,
-  retrieved_at TIMESTAMPTZ DEFAULT NOW(),
-  UNIQUE (entity_type, entity_id, field)
-);
+Profilo dei piatti e regole di abbinamento (§11 e §12 del metodo) non sono in questa migrazione: arrivano con il motore di abbinamento.
 
--- La carta del locale punta all'anagrafica
-ALTER TABLE wines ADD COLUMN label_id UUID REFERENCES wine_labels(id);
-ALTER TABLE wines ADD COLUMN vintage_id UUID REFERENCES wine_vintages(id);
-```
+## 4. Etichetta e annata
 
-`wines` resta la riga di carta del locale (prezzo, calice, disponibile, consigliato). Le colonne descrittive attuali (`region`, `denomination`, `grape_varieties`, `description`) restano finché la lettura non passa all'anagrafica, poi si tolgono in una migrazione separata. RLS: lettura pubblica, scrittura solo `service_role`, come `wine_knowledge`.
+L'etichetta tiene ciò che non cambia; l'annata tiene solo ciò che cambia.
 
-## 4. Da definire con il sommelier (bloccante per il campione)
-
-- **Le scale del profilo:** quali voci, quanti livelli, e una frase di definizione per ogni livello. Quelle in §3 sono una proposta di partenza.
-- **Il vocabolario degli aromi:** un elenco chiuso di famiglie (per esempio 15-20), non testo libero.
-- **Il metodo di abbinamento:** quali caratteristiche del piatto si confrontano con quali del vino, per contrasto o per concordanza. Serve per il profilo del piatto (fase successiva), ma decide quali voci servono nel profilo del vino.
+- **Sull'etichetta:** identità, vigna, cantina, profilo tipico, profumi, servizio.
+- **Sull'annata:** gradazione, residuo zuccherino, eventuale cambio di uvaggio o di affinamento, sboccatura, finestra di beva, e `profile_overrides` con le sole voci del profilo che si scostano da quello tipico.
+- **Il profilo di un'annata** si ottiene dal profilo tipico più gli scostamenti. Gli scostamenti vengono, in ordine di affidabilità: dalla scheda del produttore per quell'anno; dal carattere dell'annata nella zona (`vintage_reports`); dall'assaggio del sommelier, che sostituisce tutto.
+- **Lo stato evolutivo non si salva:** si calcola dalla finestra di beva e dalla data di oggi, così si aggiorna da solo.
+- **I non millesimati** hanno una sola riga con anno vuoto.
 
 ## 5. Pipeline di arricchimento
 
 1. **Riconoscimento.** Riga di carta → chiave normalizzata → ricerca esatta, poi approssimata. Se ambiguo, decide il modello tra i candidati; se resta ambiguo, coda di revisione manuale. Mai fusione automatica incerta.
 2. **Raccolta fonti.** Sito del produttore e disciplinare della denominazione, salvati con link.
 3. **Estrazione.** Il modello compila i campi fattuali solo da ciò che trova nelle fonti; il resto resta vuoto.
-4. **Profilo.** Il modello compila le scale usando le definizioni di §4, con `source_type = model_inference`.
+4. **Profilo.** Il modello compila le scale usando le definizioni di `docs/WINE-METHOD.md`, con `source_type = model_inference`.
 5. **Controlli automatici.** Coerenza tra campi (un bianco secco senza tannino alto, gradazione in intervallo plausibile, vitigni ammessi dal disciplinare).
 6. **Revisione a campione.** Il sommelier verifica una quota di schede; quelle corrette diventano `verified`.
 
 Esecuzione in batch, uscita in formato strutturato validato contro lo schema.
 
-## 6. Campione di prova
+## 6. Ordine di caricamento
 
-- 500 etichette scelte dal sommelier: 1/3 famose, 1/3 medie, 1/3 piccoli produttori.
-- Misura: quota di schede senza errori fattuali, e scostamento medio del profilo rispetto al giudizio del sommelier su 50 schede.
-- Soglia per scalare: decisa dal sommelier prima di guardare i risultati.
+1. **Denominazioni** dai disciplinari ufficiali.
+2. **Campione di 500 etichette**, metà calabresi: 1/3 famose, 1/3 medie, 1/3 piccoli produttori. Misura: quota di schede senza errori fattuali, e scostamento medio del profilo rispetto al giudizio del sommelier su 50 schede. La soglia per andare avanti la decide il sommelier prima di guardare i risultati.
+3. **Calabria in profondità**, la regione di lancio: quasi tutte le etichette, partendo dagli elenchi di consorzi e denominazioni. Dove il produttore non pubblica la scheda tecnica, la si chiede a lui (`source_type = producer_direct`).
+4. **Nucleo nazionale** di circa 2.500 etichette.
+5. Tutto il resto entra quando compare nella carta di un locale.
 
 ## 7. Cosa cambia nel codice
 
 | File | Cambio |
 |---|---|
-| `supabase/migrations/010_wine_registry.sql` | Nuovo, schema §3 |
+| `supabase/migrations/010_wine_registry.sql` | Scritto, da applicare |
 | `lib/enrichment.ts`, `lib/wine-knowledge.ts` | Sostituiti dalla pipeline §5 |
 | `lib/llm.ts` | SDK ufficiale, uscita strutturata, modello forte per l'arricchimento |
 | `lib/wine-chunks.ts`, `lib/rag.ts` | Leggono dall'anagrafica |
 | `lib/prompts.ts` | Riscritti dopo il motore di abbinamento |
 | `lib/wine-image-search.ts` | Rimosso (interroga un'API di terzi) |
-| `types/index.ts` | Tipi di anagrafica e profilo |
+| `types/registry.ts` | Scritto: tipi di anagrafica e profilo |
 
 ## 8. Fuori da questo piano
 
