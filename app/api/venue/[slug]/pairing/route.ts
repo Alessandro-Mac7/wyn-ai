@@ -44,6 +44,17 @@ export async function POST(request: NextRequest, { params }: RouteParams) {
       profiles.push(choice.profile)
     }
 
+    // The venue and its list are read first: the model is never called for a venue
+    // that does not exist or has no wine the engine could propose.
+    const venue = await getVenueBySlug(slug)
+    if (!venue) return NextResponse.json({ error: 'Locale non trovato' }, { status: 404 })
+
+    const list = await getVenueList(venue.id)
+    const entries = new Map(list.map((entry) => [entry.wine.id, entry]))
+    const wines = list.map((entry) => entry.pairing).filter((wine): wine is PairingWine => wine !== null)
+
+    if (wines.length === 0) return NextResponse.json({ picks: [], profiled: 0, understood: [] })
+
     let understood: string[] = []
     if (text) {
       if (!canDescribeDishes()) return NextResponse.json({ error: 'Scegliete il piatto dalle parole' }, { status: 400 })
@@ -61,13 +72,6 @@ export async function POST(request: NextRequest, { params }: RouteParams) {
     if (!dish) {
       return NextResponse.json({ error: 'Non ho capito il piatto. Provate con altre parole, o scegliete tra quelle qui sopra.' }, { status: 422 })
     }
-
-    const venue = await getVenueBySlug(slug)
-    if (!venue) return NextResponse.json({ error: 'Locale non trovato' }, { status: 404 })
-
-    const list = await getVenueList(venue.id)
-    const entries = new Map(list.map((entry) => [entry.wine.id, entry]))
-    const wines = list.map((entry) => entry.pairing).filter((wine): wine is PairingWine => wine !== null)
 
     const picks: TablePick[] = recommend(wines, { dish, alsoWith, minPrice: budget.minPrice, maxPrice: budget.maxPrice }).map((pick) => ({
       wineId: pick.wine.id,
