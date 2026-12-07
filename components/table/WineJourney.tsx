@@ -305,9 +305,9 @@ export function WineJourney({ wines, start, onClose }: WineJourneyProps) {
       <footer className="flex items-center justify-between gap-4 border-t border-foreground px-6 pt-3">
         <div>
           <p className="font-display text-5xl tabular-nums leading-none">{formatPrice(wine.price)}</p>
-          <p className="mt-1 text-sm text-foreground/75">{wine.price_glass ? `${formatPrice(wine.price_glass)} al calice` : 'solo bottiglia'}</p>
+          <p className="mt-1 whitespace-nowrap text-sm text-foreground/75">{wine.price_glass ? `${formatPrice(wine.price_glass)} al calice` : 'solo bottiglia'}</p>
         </div>
-        <div className="flex gap-2.5">
+        <div className="flex shrink-0 gap-2.5">
           <button
             type="button"
             onClick={back}
@@ -317,7 +317,7 @@ export function WineJourney({ wines, start, onClose }: WineJourneyProps) {
           >
             <ArrowLeft className="h-5 w-5" />
           </button>
-          <button type="button" onClick={next} className="h-[52px] rounded-full bg-foreground px-6 text-base font-semibold text-background">
+          <button type="button" onClick={next} className="h-[52px] whitespace-nowrap rounded-full bg-foreground px-6 text-base font-semibold text-background">
             {!lastStep ? 'Avanti' : lastWine ? 'Alla carta' : 'La prossima'}
           </button>
         </div>

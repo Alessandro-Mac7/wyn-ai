@@ -1,5 +1,6 @@
 import type { CSSProperties } from 'react'
 import { WineRing } from '@/components/brand'
+import { WineSurface } from '@/components/ui/WineSurface'
 import { slotName } from '@/lib/pairing/questions'
 import { formatPrice } from '@/lib/utils'
 import { WINE_TYPE_ORDER, WINE_TYPES } from '@/lib/wine-types'
@@ -53,8 +54,11 @@ export function CircledList({ wines, picks, onOpen }: CircledListProps) {
       {types.map((type, at) => {
         const ofType = wines.filter((wine) => wine.wine_type === type)
         return (
-          // Each kind of wine is a band of its own colour: scrolling, the page passes from one to the next.
+          // Each kind of wine is a band of its own colour, poured over the one before: its top is a moving surface.
           <section key={type} className={`wyn-carta-band wyn-carta-band--${type}`} style={from(at)}>
+            <div aria-hidden className="wyn-carta-band__surface wyn-pour">
+              <WineSurface />
+            </div>
             <h2 className="sticky top-0 z-10 -mx-6 mb-2 bg-background px-6 py-2 font-display text-4xl italic">{WINE_TYPES[type].plural}</h2>
             <ul>
               {ofType.map((wine) => {
@@ -92,7 +96,9 @@ export function CircledList({ wines, picks, onOpen }: CircledListProps) {
           </section>
         )
       })}
-      <div aria-hidden className="wyn-carta-end" style={from(types.length)} />
+      <div aria-hidden className="wyn-carta-band__surface wyn-carta-end wyn-pour" style={from(types.length)}>
+        <WineSurface />
+      </div>
     </div>
   )
 }

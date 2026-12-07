@@ -167,10 +167,12 @@
 
 /* ---------- Table flow: the ring as a vessel that fills with each answer ---------- */
 .wyn-vessel {
+  /* A quarter of it stays off the screen; it shrinks on a small phone so it never sits under the words. */
+  --w: clamp(8.5rem, 40vw, 14rem);
   position: absolute;
-  right: -3.5rem;
-  bottom: -3rem;
-  width: 14rem;
+  right: calc(var(--w) * -.25);
+  bottom: calc(var(--w) * -.21);
+  width: var(--w);
   aspect-ratio: 1;
   pointer-events: none;
   transform: rotate(-8deg);
@@ -178,7 +180,7 @@
 }
 /* While the bottles are chosen it comes to the middle of the screen and swirls. */
 .wyn-vessel--thinking {
-  transform: translate(calc(50% - 50vw - 3.5rem), -34vh) scale(1.35) rotate(0deg);
+  transform: translate(calc(50% - 50vw - var(--w) * .25), -38vh) scale(1.35) rotate(0deg);
 }
 /* The wine inside a ring drawn with `fill`: the level rises, the surface never stays flat. */
 .wyn-ring__level {
@@ -380,21 +382,44 @@
   --carta-dessert: 33 62% 80%;
 }
 .wyn-carta-band {
+  position: relative;
+  isolation: isolate;
   margin: 0 -1.5rem;
-  padding: 0 1.5rem 2.5rem;
+  padding: 0 1.5rem 3rem;
   background: hsl(var(--background));
   color: hsl(var(--foreground));
 }
-/* The colour before fades into this one above the title, where nothing is written. */
-.wyn-carta-band::before,
-.wyn-carta-end {
-  content: '';
-  display: block;
-  height: 6rem;
-  margin: 0 -1.5rem;
-  background: linear-gradient(hsl(var(--from)), hsl(var(--background)));
+/* The top of a band is liquid: its colour ripples over the colour before it. */
+.wyn-carta-band__surface {
+  height: 26px;
+  margin: 0 -1.5rem 1.25rem;
+  background: hsl(var(--from));
 }
-.wyn-carta-end { --background: var(--wyn-carta); }
+.wyn-carta-band__surface .wyn-pour__wave { animation-duration: 6s; }
+.wyn-carta-band:nth-child(even) > .wyn-carta-band__surface .wyn-pour__wave { animation-duration: 8.5s; animation-direction: reverse; }
+.wyn-carta-band__surface .wyn-pour__wave svg { height: 27px; }
+.wyn-carta-band__surface .wyn-pour__wine { fill: hsl(var(--background)); }
+.wyn-carta-band__surface .wyn-pour__surface { stroke: color-mix(in srgb, hsl(var(--background)), white 30%); stroke-width: 1; }
+/* The paper comes back the same way after the last band. */
+.wyn-carta-end { --background: var(--wyn-carta); margin: 0 -1.5rem 1.5rem; }
+/* Sparkling wines fizz: fine bubbles rise through their band. */
+.wyn-carta-band--sparkling::after {
+  content: '';
+  position: absolute;
+  inset: 26px 0 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle, hsl(var(--wyn-paglierino) / .5) 0 1.5px, transparent 2.5px),
+    radial-gradient(circle, hsl(var(--wyn-paglierino) / .4) 0 2.5px, transparent 3.5px),
+    radial-gradient(circle, hsl(var(--wyn-paglierino) / .35) 0 1px, transparent 2px);
+  background-size: 90px 160px, 140px 220px, 60px 110px;
+  background-position: 12px 0, 70px 40px, 34px 80px;
+  animation: wyn-fizz 7s linear infinite;
+}
+@keyframes wyn-fizz {
+  to { background-position: 12px -160px, 70px -180px, 34px -140px; }
+}
 .wyn-carta-band--white { --background: var(--carta-white); }
 .wyn-carta-band--rose { --background: var(--carta-rose); }
 .wyn-carta-band--sparkling { --background: var(--carta-sparkling); }
@@ -552,6 +577,7 @@
   .wyn-sign__name { animation: none; clip-path: none; }
   .wyn-sign__line path { animation: none; stroke-dashoffset: 0; }
   .wyn-drop, .wyn-splash { display: none; }
+  .wyn-carta-band--sparkling::after { animation: none; }
   .wyn-logo__look { transform: none; transition: none; }
   @keyframes wyn-pulse {
     50% { opacity: .4; }
