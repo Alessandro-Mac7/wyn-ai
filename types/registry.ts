@@ -123,7 +123,7 @@ export interface GrapeShare {
 }
 
 /** The told parts of a wine's story. */
-export const STORY_CHAPTERS = ['place', 'maker', 'land', 'grape', 'cellar'] as const
+export const STORY_CHAPTERS = ['place', 'maker', 'land', 'grape', 'cellar', 'glass'] as const
 export type StoryChapter = (typeof STORY_CHAPTERS)[number]
 
 /** A chapter as written for the guest: our own words over the registry's facts. */

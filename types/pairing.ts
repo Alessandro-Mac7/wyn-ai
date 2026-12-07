@@ -134,7 +134,6 @@ export interface WineStory {
   denomination: string | null
   grapes: string[]
   soil: string[]
-  training: string | null
   macerationDays: number | null
   agingMonths: number | null
   agingVessels: string[]

@@ -17,17 +17,20 @@ These are the instructions for whoever fills a sheet, person or model.
 
 **The profile is a deduction**, and is marked as such by the loader. It is how the wine should taste given its grapes, zone, altitude and cellar work, on the scales defined in `docs/WINE-METHOD.md` sections 5 to 7 and 10. Read those definitions before filling it; use the whole scale, not just 3. Aromas go in `aromas`, three to eight, most evident first, each with its family and whether it is primary, secondary or tertiary. If the producer publishes tasting notes, let them guide the deduction, and do not copy their text into `tasting_notes`: write one or two plain sentences of your own in Italian.
 
-**The story told to the guest** goes in `profile.narrative`: up to five chapters, each `{ "title": "…", "text": "…" }`, shown one screen at a time when the wine is presented. Like the profile it is our own work, in Italian, speaking to the table as "voi".
+**The story told to the guest** goes in `profile.narrative`: up to six chapters, each `{ "title": "…", "text": "…" }`, shown one screen at a time when the wine is presented. Like the profile it is our own work, in Italian, speaking to the table as "voi".
 
 - `place`: where the wine comes from: the denomination's zone, the town if the sheet has it, the sea or the hills it faces.
-- `maker`: who makes it. Only when the producer has a `history`; retell it, do not add to it.
-- `land`: soil, altitude, age of the vines, how they are trained and farmed.
-- `grape`: the grapes, what the denomination's rules ask of them, and what a mention on the label (superiore, riserva, classico) means by those rules.
-- `cellar`: maceration, vessels and months, and what that choice gives in the glass.
+- `maker`: the history of the estate. Only when the producer has a `history`; retell it, do not add to it.
+- `land`: the terroir: soil, altitude, exposure, age of the vines, and what they give this wine.
+- `grape`: the grapes explained to someone who has never heard of them: what kind of wine each gives, what the denomination's rules ask of them, and what a mention on the label (superiore, riserva, classico) means by those rules.
+- `cellar`: only a way of working that is worth telling and changes the taste: drying the grapes, amphora, long skin contact, years in wood, second fermentation in the bottle. A wine simply fermented and kept in steel has no cellar chapter.
+- `glass`: the heart of the story: what is smelled and tasted, from the label's `aromas` and profile, in the order a taster meets them, and why the wine tastes that way. This is the chapter every wine with a profile has.
+
+Leave out what a guest at the table has no use for: yields, training systems, filtration, bottle counts, harvest dates, analytical figures, unless one of them explains something that can be tasted. Guide recognitions and the dishes the wine goes with are shown by the screen from their own data: do not write them.
 
 It should make the guest want the bottle and leave them knowing one thing more than before: warm, concrete, never a brochure. The tone is free, the facts are not. Every fact in it is already in this label's fields, in the producer's fields, or in the denomination's entry under `denominations/` (plain geography anyone can check on a map is fine). No legends, founders, dates, awards or rankings that the sheet does not hold, and no "the best", "unique", "excellence". A chapter with nothing in the sheet to stand on is left out: the screen simply skips it. Titles stay under 40 characters, texts under 260.
 
-Do not repeat. The screen already shows, next to the text, the grapes with their shares, the days and months as bars, the aromas, the serving temperature and the dishes the wine goes well with (those come from the pairing rules): a text that lists the same numbers again is wasted. Say what they mean instead: why that soil, what steel instead of wood does to this grape, what the rule behind a word on the label asks. Within one producer every wine gets its own angle and its own sentences: no title or opening used twice, no paragraph that would fit the bottle next to it by changing a name. Do not suggest dishes in the story.
+Do not repeat. The screen already shows, next to the text, the grapes with their shares, the days and months as bars, the aromas, the serving temperature and the dishes the wine goes well with (those come from the pairing rules): a text that lists the same numbers again is wasted. Say what they mean instead: why that soil, what steel instead of wood does to this grape, what the rule behind a word on the label asks. Within one producer every wine gets its own angle and its own sentences: no title or opening used twice, no paragraph that would fit the bottle next to it by changing a name. 
 
 **No awards, no scores, no guide ratings.** They are entered separately with a verifiable link.
 

@@ -62,6 +62,22 @@ function Fact({ name, value }: { name: string; value: string }) {
   )
 }
 
+/** A named handful of short words: what is smelled, what it goes with. */
+function Chips({ name, items }: { name: string; items: string[] }) {
+  return (
+    <>
+      <p className="mb-2 text-sm text-foreground/75">{name}</p>
+      <ul className="flex flex-wrap gap-2">
+        {items.map((item) => (
+          <li key={item} className="rounded-full border border-wine-light px-3.5 py-1.5 text-base">
+            {item}
+          </li>
+        ))}
+      </ul>
+    </>
+  )
+}
+
 /** The time the wine spends at each step, as bars of proportional length. */
 function Times({ story }: { story: WineStory }) {
   const vessels = story.agingVessels.join(', ')
@@ -115,22 +131,9 @@ function chaptersOf({ wine, pick }: JourneyWine, before?: JourneyWine): Chapter[
   const maker = told('maker') ?? (story?.producerHistory ? { title: wine.producer ?? 'La cantina', text: story.producerHistory } : null)
   if (maker && before?.wine.producer !== wine.producer) chapters.push({ id: 'maker', name: 'Chi lo fa', body: <Told {...maker} /> })
 
-  if (story && (told('land') || story.soil.length > 0 || story.training)) {
-    const land = told('land') ?? { title: story.soil.length ? capital(story.soil.join(' e ')) : 'La vigna', text: '' }
-    chapters.push({
-      id: 'land',
-      name: 'La terra',
-      body: (
-        <>
-          <Told {...land} />
-          {story.training && (
-            <Line className="border-t border-wine-light pt-4">
-              <Fact name="Come cresce la vite" value={capital(story.training)} />
-            </Line>
-          )}
-        </>
-      ),
-    })
+  if (story && (told('land') || story.soil.length > 0)) {
+    const land = told('land') ?? { title: capital(story.soil.join(' e ')), text: '' }
+    chapters.push({ id: 'land', name: 'La terra', body: <Told {...land} /> })
   }
 
   if (story && (told('grape') || story.grapes.length > 0)) {
@@ -152,7 +155,7 @@ function chaptersOf({ wine, pick }: JourneyWine, before?: JourneyWine): Chapter[
     })
   }
 
-  if (story && (told('cellar') || story.macerationDays || story.agingMonths || story.bottleAgingMonths || story.aromas.length > 0)) {
+  if (story && (told('cellar') || story.macerationDays || story.agingMonths || story.bottleAgingMonths)) {
     const cellar = told('cellar') ?? { title: 'In cantina', text: '' }
     chapters.push({
       id: 'cellar',
@@ -161,16 +164,22 @@ function chaptersOf({ wine, pick }: JourneyWine, before?: JourneyWine): Chapter[
         <>
           <Told {...cellar} />
           <Times story={story} />
+        </>
+      ),
+    })
+  }
+
+  if (story && (told('glass') || story.notes || story.aromas.length > 0)) {
+    const glass = told('glass') ?? { title: story.aromas.length ? capital(story.aromas[0]) : wine.name, text: story.notes ?? '' }
+    chapters.push({
+      id: 'glass',
+      name: 'Nel bicchiere',
+      body: (
+        <>
+          <Told {...glass} />
           {story.aromas.length > 0 && (
             <Line>
-              <p className="mb-2 text-sm text-foreground/75">Nel bicchiere</p>
-              <ul className="flex flex-wrap gap-2">
-                {story.aromas.map((aroma) => (
-                  <li key={aroma} className="rounded-full border border-wine-light px-3.5 py-1.5 text-base">
-                    {aroma}
-                  </li>
-                ))}
-              </ul>
+              <Chips name="Cosa si sente" items={story.aromas} />
             </Line>
           )}
         </>
@@ -196,7 +205,6 @@ function chaptersOf({ wine, pick }: JourneyWine, before?: JourneyWine): Chapter[
             <h2 className="font-display text-5xl leading-[0.95]">{wine.name}</h2>
           </Line>
         )}
-        {story?.notes && <Line className="text-lg leading-snug">{story.notes}</Line>}
         {(story?.servingTemp || story?.openingMinutes) && (
           <Line className="grid grid-cols-2 gap-4 border-t border-wine-light pt-4">
             {story.servingTemp && <Fact name="Servitelo a" value={story.servingTemp} />}
@@ -205,14 +213,7 @@ function chaptersOf({ wine, pick }: JourneyWine, before?: JourneyWine): Chapter[
         )}
         {story && story.pairsWith.length > 0 && (
           <Line className="border-t border-wine-light pt-4">
-            <p className="mb-2 text-sm text-foreground/75">Sta bene con</p>
-            <ul className="flex flex-wrap gap-2">
-              {story.pairsWith.map((dish) => (
-                <li key={dish} className="rounded-full border border-wine-light px-3.5 py-1.5 text-base">
-                  {dish}
-                </li>
-              ))}
-            </ul>
+            <Chips name="Sta bene con" items={story.pairsWith} />
           </Line>
         )}
         {wine.awards.length > 0 && (
@@ -232,7 +233,7 @@ function chaptersOf({ wine, pick }: JourneyWine, before?: JourneyWine): Chapter[
   return chapters
 }
 
-/** A wine told in chapters: where it is from, who makes it, the land, the grape, the cellar, the table. */
+/** A wine told in chapters: where it is from, who makes it, the land, the grape, the cellar, the glass, the table. */
 export function WineJourney({ wines, start, onClose }: WineJourneyProps) {
   const [at, setAt] = useState({ wine: start, step: 0 })
   const trap = useRef<HTMLDivElement>(null)

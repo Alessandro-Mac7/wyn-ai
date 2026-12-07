@@ -47,7 +47,6 @@ interface ListRow {
     is_discovery: boolean
     grape_varieties: GrapeShare[] | null
     soil: string[] | null
-    training_system: string | null
     maceration_days: number | null
     aging_months: number | null
     aging_vessels: string[] | null
@@ -64,7 +63,7 @@ interface ListRow {
 const LIST_COLUMNS = `
   id, name, producer, year, wine_type, price, price_glass, recommended,
   label:wine_labels (
-    region, is_discovery, grape_varieties, soil, training_system, maceration_days, aging_months, aging_vessels, bottle_aging_months,
+    region, is_discovery, grape_varieties, soil, maceration_days, aging_months, aging_vessels, bottle_aging_months,
     denomination:denominations ( slug, name ),
     aromas:wine_aromas ( descriptor ),
     producer:producers ( region, municipality, history ),
@@ -107,7 +106,6 @@ function toStory(row: ListRow, pairing: PairingWine | null): WineStory | null {
     denomination: denomination?.name ?? null,
     grapes: (label.grape_varieties ?? []).map((grape) => (grape.percent ? `${grape.name} ${grape.percent}%` : grape.name)),
     soil: label.soil ?? [],
-    training: label.training_system,
     macerationDays: label.maceration_days,
     agingMonths: label.aging_months,
     agingVessels: label.aging_vessels ?? [],
