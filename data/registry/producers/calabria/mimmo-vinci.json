@@ -93,7 +93,25 @@
           "aperitif",
           "starter",
           "first"
-        ]
+        ],
+        "narrative": {
+          "place": {
+            "title": "Cirò, sulla costa di Crotone",
+            "text": "Un rosato della DOC Cirò: vigne nei comuni di Cirò e Cirò Marina e in parte di Melissa e Crucoli, in provincia di Crotone."
+          },
+          "land": {
+            "title": "Calcare e argilla, in filare",
+            "text": "Terreno calcareo-argilloso, viti allevate a cordone speronato. Qui il Gaglioppo cresce senza fretta."
+          },
+          "grape": {
+            "title": "Gaglioppo, ma in rosa",
+            "text": "Per un Cirò rosato la regola chiede almeno l'80% di Gaglioppo. Joseph47 ne ha il 100%, e l'uva nera dà un vino chiaro."
+          },
+          "cellar": {
+            "title": "Vinificato in bianco",
+            "text": "Nessun giorno di macerazione: il mosto lascia subito le bucce. Poi cinque mesi di acciaio. Per questo è pallido e leggero."
+          }
+        }
       },
       "aromas": [
         {
@@ -201,7 +219,25 @@
           "aperitif",
           "starter",
           "first"
-        ]
+        ],
+        "narrative": {
+          "place": {
+            "title": "Un bianco crotonese",
+            "text": "Viene dalla provincia di Crotone ed è IGT Calabria, un'indicazione che raccoglie le cinque province della regione."
+          },
+          "land": {
+            "title": "Calcare e argilla",
+            "text": "Il suolo è calcareo-argilloso, le viti sono allevate a cordone speronato."
+          },
+          "grape": {
+            "title": "Pecorello e Mantonico bianco",
+            "text": "Due uve bianche di qui, senza una sola a dare il nome: un blend. Il vitigno nominato in etichetta chiederebbe l'85%."
+          },
+          "cellar": {
+            "title": "Cinque mesi di acciaio",
+            "text": "Fermenta e riposa in acciaio, senza legno. Il risultato è un bianco asciutto e fresco."
+          }
+        }
       },
       "aromas": [
         {
@@ -314,7 +350,25 @@
           "main"
         ],
         "tannin_quality": "dense",
-        "opening_minutes": 15
+        "opening_minutes": 15,
+        "narrative": {
+          "place": {
+            "title": "Dove la Calabria guarda lo Ionio",
+            "text": "Quattro paesi in fila sulla costa di Crotone fanno un vino solo. Il cuore sono Cirò e Cirò Marina, la zona classica: Chone porta quel nome in etichetta."
+          },
+          "land": {
+            "title": "Calcare e argilla",
+            "text": "È la terra sotto queste vigne. Il calcare dà slancio, l'argilla tiene l'acqua nelle estati lunghe: ne esce un rosso teso, che non si siede."
+          },
+          "grape": {
+            "title": "Gaglioppo",
+            "text": "È l'uva rossa del Cirò: la regola ne chiede almeno otto parti su dieci, qui non c'è altro. E Superiore, in etichetta, vuol dire almeno 13,5 gradi."
+          },
+          "cellar": {
+            "title": "Solo acciaio, nessun legno",
+            "text": "Dieci giorni sulle bucce, poi tredici mesi di acciaio. Quello che sentite è l'uva, senza trucco."
+          }
+        }
       },
       "aromas": [
         {

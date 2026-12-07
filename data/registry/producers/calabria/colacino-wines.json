@@ -133,7 +133,29 @@
           "cheese"
         ],
         "tannin_quality": "polished",
-        "opening_minutes": 45
+        "opening_minutes": 45,
+        "narrative": {
+          "place": {
+            "title": "Il Savuto di Marzi",
+            "text": "Marzi è un paese del Cosentino e rientra nella zona del Savuto, una denominazione che prende comuni del Cosentino come Rogliano, Marzi e Amantea. Britto è un Savuto, con le menzioni classico e superiore."
+          },
+          "maker": {
+            "title": "Dal 1968, in famiglia",
+            "text": "Vittorio Colacino fonda la cantina nel 1968 partendo dai vigneti storici di famiglia a Marzi e recupera i vitigni autoctoni del Savuto. Oggi la famiglia continua, con tecniche di cantina moderne."
+          },
+          "land": {
+            "title": "La vigna Britto",
+            "text": "Il vigneto si chiama Britto e sta tra i 450 e i 500 metri, esposto a sud con i filari da nord a sud. Le viti sono ad alberello, la vendemmia è a mano."
+          },
+          "grape": {
+            "title": "Arvino, Greco nero, Magliocco",
+            "text": "Tre uve rosse. Nel Savuto rosso l'Arvino, nome locale del Gaglioppo, non supera il 45%. Superiore è la menzione che il disciplinare lega a tre anni di invecchiamento."
+          },
+          "cellar": {
+            "title": "Barrique e acciaio",
+            "text": "Barrique francesi e acciaio, sei mesi di bottiglia, fermentazione malolattica completa e nessuna filtrazione. Il legno dà struttura, il vino non è stato filtrato."
+          }
+        }
       },
       "aromas": [
         {
@@ -249,7 +271,29 @@
         "meal_stages": [
           "main"
         ],
-        "tannin_quality": "polished"
+        "tannin_quality": "polished",
+        "narrative": {
+          "place": {
+            "title": "Savuto classico",
+            "text": "Colle Barabba è un Savuto con la menzione classico, in una zona che comprende comuni del Cosentino come Rogliano, Marzi e Amantea. La cantina sta a Marzi."
+          },
+          "maker": {
+            "title": "Una famiglia di Marzi",
+            "text": "La storia comincia nel 1968 con Vittorio Colacino, che rimette in valore i vigneti di famiglia a Marzi e i vitigni autoctoni del Savuto. La famiglia prosegue con tecniche di cantina moderne."
+          },
+          "land": {
+            "title": "Il colle a 450 metri",
+            "text": "Il vigneto che dà il nome al vino sta tra i 450 e i 500 metri di quota. Le viti sono allevate a guyot e la vendemmia è a mano."
+          },
+          "grape": {
+            "title": "Arvino, Greco nero, Magliocco",
+            "text": "Nel Savuto rosso il disciplinare lascia all'Arvino, cioè al Gaglioppo, al massimo il 45%, e al Greco nero al massimo il 10%. Il resto è Magliocco."
+          },
+          "cellar": {
+            "title": "Senza legno, tre mesi di vetro",
+            "text": "Nessun legno, poi tre mesi in bottiglia. Un Savuto in cui si sente la vigna più che la botte."
+          }
+        }
       },
       "aromas": [
         {
@@ -360,7 +404,29 @@
           "aperitif",
           "starter",
           "main"
-        ]
+        ],
+        "narrative": {
+          "place": {
+            "title": "Marzi e la Calabria",
+            "text": "Quarto porta l'IGT Calabria, che copre le cinque province della regione. La cantina è a Marzi, nel Cosentino."
+          },
+          "maker": {
+            "title": "Le radici sono a Marzi",
+            "text": "Colacino Wines parte nel 1968 da Vittorio Colacino e dai vigneti storici di famiglia a Marzi. Recupera i vitigni autoctoni del Savuto e oggi unisce la tradizione a tecniche di cantina moderne."
+          },
+          "land": {
+            "title": "Sozze, tra 450 e 500 metri",
+            "text": "La vigna è Sozze, tra i 450 e i 500 metri sul mare. Le viti sono a guyot e la vendemmia è a mano."
+          },
+          "grape": {
+            "title": "Pecorello con un po' di Malvasia",
+            "text": "Nove parti di Pecorello, una di Malvasia. L'IGT Calabria lascia questa libertà: il vino non porta il vitigno in etichetta, la composizione è scelta della cantina."
+          },
+          "cellar": {
+            "title": "Fermenta in acciaio",
+            "text": "Fermentazione in acciaio, niente legno, due mesi in bottiglia. Senza botte l'uva parla da sola."
+          }
+        }
       },
       "aromas": [
         {
@@ -471,7 +537,29 @@
         "meal_stages": [
           "aperitif",
           "starter"
-        ]
+        ],
+        "narrative": {
+          "place": {
+            "title": "Il bianco del Savuto",
+            "text": "Il Savuto non è solo rosso: la denominazione prevede anche il bianco, in comuni del Cosentino come Rogliano, Marzi e Amantea."
+          },
+          "maker": {
+            "title": "Un nome di famiglia",
+            "text": "Tutto comincia con Vittorio Colacino, nel 1968, tra i vigneti storici di famiglia a Marzi. Da allora la cantina recupera i vitigni autoctoni del Savuto, oggi con tecniche moderne."
+          },
+          "land": {
+            "title": "Sozze, a 550 metri",
+            "text": "La vigna Sozze qui arriva a 550 metri, la quota più alta tra i vini della cantina. Viti a guyot, vendemmia a mano."
+          },
+          "grape": {
+            "title": "Mantonico, Greco bianco, Pecorello",
+            "text": "Tre uve bianche in un solo bicchiere. Il disciplinare del Savuto bianco fissa dei tetti per altre uve, lo Chardonnay al 30% e il Montonico al 40%."
+          },
+          "cellar": {
+            "title": "Fermentato in acciaio",
+            "text": "Acciaio per la fermentazione, nessun legno, due mesi in bottiglia."
+          }
+        }
       },
       "aromas": [
         {
@@ -580,7 +668,29 @@
           "aperitif",
           "starter",
           "main"
-        ]
+        ],
+        "narrative": {
+          "place": {
+            "title": "Un Savuto rosato",
+            "text": "Anche il rosato è previsto dal Savuto, che lo ammette, anche classico, in comuni del Cosentino come Rogliano, Marzi e Amantea."
+          },
+          "maker": {
+            "title": "Dal vigneto di famiglia",
+            "text": "Nel 1968 Vittorio Colacino valorizza i vigneti storici di famiglia a Marzi e recupera i vitigni autoctoni del Savuto. La cantina di oggi continua il lavoro con tecniche moderne."
+          },
+          "land": {
+            "title": "Sozze, a 500 metri",
+            "text": "La vigna Sozze, a 500 metri di quota. Le viti sono allevate a guyot e la vendemmia è a mano."
+          },
+          "grape": {
+            "title": "Arvino e Magliocco canino",
+            "text": "Due uve rosse. Nel Savuto rosato l'Arvino, nome locale del Gaglioppo, non può superare il 45%."
+          },
+          "cellar": {
+            "title": "Acciaio, poi vetro",
+            "text": "Fermenta in acciaio, senza legno, e passa due mesi in bottiglia prima di uscire."
+          }
+        }
       },
       "aromas": [
         {
@@ -695,7 +805,29 @@
           "cheese"
         ],
         "tannin_quality": "polished",
-        "opening_minutes": 20
+        "opening_minutes": 20,
+        "narrative": {
+          "place": {
+            "title": "Il rosso del Savuto",
+            "text": "Il Savuto rosso nasce in comuni del Cosentino come Rogliano, Marzi e Amantea. La cantina sta a Marzi, nel cuore della zona."
+          },
+          "maker": {
+            "title": "Marzi, dal 1968",
+            "text": "Vittorio Colacino mette in valore nel 1968 i vigneti storici di famiglia a Marzi e riporta in cantina i vitigni autoctoni del Savuto. La famiglia oggi lavora con tecniche moderne."
+          },
+          "land": {
+            "title": "Sozze, a 500 metri",
+            "text": "Il vigneto Sozze sta a 500 metri di quota, con viti a guyot e vendemmia a mano."
+          },
+          "grape": {
+            "title": "Arvino e Magliocco canino",
+            "text": "Due uve rosse. Il disciplinare del Savuto rosso limita l'Arvino, cioè il Gaglioppo, al 45% al massimo."
+          },
+          "cellar": {
+            "title": "Solo acciaio",
+            "text": "Si affina in acciaio, niente legno, e passa due mesi in bottiglia."
+          }
+        }
       },
       "aromas": [
         {
@@ -813,7 +945,29 @@
           "first",
           "main"
         ],
-        "tannin_quality": "polished"
+        "tannin_quality": "polished",
+        "narrative": {
+          "place": {
+            "title": "Un rosso del Cosentino",
+            "text": "Amanzio è IGT Calabria e nasce a Marzi, nel Cosentino, dove ha sede la cantina."
+          },
+          "maker": {
+            "title": "Una storia di vigne di famiglia",
+            "text": "Nel 1968 Vittorio Colacino riprende i vigneti storici di famiglia a Marzi e i vitigni autoctoni del Savuto. Oggi la famiglia ci aggiunge tecniche di cantina moderne."
+          },
+          "land": {
+            "title": "Sozze, esposta a sud",
+            "text": "La vigna Sozze sta a 450 metri, esposta a sud con i filari da nord a sud. Viti a guyot, vendemmia a mano."
+          },
+          "grape": {
+            "title": "Magliocco, tutto",
+            "text": "Magliocco al cento per cento, un'uva rossa calabrese. Nessun altro vitigno nel bicchiere."
+          },
+          "cellar": {
+            "title": "Acciaio e due mesi di vetro",
+            "text": "Niente legno: il vino si affina in acciaio e passa due mesi in bottiglia."
+          }
+        }
       },
       "aromas": [
         {
@@ -914,7 +1068,29 @@
         "meal_stages": [
           "aperitif",
           "starter"
-        ]
+        ],
+        "narrative": {
+          "place": {
+            "title": "Tutta la provincia di Cosenza",
+            "text": "Il Terre di Cosenza è una denominazione che copre l'intera provincia, con sottozone come Pollino, Donnici e Colline del Crati. La cantina è a Marzi."
+          },
+          "maker": {
+            "title": "Vittorio e le vigne di Marzi",
+            "text": "Il primo passo è del 1968: Vittorio Colacino valorizza le vigne storiche di famiglia a Marzi e recupera i vitigni autoctoni del Savuto. La famiglia continua con tecniche moderne."
+          },
+          "land": {
+            "title": "Sozze, a 500 metri",
+            "text": "La vigna Sozze, a 500 metri di quota. Le viti sono a guyot e la vendemmia è a mano."
+          },
+          "grape": {
+            "title": "Il nome è l'uva",
+            "text": "Nella tipologia varietale del Terre di Cosenza il Magliocco deve essere almeno l'85%. Qui è il cento per cento."
+          },
+          "cellar": {
+            "title": "Fermentato in acciaio",
+            "text": "La fermentazione avviene in acciaio, poi due mesi in bottiglia."
+          }
+        }
       },
       "aromas": [
         {
@@ -1016,7 +1192,29 @@
           "aperitif",
           "starter",
           "main"
-        ]
+        ],
+        "narrative": {
+          "place": {
+            "title": "Il Pecorello del Cosentino",
+            "text": "Terre di Cosenza è una denominazione che copre tutta la provincia. Questo Pecorello nasce a Marzi, dove ha sede la cantina."
+          },
+          "maker": {
+            "title": "Una cantina che recupera",
+            "text": "Colacino Wines nasce nel 1968, quando Vittorio Colacino valorizza i vigneti di famiglia a Marzi e recupera i vitigni autoctoni del Savuto. Oggi le tecniche di cantina sono moderne."
+          },
+          "land": {
+            "title": "Ad alberello, tra 450 e 500",
+            "text": "Le viti di Pecorello stanno nella vigna Sozze, tra i 450 e i 500 metri, ad alberello. La vendemmia è a mano."
+          },
+          "grape": {
+            "title": "Solo Pecorello",
+            "text": "Nelle tipologie varietali il disciplinare chiede almeno l'85% dell'uva in etichetta. Qui il Pecorello è cento su cento."
+          },
+          "cellar": {
+            "title": "Fermenta in acciaio",
+            "text": "Fermentazione in acciaio, senza legno: un bianco che parla solo di uva."
+          }
+        }
       },
       "aromas": [
         {

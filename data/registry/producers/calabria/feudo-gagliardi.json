@@ -109,7 +109,29 @@
           "main"
         ],
         "tannin_quality": "dense",
-        "opening_minutes": 20
+        "opening_minutes": 20,
+        "narrative": {
+          "place": {
+            "title": "Caulonia, tra mare e colline",
+            "text": "Il Feudo è a Caulonia, in provincia di Reggio Calabria. Il vino è IGT Locride, che prende venticinque comuni di quella zona."
+          },
+          "maker": {
+            "title": "Una tenuta, una famiglia",
+            "text": "Don Ciccio Vozzo comprò la tenuta nel 1972; nel 1999 passò ai figli. Oggi è azienda agricola e agriturismo, in biologico dal 1998."
+          },
+          "land": {
+            "title": "Calcare, argilla e biologico",
+            "text": "Terreno calcareo-argilloso, coltivato in biologico. Sei ettari di vigneto in tutto, rinnovati con uve autoctone."
+          },
+          "grape": {
+            "title": "Tre uve calabresi",
+            "text": "Calabrese al 40%, Greco nero e Magliocco al 30% ciascuno. Non una sola uva ma un trio, tutto di qui."
+          },
+          "cellar": {
+            "title": "Acciaio, nessun legno",
+            "text": "Fermenta in acciaio e non vede la botte. Cinquemila bottiglie, con frutto rosso e spezie a fare da protagonisti."
+          }
+        }
       },
       "aromas": [
         {
@@ -247,7 +269,29 @@
         "meal_stages": [
           "aperitif",
           "starter"
-        ]
+        ],
+        "narrative": {
+          "place": {
+            "title": "Il bianco della Locride",
+            "text": "Viene da Caulonia, nel Reggino. L'etichetta dice IGT Locride, la zona dei venticinque comuni della costa ionica reggina."
+          },
+          "maker": {
+            "title": "Dal 1972 alla seconda generazione",
+            "text": "L'agriturismo nasce attorno alla tenuta comprata nel 1972 da Don Ciccio Vozzo e passata ai figli nel 1999. Sei ettari di vigna."
+          },
+          "land": {
+            "title": "Terra di calcare e argilla",
+            "text": "Il suolo è calcareo-argilloso, la conduzione biologica certificata. Un bianco che sa di terra, oltre che di frutto."
+          },
+          "grape": {
+            "title": "Mantonico, Insolia, Malvasia",
+            "text": "Metà Mantonico bianco, poi Insolia al 30% e Malvasia al 20%. Un bianco a tre voci."
+          },
+          "cellar": {
+            "title": "Sei mesi in acciaio, quattro in vetro",
+            "text": "Fermentazione e affinamento in acciaio per sei mesi, senza legno, poi quattro mesi di bottiglia. Millecinquecento bottiglie in tutto."
+          }
+        }
       },
       "aromas": [
         {
@@ -371,7 +415,29 @@
           "first",
           "main"
         ],
-        "tannin_quality": "rough"
+        "tannin_quality": "rough",
+        "narrative": {
+          "place": {
+            "title": "Caulonia, Reggio Calabria",
+            "text": "Un rosato che nasce a Caulonia, nella provincia di Reggio Calabria. In etichetta non porta una denominazione."
+          },
+          "maker": {
+            "title": "In biologico dal 1998",
+            "text": "Le terre di Don Ciccio Vozzo, acquistate nel 1972, sono coltivate in biologico dal 1998; la cantina ha la certificazione dal 2020."
+          },
+          "land": {
+            "title": "Il suolo è calcare e argilla",
+            "text": "Terreno calcareo-argilloso, conduzione biologica certificata. Sei ettari rinnovati con vitigni autoctoni."
+          },
+          "grape": {
+            "title": "Gaglioppo, al 100%",
+            "text": "Un'uva nera sola, vinificata per rosato: bastano due giorni sulle bucce a dargli un colore intenso."
+          },
+          "cellar": {
+            "title": "Due giorni di bucce, sei di acciaio",
+            "text": "Due giorni di macerazione, poi sei mesi di acciaio e quattro di bottiglia. Niente legno."
+          }
+        }
       },
       "aromas": [
         {
