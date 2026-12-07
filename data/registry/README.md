@@ -17,7 +17,7 @@ These are the instructions for whoever fills a sheet, person or model.
 
 **The profile is a deduction**, and is marked as such by the loader. It is how the wine should taste given its grapes, zone, altitude and cellar work, on the scales defined in `docs/WINE-METHOD.md` sections 5 to 7 and 10. Read those definitions before filling it; use the whole scale, not just 3. Aromas go in `aromas`, three to eight, most evident first, each with its family and whether it is primary, secondary or tertiary. If the producer publishes tasting notes, let them guide the deduction, and do not copy their text into `tasting_notes`: write one or two plain sentences of your own in Italian.
 
-**The story told to the guest** goes in `profile.narrative`: up to six chapters, each `{ "title": "…", "text": "…" }`, shown one screen at a time when the wine is presented. Like the profile it is our own work, in Italian, speaking to the table as "voi".
+**The story told to the guest** goes in `profile.narrative`: up to six chapters, each `{ "title": "…", "text": "…" }`, shown one screen at a time when the wine is presented. Like the profile it is our own work, in Italian, speaking to one guest as "tu", never to the table as "voi".
 
 - `place`: where the wine comes from: the denomination's zone, the town if the sheet has it, the sea or the hills it faces.
 - `maker`: the history of the estate. Only when the producer has a `history`; retell it, do not add to it.
