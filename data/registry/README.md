@@ -2,6 +2,8 @@
 
 What enters the wine registry is first written here, one JSON file per producer, so it can be read, corrected and loaded again. `node scripts/registry-load.mjs` checks every file; with `--write` it loads them. The checks are in `lib/registry/sheet.ts`, which also defines the format as TypeScript types.
 
+- `cache/<producer-slug>/`: the producer's site as downloaded by `node scripts/registry-crawl.mjs` (`documents.json`, and `digest.md` with only the wine pages). Not in git. Sheets are compiled from the digest, in batches, with the `registry-ingest` skill.
+- `skipped.json`: producers whose site gave nothing to compile, with the reason.
 - `denominations/*.json`: arrays of denominations, from the official production rules.
 - `producers/<region>/<producer-slug>.json`: one sheet per producer.
 

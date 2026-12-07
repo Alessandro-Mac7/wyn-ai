@@ -45,7 +45,7 @@ Still missing: the venue's region for the territory slot, discovery flags, refin
 
 ## Registry ingestion
 
-One JSON sheet per producer in `data/registry/` (format and compilation rules in its README), checked by `lib/registry/sheet.ts` and loaded by `scripts/registry-load.mjs`. Facts come from producer sites with a link per field; profiles are deductions and are stored with the model that made them.
+One JSON sheet per producer in `data/registry/` (format and compilation rules in its README), checked by `lib/registry/sheet.ts` and loaded by `scripts/registry-load.mjs`. Facts come from producer sites with a link per field; profiles are deductions and are stored with the model that made them. The sites are downloaded first by `scripts/registry-crawl.mjs`, with no model, into `data/registry/cache/`; a sheet is then compiled from the producer's `digest.md` alone. The `registry-ingest` skill runs one batch end to end.
 
 ## Data model
 
